@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-06T11:54:44+09:00",
- "new_articles": 379,
+ "generated_at": "2026-12-07T03:38:01+09:00",
+ "new_articles": 374,
  "feeds": [
   {
    "name": "Claude Code リリースノート (公式)",
@@ -9,7 +9,7 @@
    "ok": true,
    "error": null,
    "new": 6,
-   "checked_at": "2026-12-06T11:54:44+09:00"
+   "checked_at": "2026-12-07T03:38:01+09:00"
   },
   {
    "name": "Anthropic 稼働状況 (公式)",
@@ -18,7 +18,7 @@
    "ok": true,
    "error": null,
    "new": 16,
-   "checked_at": "2026-12-06T11:54:44+09:00"
+   "checked_at": "2026-12-07T03:38:01+09:00"
   },
   {
    "name": "Claude ニュース検索 (日本語)",
@@ -26,8 +26,8 @@
    "category": "claude",
    "ok": true,
    "error": null,
-   "new": 37,
-   "checked_at": "2026-12-06T11:54:44+09:00"
+   "new": 34,
+   "checked_at": "2026-12-07T03:38:01+09:00"
   },
   {
    "name": "Claude Code ニュース検索 (日本語)",
@@ -36,7 +36,7 @@
    "ok": true,
    "error": null,
    "new": 37,
-   "checked_at": "2026-12-06T11:54:44+09:00"
+   "checked_at": "2026-12-07T03:38:01+09:00"
   },
   {
    "name": "Anthropic ニュース検索 (英語)",
@@ -44,8 +44,8 @@
    "category": "claude",
    "ok": true,
    "error": null,
-   "new": 32,
-   "checked_at": "2026-12-06T11:54:44+09:00"
+   "new": 38,
+   "checked_at": "2026-12-07T03:38:01+09:00"
   },
   {
    "name": "Zenn - Claude Code (使い方・工夫)",
@@ -53,8 +53,8 @@
    "category": "claude",
    "ok": true,
    "error": null,
-   "new": 17,
-   "checked_at": "2026-12-06T11:54:44+09:00"
+   "new": 19,
+   "checked_at": "2026-12-07T03:38:01+09:00"
   },
   {
    "name": "Zenn - Claude (使い方・工夫)",
@@ -62,8 +62,8 @@
    "category": "claude",
    "ok": true,
    "error": null,
-   "new": 14,
-   "checked_at": "2026-12-06T11:54:44+09:00"
+   "new": 7,
+   "checked_at": "2026-12-07T03:38:01+09:00"
   },
   {
    "name": "Qiita - Claude (使い方・工夫)",
@@ -71,8 +71,8 @@
    "category": "claude",
    "ok": true,
    "error": null,
-   "new": 3,
-   "checked_at": "2026-12-06T11:54:44+09:00"
+   "new": 4,
+   "checked_at": "2026-12-07T03:38:01+09:00"
   },
   {
    "name": "Qiita - ClaudeCode (使い方・工夫)",
@@ -80,8 +80,8 @@
    "category": "claude",
    "ok": true,
    "error": null,
-   "new": 3,
-   "checked_at": "2026-12-06T11:54:44+09:00"
+   "new": 4,
+   "checked_at": "2026-12-07T03:38:01+09:00"
   },
   {
    "name": "Anthropic ブログ (非公式RSS配信)",
@@ -90,7 +90,7 @@
    "ok": true,
    "error": null,
    "new": 16,
-   "checked_at": "2026-12-06T11:54:44+09:00"
+   "checked_at": "2026-12-07T03:38:01+09:00"
   },
   {
    "name": "Microsoft 365 ブログ (公式)",
@@ -99,7 +99,7 @@
    "ok": true,
    "error": null,
    "new": 0,
-   "checked_at": "2026-12-06T11:54:44+09:00"
+   "checked_at": "2026-12-07T03:38:01+09:00"
   },
   {
    "name": "Microsoft Copilot ブログ (公式)",
@@ -108,7 +108,7 @@
    "ok": true,
    "error": null,
    "new": 0,
-   "checked_at": "2026-12-06T11:54:44+09:00"
+   "checked_at": "2026-12-07T03:38:01+09:00"
   },
   {
    "name": "Microsoft 365 ロードマップ (公式・近日公開の機能)",
@@ -117,7 +117,7 @@
    "ok": true,
    "error": null,
    "new": 25,
-   "checked_at": "2026-12-06T11:54:44+09:00"
+   "checked_at": "2026-12-07T03:38:01+09:00"
   },
   {
    "name": "Microsoft 365 Copilot ニュース検索 (日本語)",
@@ -125,8 +125,8 @@
    "category": "copilot",
    "ok": true,
    "error": null,
-   "new": 30,
-   "checked_at": "2026-12-06T11:54:44+09:00"
+   "new": 26,
+   "checked_at": "2026-12-07T03:38:01+09:00"
   },
   {
    "name": "Microsoft 365 Copilot ニュース検索 (英語)",
@@ -134,8 +134,8 @@
    "category": "copilot",
    "ok": true,
    "error": null,
-   "new": 17,
-   "checked_at": "2026-12-06T11:54:44+09:00"
+   "new": 20,
+   "checked_at": "2026-12-07T03:38:01+09:00"
   },
   {
    "name": "Zenn - Microsoft 365 Copilot",
@@ -143,8 +143,8 @@
    "category": "copilot",
    "ok": true,
    "error": null,
-   "new": 5,
-   "checked_at": "2026-12-06T11:54:44+09:00"
+   "new": 4,
+   "checked_at": "2026-12-07T03:38:01+09:00"
   },
   {
    "name": "OpenAI ニュース (公式)",
@@ -153,7 +153,7 @@
    "ok": true,
    "error": null,
    "new": 40,
-   "checked_at": "2026-12-06T11:54:44+09:00"
+   "checked_at": "2026-12-07T03:38:01+09:00"
   },
   {
    "name": "Google AI ブログ (公式)",
@@ -162,7 +162,7 @@
    "ok": true,
    "error": null,
    "new": 16,
-   "checked_at": "2026-12-06T11:54:44+09:00"
+   "checked_at": "2026-12-07T03:38:01+09:00"
   },
   {
    "name": "Google Gemini ブログ (公式)",
@@ -171,7 +171,7 @@
    "ok": true,
    "error": null,
    "new": 10,
-   "checked_at": "2026-12-06T11:54:44+09:00"
+   "checked_at": "2026-12-07T03:38:01+09:00"
   },
   {
    "name": "Google DeepMind ブログ (公式)",
@@ -180,7 +180,7 @@
    "ok": true,
    "error": null,
    "new": 9,
-   "checked_at": "2026-12-06T11:54:44+09:00"
+   "checked_at": "2026-12-07T03:38:01+09:00"
   },
   {
    "name": "ITmedia AI＋ (日本語)",
@@ -189,7 +189,7 @@
    "ok": true,
    "error": null,
    "new": 1,
-   "checked_at": "2026-12-06T11:54:44+09:00"
+   "checked_at": "2026-12-07T03:38:01+09:00"
   },
   {
    "name": "TechCrunch AI (英語)",
@@ -197,8 +197,8 @@
    "category": "other",
    "ok": true,
    "error": null,
-   "new": 2,
-   "checked_at": "2026-12-06T11:54:44+09:00"
+   "new": 1,
+   "checked_at": "2026-12-07T03:38:01+09:00"
   },
   {
    "name": "The Verge AI (英語)",
@@ -206,8 +206,8 @@
    "category": "other",
    "ok": true,
    "error": null,
-   "new": 2,
-   "checked_at": "2026-12-06T11:54:44+09:00"
+   "new": 1,
+   "checked_at": "2026-12-07T03:38:01+09:00"
   },
   {
    "name": "Publickey (日本語・AI関連のみ)",
@@ -215,8 +215,8 @@
    "category": "other",
    "ok": true,
    "error": null,
-   "new": 4,
-   "checked_at": "2026-12-06T11:54:44+09:00"
+   "new": 5,
+   "checked_at": "2026-12-07T03:38:01+09:00"
   },
   {
    "name": "GIGAZINE (日本語・AI関連のみ)",
@@ -224,8 +224,8 @@
    "category": "other",
    "ok": true,
    "error": null,
-   "new": 2,
-   "checked_at": "2026-12-06T11:54:44+09:00"
+   "new": 1,
+   "checked_at": "2026-12-07T03:38:01+09:00"
   },
   {
    "name": "ASCII.jp (日本語・AI関連のみ)",
@@ -233,8 +233,8 @@
    "category": "other",
    "ok": true,
    "error": null,
-   "new": 0,
-   "checked_at": "2026-12-06T11:54:44+09:00"
+   "new": 1,
+   "checked_at": "2026-12-07T03:38:01+09:00"
   },
   {
    "name": "クラウド Watch (日本語・AI関連のみ)",
@@ -243,7 +243,7 @@
    "ok": true,
    "error": null,
    "new": 0,
-   "checked_at": "2026-12-06T11:54:44+09:00"
+   "checked_at": "2026-12-07T03:38:01+09:00"
   },
   {
    "name": "生成AI ニュース検索 (日本語)",
@@ -252,7 +252,7 @@
    "ok": true,
    "error": null,
    "new": 20,
-   "checked_at": "2026-12-06T11:54:44+09:00"
+   "checked_at": "2026-12-07T03:38:01+09:00"
   },
   {
    "name": "Simon Willison (LLMの実践的な話題・英語)",
@@ -260,11 +260,713 @@
    "category": "other",
    "ok": true,
    "error": null,
-   "new": 15,
-   "checked_at": "2026-12-06T11:54:44+09:00"
+   "new": 13,
+   "checked_at": "2026-12-07T03:38:01+09:00"
   }
  ],
  "articles": [
+  {
+   "id": "607c9abd070e",
+   "title": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First? - The Globe and Mail",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRVN3eVhSM21KWkk4bGdRcV9XTzhVWjFHbTFNRmtpalFVNFZpTlRobmxScTFHbzN3NnJITW9qcnVORGJJcHFTUHVyUUw1eENEVWFmUEpCTjRNYWxxZ213T1BvMy0xazl5TkkwVGdzbUFNNGJXV3JKTkVXVHpIaktVa0ZxNGFzM3ZCWktNWWFOdnU2U1BhX2JHR1pMTkszNy1vbmR1c01FSEVwQUVUcE1pM0pmaEdoT1BhM00zdDdOUURtVmtGZy03aC1fTlRuSTAwWHF2WENnN2ZMV2hScVlFY19WM1lRbTk1?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRVN3eVhSM21KWkk4bGdRcV9XTzhVWjFHbTFNRmtpalFVNFZpTlRobmxScTFHbzN3NnJITW9qcnVORGJJcHFTUHVyUUw1eENEVWFmUEpCTjRNYWxxZ213T1BvMy0xazl5TkkwVGdzbUFNNGJXV3JKTkVXVHpIaktVa0ZxNGFzM3ZCWktNWWFOdnU2U1BhX2JHR1pMTkszNy1vbmR1c01FSEVwQUVUcE1pM0pmaEdoT1BhM00zdDdOUURtVmtGZy03aC1fTlRuSTAwWHF2WENnN2ZMV2hScVlFY19WM1lRbTk1?oc=5",
+   "title_key": "anthropicat121ornvidiaat139whichaistockwouldibuyfirsttheglobeandmail",
+   "source": "Anthropic ニュース検索 (英語)",
+   "category": "claude",
+   "published": "2026-12-07T03:11:53+09:00",
+   "date_estimated": false,
+   "summary": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First? The Globe and Mail",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "1c3b1d733103",
+   "title": "パンチカードでFizzBuzzを動かす。シミュレータで1960年代を再現する",
+   "url": "https://qiita.com/muu_chan/items/9d7b9efc29e68d5cc855",
+   "url_key": "https://qiita.com/muu_chan/items/9d7b9efc29e68d5cc855",
+   "title_key": "パンチカドでfizzbuzzを動かすシミュレタで1960年代を再現する",
+   "source": "Qiita - ClaudeCode (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-07T02:42:36+09:00",
+   "date_estimated": false,
+   "summary": "はじめに プログラムを紙のカードに穴を開けて書いていた時代があります。カード1枚が1行に対応し、1行は80桁までと決まっていました。この80という数字は後の端末の桁数にも引き継がれたと言われます。 そこで、IBM 029キーパンチとカード読取機をブラウザ上で再現したシミュ...",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "ff10812fc1a8",
+   "title": "レイノルズ氏、フロンティアAIの開発を遅らせる英国法は逆効果と主張 - Unite.AI",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV1NWdHB3UnpaaHRUeFQtVFdrYVVUNFdYelFoTkI1NlhOc0Vad2tPT28zX1B2Zi1zS3lsXy1fbzctSllid3lSTEV1TTg5YzB6bTZ5MEhVS2hOWWFROExjNW1MeVhSNURYUFIybU5tb2t0YzJDamxJQTR6TUc1UEkyeDBwc19jZmx1ZGE5Qi04aFpITGpqV1M0?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV1NWdHB3UnpaaHRUeFQtVFdrYVVUNFdYelFoTkI1NlhOc0Vad2tPT28zX1B2Zi1zS3lsXy1fbzctSllid3lSTEV1TTg5YzB6bTZ5MEhVS2hOWWFROExjNW1MeVhSNURYUFIybU5tb2t0YzJDamxJQTR6TUc1UEkyeDBwc19jZmx1ZGE5Qi04aFpITGpqV1M0?oc=5",
+   "title_key": "レイノルズ氏フロンティアaiの開発を遅らせる英国法は逆効果と主張uniteai",
+   "source": "生成AI ニュース検索 (日本語)",
+   "category": "other",
+   "published": "2026-12-07T02:36:03+09:00",
+   "date_estimated": false,
+   "summary": "レイノルズ氏、フロンティアAIの開発を遅らせる英国法は逆効果と主張 Unite.AI",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "e1acce9d7351",
+   "title": "Satya Nadella Says Copilot Fusion Leads Coding Agents at “Up to 67% Lower Cost per Task.” A Warning for Anthropic’s Claude Code - TIKR.com",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX0RXSXNtMXVETnlsTWRNeGJKczd2WU1yaDBrM0dBbDJQUzRNYVJsbWExcjR2Wko1X09tWFdGVzlYVTk4WDRjaUEwOURwSDVsMXN1djdBQ1FMemdnREd1bmRiUzZ6Si05aWN6ZElMeVNFRUtSdXBCaEVNejZJYWlodkpYRHhZelEyNzZsZFA2RDhMU2pBMEZXbkFrSDl2SWk0dGJpSHBSTVVTOG9lNUhyNXJmZ3IzeTRBQW00TzdZNGVWOXpIUUFvX051YjdrajA4QnRocXhEQVBncjNHcVB5V1hkbkRXUQ?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOX0RXSXNtMXVETnlsTWRNeGJKczd2WU1yaDBrM0dBbDJQUzRNYVJsbWExcjR2Wko1X09tWFdGVzlYVTk4WDRjaUEwOURwSDVsMXN1djdBQ1FMemdnREd1bmRiUzZ6Si05aWN6ZElMeVNFRUtSdXBCaEVNejZJYWlodkpYRHhZelEyNzZsZFA2RDhMU2pBMEZXbkFrSDl2SWk0dGJpSHBSTVVTOG9lNUhyNXJmZ3IzeTRBQW00TzdZNGVWOXpIUUFvX051YjdrajA4QnRocXhEQVBncjNHcVB5V1hkbkRXUQ?oc=5",
+   "title_key": "satyanadellasayscopilotfusionleadscodingagentsat“upto67lowercostpertask”awarningforanthropicsclaudecodetikrcom",
+   "source": "Claude ニュース検索 (日本語)",
+   "category": "claude",
+   "published": "2026-12-07T02:29:56+09:00",
+   "date_estimated": false,
+   "summary": "Satya Nadella Says Copilot Fusion Leads Coding Agents at “Up to 67% Lower Cost per Task.” A Warning for Anthropic’s Claude Code TIKR.com",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "1ce29c0c9f36",
+   "title": "Week 49: GPT-6.2 Cyber, Dots and Claude on a Watch - OrcaRouter",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Pc2xoNVhsaDFLNGVEWWFfWHQ5QXR0V3JsLWdiS242aVBwNC14WURocUNrcFNIZlpOai1lT01ydGd0TW94SllId3VLTTJXMVJnai03QnBoRlQtelljdmVwNEM1NzkwRTlYak9DMw?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Pc2xoNVhsaDFLNGVEWWFfWHQ5QXR0V3JsLWdiS242aVBwNC14WURocUNrcFNIZlpOai1lT01ydGd0TW94SllId3VLTTJXMVJnai03QnBoRlQtelljdmVwNEM1NzkwRTlYak9DMw?oc=5",
+   "title_key": "week49gpt62cyberdotsandclaudeonawatchorcarouter",
+   "source": "Anthropic ニュース検索 (英語)",
+   "category": "claude",
+   "published": "2026-12-07T01:48:12+09:00",
+   "date_estimated": false,
+   "summary": "Week 49: GPT-6.2 Cyber, Dots and Claude on a Watch OrcaRouter",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "fb3623615be2",
+   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "url_key": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible",
+   "title_key": "pangramceosaysweshould‘notpretenditsaidetectoris‘infallible",
+   "source": "TechCrunch AI (英語)",
+   "category": "other",
+   "published": "2026-12-07T01:32:36+09:00",
+   "date_estimated": false,
+   "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "3512f5fa0a02",
+   "title": "ローカルフォルダに「粘菌」を飼ってみたら、AIエージェントの出力トークンが48.3%減った話（SOP.md v0.3.1 実践ログ）",
+   "url": "https://qiita.com/hooosberg/items/ccd7ad523f90ff64e75e",
+   "url_key": "https://qiita.com/hooosberg/items/ccd7ad523f90ff64e75e",
+   "title_key": "ロカルフォルダに粘菌を飼ってみたらaiエジェントの出力トクンが483減った話（sopmdv031実践ログ）",
+   "source": "Qiita - ClaudeCode (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-07T01:31:22+09:00",
+   "date_estimated": false,
+   "summary": "ローカルフォルダに「粘菌」を飼ってみたら、AIエージェントの出力トークンが48.3%減った話（SOP.md v0.3.1 実践ログ） 最近、Claude Code や Codex、Gemini CLI、Google Antigravity といったAIコーディングエージェ...",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "ae376ad70fa5",
+   "title": "AIが下書きした請求書の3項目を、元の明細1行と照合する",
+   "url": "https://qiita.com/TOSHIMITSU_MIYACHI/items/c26ecd999dc1a7a68951",
+   "url_key": "https://qiita.com/TOSHIMITSU_MIYACHI/items/c26ecd999dc1a7a68951",
+   "title_key": "aiが下書きした請求書の3項目を元の明細1行と照合する",
+   "source": "Qiita - ClaudeCode (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-07T01:31:13+09:00",
+   "date_estimated": false,
+   "summary": "12月3日のClaude Code・Codex勉強会では、チャットに書き込んだ58人のうち14人が「請求書・見積書・帳票」を繰り返す仕事に挙げました。ここでは架空の1件で、AIが転記した品名・数量・単価を手元で照合する練習をします。Python 3の標準ライブラリを使います...",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "3ffed70eef81",
+   "title": "Anthropic Just Overtook Meta in Market Value. One Posted an Operating Loss. Time to Buy Meta? - TIKR.com",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWGdPR0hDT0ZYTGhTVWNwZVdjaXVsbkFaWFBFb1VZUXN6NXhOYWlvWWdrajFQRDY2M1gyWGl0SzBhdDZnYV9hNE5zQXpWLUZkX3cyWHJFb0FXVXpkZG1zR211cm4wZVJOOUJUVG0tNmJFV0tXem1DajE2aUR3eWdvcE95cjZzZ3RPYjhBb2FOVElCU1RWMU5wU1gzUHJSRjFvNGEzU2VCSGFsOEJjNTlVMTNCdUpZdkVDRzlj?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWGdPR0hDT0ZYTGhTVWNwZVdjaXVsbkFaWFBFb1VZUXN6NXhOYWlvWWdrajFQRDY2M1gyWGl0SzBhdDZnYV9hNE5zQXpWLUZkX3cyWHJFb0FXVXpkZG1zR211cm4wZVJOOUJUVG0tNmJFV0tXem1DajE2aUR3eWdvcE95cjZzZ3RPYjhBb2FOVElCU1RWMU5wU1gzUHJSRjFvNGEzU2VCSGFsOEJjNTlVMTNCdUpZdkVDRzlj?oc=5",
+   "title_key": "anthropicjustovertookmetainmarketvalueonepostedanoperatinglosstimetobuymetatikrcom",
+   "source": "Claude ニュース検索 (日本語)",
+   "category": "claude",
+   "published": "2026-12-07T01:29:41+09:00",
+   "date_estimated": false,
+   "summary": "Anthropic Just Overtook Meta in Market Value. One Posted an Operating Loss. Time to Buy Meta? TIKR.com",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "9c24bf945c0b",
+   "title": "YouTube is demonetizing AI music",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "url_key": "https://theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "title_key": "youtubeisdemonetizingaimusic",
+   "source": "The Verge AI (英語)",
+   "category": "other",
+   "published": "2026-12-07T01:21:15+09:00",
+   "date_estimated": false,
+   "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools…",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "d1cc01b00eaf",
+   "title": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に",
+   "url": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
+   "url_key": "https://publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
+   "title_key": "nextjs165でgo言語によるwebアプリケション開発が可能にai時代にはjstsの開発生産性だけでなくコンパイル言語の効率性も重要に",
+   "source": "Publickey (日本語・AI関連のみ)",
+   "category": "other",
+   "published": "2026-12-07T00:58:21+09:00",
+   "date_estimated": false,
+   "summary": "Vercelは同社が開発するWebアプリケーションフレームワークの最新版となる「Next.js 16.5」をリリースしました。 Next.jsは、ReactをベースとしたオープンソースのWebアプリケーションフレームワークです。ルーティング...",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "8be1671c6041",
+   "title": "Claude users sought more voting help in judicial than Senate races, Anthropic finds - Superpower Daily",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaEVDT1BqdFRCTzRoUC1RbTlFaWU2ZlR4T1lGTkZRWVZucGNIT3BNaTBrMktqSmFXdUpTUEdWUXVlT1VQbGxMNlhQazRFX1VEcm80cVFPMHhXdUtnUkNrSUVuN244T1ZUWDFkUkU3VWo2RnJBMGhiWk1SbHZya1JmZEpidU54ZHN6XzMwMkVub0ZYeUJ6NzhEX0N6VTRZY0dRVmhwUnR2SzFaOW9wc1E4Sk0tNXlMS3c?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaEVDT1BqdFRCTzRoUC1RbTlFaWU2ZlR4T1lGTkZRWVZucGNIT3BNaTBrMktqSmFXdUpTUEdWUXVlT1VQbGxMNlhQazRFX1VEcm80cVFPMHhXdUtnUkNrSUVuN244T1ZUWDFkUkU3VWo2RnJBMGhiWk1SbHZya1JmZEpidU54ZHN6XzMwMkVub0ZYeUJ6NzhEX0N6VTRZY0dRVmhwUnR2SzFaOW9wc1E4Sk0tNXlMS3c?oc=5",
+   "title_key": "claudeuserssoughtmorevotinghelpinjudicialthansenateracesanthropicfindssuperpowerdaily",
+   "source": "Anthropic ニュース検索 (英語)",
+   "category": "claude",
+   "published": "2026-12-07T00:48:35+09:00",
+   "date_estimated": false,
+   "summary": "Claude users sought more voting help in judicial than Senate races, Anthropic finds Superpower Daily",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "4cdfc4139c3e",
+   "title": "【アドベントカレンダー6日目】世界の様子を知るために、Claude Codeに毎朝ニュースと市場の様子を集めてtimesに送らせてみた",
+   "url": "https://qiita.com/haruto-kamijo/items/5e5c2e45607ff5d4ae06",
+   "url_key": "https://qiita.com/haruto-kamijo/items/5e5c2e45607ff5d4ae06",
+   "title_key": "【アドベントカレンダ6日目】世界の様子を知るためにclaudecodeに毎朝ニュスと市場の様子を集めてtimesに送らせてみた",
+   "source": "Qiita - ClaudeCode (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-07T00:34:17+09:00",
+   "date_estimated": false,
+   "summary": "1人アドベントカレンダーへの挑戦（6/25日目） みなさん、こんにちは、長岡技術科学大学修士1年のはるじょーと申します！ 今日はアドカレ6日目で、合計18本になる予定です。予定があっても毎日3本ブログを書けるようになってきて、自分の成長ぶりに感心しています。ただ、負荷がす...",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "fa539ccd5386",
+   "title": "Claude Code「ハーネス」構築術 複数のAIでチームを組む最新手法 - 日経クロストレンド",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DUS1QNGJNSkgtUmRPZTVmNUZWNlY5ZEtsQlhPdU9ualVDUGNNMnlzWEZqeGhFWGloQ3Y0b2otbExHdm5wZnhhQVB1RWNoaFh4ZjV4XzlTRXY4WjhCTW0yelhaSHZLQQ?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DUS1QNGJNSkgtUmRPZTVmNUZWNlY5ZEtsQlhPdU9ualVDUGNNMnlzWEZqeGhFWGloQ3Y0b2otbExHdm5wZnhhQVB1RWNoaFh4ZjV4XzlTRXY4WjhCTW0yelhaSHZLQQ?oc=5",
+   "title_key": "claudecodeハネス構築術複数のaiでチムを組む最新手法日経クロストレンド",
+   "source": "Claude Code ニュース検索 (日本語)",
+   "category": "claude",
+   "published": "2026-12-07T00:01:00+09:00",
+   "date_estimated": false,
+   "summary": "Claude Code「ハーネス」構築術 複数のAIでチームを組む最新手法 日経クロストレンド",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "0e931ff91021",
+   "title": "Claude認定試験 CCAO-FとCCAR-Pに合格しました｜勉強法まとめ",
+   "url": "https://qiita.com/yasuda_nextscape/items/91c18165b84e44d6266c",
+   "url_key": "https://qiita.com/yasuda_nextscape/items/91c18165b84e44d6266c",
+   "title_key": "claude認定試験ccaofとccarpに合格しました｜勉強法まとめ",
+   "source": "Qiita - Claude (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T23:18:31+09:00",
+   "date_estimated": false,
+   "summary": "報告 Claudeの資格試験、CCAO-FとCCAR-Pを受けてきました。受かりました。 スコア 合格点は両方とも720点です。 CCAO-F : 752点（2026/12/05 受験） CCAR-P : 798点（2026/12/06 受験） この記事は、2026...",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "088083a8c6bc",
+   "title": "MCP・Skills・API・Pluginの違いとは？AIエージェントの外部連携を整理してみた",
+   "url": "https://qiita.com/haruhiro907/items/942879fbfd2fda12bae8",
+   "url_key": "https://qiita.com/haruhiro907/items/942879fbfd2fda12bae8",
+   "title_key": "mcpskillsapipluginの違いとは？aiエジェントの外部連携を整理してみた",
+   "source": "Qiita - Claude (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T23:15:37+09:00",
+   "date_estimated": false,
+   "summary": "はじめに 最近、AIエージェントについて調べる中で、MCP（Model Context Protocol）やSkillsという言葉をよく見かけるようになりました。 特に気になったのが、AIエージェントと外部サービスを連携させる仕組みです。 調べていくうちに、次のような疑問...",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "fa1ba414d9f3",
+   "title": "Anthropic finds Claude users leaned on AI for help with judicial races during 2026 elections - Crypto Briefing",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RS2lZUVlYTm9COEstSHYwcUxrWTdhNGlWSWRkR183d0U4TTFpTU5sS3FJc1kzNXlPaEV0RUV6UkRWMExnRW1FSzVWUU85cl9UVWwzbWtYb3pjeTUtN1hsaUg2d0ZKNWt3RFEtcTR5cmJDbDVGVTRVR0Nfbl9KMUk?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RS2lZUVlYTm9COEstSHYwcUxrWTdhNGlWSWRkR183d0U4TTFpTU5sS3FJc1kzNXlPaEV0RUV6UkRWMExnRW1FSzVWUU85cl9UVWwzbWtYb3pjeTUtN1hsaUg2d0ZKNWt3RFEtcTR5cmJDbDVGVTRVR0Nfbl9KMUk?oc=5",
+   "title_key": "anthropicfindsclaudeusersleanedonaiforhelpwithjudicialracesduring2026electionscryptobriefing",
+   "source": "Anthropic ニュース検索 (英語)",
+   "category": "claude",
+   "published": "2026-12-06T23:08:07+09:00",
+   "date_estimated": false,
+   "summary": "Anthropic finds Claude users leaned on AI for help with judicial races during 2026 elections Crypto Briefing",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "ab772534fbe4",
+   "title": "Less news coverage pushed Claude users to seek more voting guidance - The Decoder",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaUdUOFp1NzlwdGZ6SWlrODRqYWFJS2p3VXNTN0Z6djB5V1JKUDNuSmh0V1ZEd0lYYzZ4TERON2g2bm1OQ0xXeG9Ha0tpNF9LTDVFVHV2VTJ1NWxzNmR4OHdWX0UwVTFsZzlPaFQ2b2pfZlVYdzRJX3J1UGdpS2h5eUpkY1V4MFBBN1ZHektCZzVsUU54SXdr?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaUdUOFp1NzlwdGZ6SWlrODRqYWFJS2p3VXNTN0Z6djB5V1JKUDNuSmh0V1ZEd0lYYzZ4TERON2g2bm1OQ0xXeG9Ha0tpNF9LTDVFVHV2VTJ1NWxzNmR4OHdWX0UwVTFsZzlPaFQ2b2pfZlVYdzRJX3J1UGdpS2h5eUpkY1V4MFBBN1ZHektCZzVsUU54SXdr?oc=5",
+   "title_key": "lessnewscoveragepushedclaudeuserstoseekmorevotingguidancethedecoder",
+   "source": "Anthropic ニュース検索 (英語)",
+   "category": "claude",
+   "published": "2026-12-06T23:01:43+09:00",
+   "date_estimated": false,
+   "summary": "Less news coverage pushed Claude users to seek more voting guidance The Decoder",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "ba8d6a918a91",
+   "title": "2027年のAIとエネルギー：予測と蓄電池制御が融合へ - Unite.AI",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTWp0a2xrM2V0ZWkzLXRnRzM4dkJnckFwWHFubHZtbEtPNklJQ1BuR0RmSldCWUVRd3lLeHVaT2Rha0xMcThpQ2pkMHdXZmxlQlY5UWc4dXFZbUNLU2kzYWs2Ym82LWkweEl0djA1LUJvM0hNNFg1VEp5cXVRd2FZZWhhSTJuNklDTTFIVzYwVmRiRG9wSTZN?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTWp0a2xrM2V0ZWkzLXRnRzM4dkJnckFwWHFubHZtbEtPNklJQ1BuR0RmSldCWUVRd3lLeHVaT2Rha0xMcThpQ2pkMHdXZmxlQlY5UWc4dXFZbUNLU2kzYWs2Ym82LWkweEl0djA1LUJvM0hNNFg1VEp5cXVRd2FZZWhhSTJuNklDTTFIVzYwVmRiRG9wSTZN?oc=5",
+   "title_key": "2027年のaiとエネルギ：予測と蓄電池制御が融合へuniteai",
+   "source": "生成AI ニュース検索 (日本語)",
+   "category": "other",
+   "published": "2026-12-06T23:00:00+09:00",
+   "date_estimated": false,
+   "summary": "2027年のAIとエネルギー：予測と蓄電池制御が融合へ Unite.AI",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "9320a8df189a",
+   "title": "Aurora MySQL のシャーディング検証 その2(クロストランザクション)",
+   "url": "https://qiita.com/shinji_bank/items/cd7da123a1664f7fdd58",
+   "url_key": "https://qiita.com/shinji_bank/items/cd7da123a1664f7fdd58",
+   "title_key": "auroramysqlのシャディング検証その2クロストランザクション",
+   "source": "Qiita - Claude (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T22:02:52+09:00",
+   "date_estimated": false,
+   "summary": "はじめに 前回は、Aurora MySQL の DB を2台に分けると、さばける書き込みの量が2倍になることを確かめました。 シャーディングすると、2つの DB にまたがる更新（クロストランザクション）が難しいとよく言われます。 そこで今回は、DB を2台に分けた環境で、...",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "66c0ccaa14f5",
+   "title": "Anthropic was incorporating 2,500 software changes a day in May. Then it hit 30,401 in one day. - Business Insider",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaWU5cUwzbWpXX2ltOEpCSy1sOXQ5aUt3VVhMdzAxeDVWQ0VWeHVXYzMwZEQ3d3FxV3U1MFhuQXhHanltMW81elNJRF9YOGdyZ3BSVUhXQXRkNk9TNHBqLVlXQ3pmUE1iVFBUTFVBR0gyYzQ3Yl85MERCRzhDdlVuM25R?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaWU5cUwzbWpXX2ltOEpCSy1sOXQ5aUt3VVhMdzAxeDVWQ0VWeHVXYzMwZEQ3d3FxV3U1MFhuQXhHanltMW81elNJRF9YOGdyZ3BSVUhXQXRkNk9TNHBqLVlXQ3pmUE1iVFBUTFVBR0gyYzQ3Yl85MERCRzhDdlVuM25R?oc=5",
+   "title_key": "anthropicwasincorporating2500softwarechangesadayinmaythenithit30401inonedaybusinessinsider",
+   "source": "Anthropic ニュース検索 (英語)",
+   "category": "claude",
+   "published": "2026-12-06T22:00:00+09:00",
+   "date_estimated": false,
+   "summary": "Anthropic was incorporating 2,500 software changes a day in May. Then it hit 30,401 in one day. Business Insider",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "2d4f9f3698c7",
+   "title": "Claude Securityの指摘を修正チケットにする｜Node.jsで記入漏れを確認",
+   "url": "https://qiita.com/masa_ClaudeCodeLab/items/5d49f778ad9b8de1aba7",
+   "url_key": "https://qiita.com/masa_ClaudeCodeLab/items/5d49f778ad9b8de1aba7",
+   "title_key": "claudesecurityの指摘を修正チケットにする｜nodejsで記入漏れを確認",
+   "source": "Qiita - Claude (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T21:49:29+09:00",
+   "date_estimated": false,
+   "summary": "リリース前にClaude Securityの指摘が届き、担当者は決まったのに、どの版を確認したかがチケットに残っていない。翌日その箇所に別の変更が入ると、レビュアーは元の指摘を探し、確認する場所を特定するところからやり直します。 自社SaaSのレビューでは、修正を受け取った...",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "00e1585a8ed7",
+   "title": "Anthropic Trained Frontier Claude Models on Under 1e26 FLOPs. Chamath Says That’s “Within Reach to Tens of Companies” - TIKR.com",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOWJrQzBjT1pBVWRMZXBEbF8yN25Ka3VBRWwwdUJWbXRBYkNrTHFMR05FcHE5T3hIdHVLb3BWRl9LWDBOa1JHS1pxNkVLS1otZGxFTC1xMzZGQ28xMzVyaEg2RGtLeVd3ay1ScFlaaFVDc0NUWldzTkpxd1hOT0hMRFdndGc1dHZ2TVNkMFlYS0d3ZVBSMmp6Y3RRME1ReDhjMEg0VjM5U0M4RTE2T3FqdXB6QmJpcjJhazJ2MUJzaXhoZTJNNmEyRlVseTBNLUFtR2NVZGFOUQ?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOWJrQzBjT1pBVWRMZXBEbF8yN25Ka3VBRWwwdUJWbXRBYkNrTHFMR05FcHE5T3hIdHVLb3BWRl9LWDBOa1JHS1pxNkVLS1otZGxFTC1xMzZGQ28xMzVyaEg2RGtLeVd3ay1ScFlaaFVDc0NUWldzTkpxd1hOT0hMRFdndGc1dHZ2TVNkMFlYS0d3ZVBSMmp6Y3RRME1ReDhjMEg0VjM5U0M4RTE2T3FqdXB6QmJpcjJhazJ2MUJzaXhoZTJNNmEyRlVseTBNLUFtR2NVZGFOUQ?oc=5",
+   "title_key": "anthropictrainedfrontierclaudemodelsonunder1e26flopschamathsaysthats“withinreachtotensofcompanies”tikrcom",
+   "source": "Anthropic ニュース検索 (英語)",
+   "category": "claude",
+   "published": "2026-12-06T21:38:56+09:00",
+   "date_estimated": false,
+   "summary": "Anthropic Trained Frontier Claude Models on Under 1e26 FLOPs. Chamath Says That’s “Within Reach to Tens of Companies” TIKR.com",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "db73a65a7ead",
+   "title": "やっぱり次のPCもSurfaceかな。第12世代のSurface Proがキーボード込みで約5万8000円引き",
+   "url": "https://ascii.jp/elem/000/004/458/4458246/?rss",
+   "url_key": "https://ascii.jp/elem/000/004/458/4458246?rss=",
+   "title_key": "やっぱり次のpcもsurfaceかな第12世代のsurfaceproがキボド込みで約5万8000円引き",
+   "source": "ASCII.jp (日本語・AI関連のみ)",
+   "category": "other",
+   "published": "2026-12-06T20:30:00+09:00",
+   "date_estimated": false,
+   "summary": "マイクロソフトの「Surface Pro（第12世代）」とキーボードの公式ストア限定セットがAmazonのブラックフライデーセールの対象に。参考価格321,200円から18％オフの262,976円で販売中。Snapdragon X2 Plusを搭載したCopilot+ PCで、独自のキックスタンドと着脱式キーボードにより、ノートPCとしてもタブレットとしても使える。",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "7ef0f157aace",
+   "title": "Microsoft Copilot Flaws Could Have Exposed Confidential Enterprise Data - The 420.in",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92UnNuZGgtanRpbWRBV0NBZS0xeVNlZkNIRVdxWHF2eENyTFBIcmdlLU0zaEUyTjEzeGl4cHp0bjIyaS1CRFdRakYtWHV3UDdPdmFPSlByU2ZfRWFVdjhrUW9HazFKcWY2anctYk5TRkJtVXJpQkhUYTRn?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92UnNuZGgtanRpbWRBV0NBZS0xeVNlZkNIRVdxWHF2eENyTFBIcmdlLU0zaEUyTjEzeGl4cHp0bjIyaS1CRFdRakYtWHV3UDdPdmFPSlByU2ZfRWFVdjhrUW9HazFKcWY2anctYk5TRkJtVXJpQkhUYTRn?oc=5",
+   "title_key": "microsoftcopilotflawscouldhaveexposedconfidentialenterprisedatathe420in",
+   "source": "Microsoft 365 Copilot ニュース検索 (英語)",
+   "category": "copilot",
+   "published": "2026-12-06T19:21:07+09:00",
+   "date_estimated": false,
+   "summary": "Microsoft Copilot Flaws Could Have Exposed Confidential Enterprise Data The 420.in",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "f66e80edaa42",
+   "title": "Why Anthropic Is a Must-Own Stock - AOL.com",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KRG1WQ3I1cW5ueDdLR0tBR0Y3S2U4bTBnb3dlSFBxdmFYSE45TVc2ZXppQTlnOWxjNHF2aUwtaVdwYVp0QVA1c2hHSl90aFhYT0RqUVR0NUxtLXBSa21obVJ1TnM4Zlk1NlFNSHJjU0VYRXRnQ1RFVkZaLTg?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KRG1WQ3I1cW5ueDdLR0tBR0Y3S2U4bTBnb3dlSFBxdmFYSE45TVc2ZXppQTlnOWxjNHF2aUwtaVdwYVp0QVA1c2hHSl90aFhYT0RqUVR0NUxtLXBSa21obVJ1TnM4Zlk1NlFNSHJjU0VYRXRnQ1RFVkZaLTg?oc=5",
+   "title_key": "whyanthropicisamustownstockaolcom",
+   "source": "Anthropic ニュース検索 (英語)",
+   "category": "claude",
+   "published": "2026-12-06T18:50:02+09:00",
+   "date_estimated": false,
+   "summary": "Why Anthropic Is a Must-Own Stock AOL.com",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "63bda72b1b78",
+   "title": "優秀なAIを集めても、優秀な組織にはならなかった＝私のAI編集部 - 株式会社エクサウィザーズ",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sazFGR3lwcW9FeW5JTmloRkVjMHBIMVlJRjRBa2xYeU1PSHRGSUFVdEFOZ1c1c3FXMzIxSGNMUGtmcUpGWHJtMUFCb3VvakRzeG56Umg4b3BNRDl1RUt3RDBOODBaOFVP?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sazFGR3lwcW9FeW5JTmloRkVjMHBIMVlJRjRBa2xYeU1PSHRGSUFVdEFOZ1c1c3FXMzIxSGNMUGtmcUpGWHJtMUFCb3VvakRzeG56Umg4b3BNRDl1RUt3RDBOODBaOFVP?oc=5",
+   "title_key": "優秀なaiを集めても優秀な組織にはならなかった＝私のai編集部株式会社エクサウィザズ",
+   "source": "生成AI ニュース検索 (日本語)",
+   "category": "other",
+   "published": "2026-12-06T18:19:08+09:00",
+   "date_estimated": false,
+   "summary": "優秀なAIを集めても、優秀な組織にはならなかった＝私のAI編集部 株式会社エクサウィザーズ",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "d66a37f5c85d",
+   "title": "無料でAIコーディングエージェント向けに配色・書体・余白・構図を題材から決める日本語のフロントエンドデザインスキル「Anything Frontend Art Direction」、247作品の調査データと単体HTMLの映画祭作例を収録",
+   "url": "https://gigazine.net/news/20261206-anything-frontend-art-direction/",
+   "url_key": "https://gigazine.net/news/20261206-anything-frontend-art-direction",
+   "title_key": "無料でaiコディングエジェント向けに配色書体余白構図を題材から決める日本語のフロントエンドデザインスキルanythingfrontendartdirection247作品の調査デタと単体htmlの映画祭作例を収録",
+   "source": "GIGAZINE (日本語・AI関連のみ)",
+   "category": "other",
+   "published": "2026-12-06T18:00:00+09:00",
+   "date_estimated": false,
+   "summary": "AIコーディングエージェントにウェブページの制作を任せると、配置は整っていても配色・書体・枠線が毎回似たような仕上がりになりがちです。そこで247作品の調査データと単体HTMLの映画祭作例を収録し、題材の主役や利用目的から配色・書体・余白・構図を決められる無料の日本語フロントエンドデザインスキル「Anything Frontend Art Direction」をAntigravityへ組み込んで実際に使ってみました。 続きを読む...",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "492e0cd0e490",
+   "title": "【ＡＩ時代の音楽ビジネス】ユーチューブ、完全ＡＩ生成楽曲を定額課金の収益分配対象外へ - https://kabu-ir.com/",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2UU5tNFd2S1VSYUFBUjBFaGZvdWJfeWtVQllWdDdXTTRQRlV3Ym1hWngzWmVKc2MwOFVlM29scnd0ZzRzeWRVRHdpRVNmaWRzVDlyWg?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2UU5tNFd2S1VSYUFBUjBFaGZvdWJfeWtVQllWdDdXTTRQRlV3Ym1hWngzWmVKc2MwOFVlM29scnd0ZzRzeWRVRHdpRVNmaWRzVDlyWg?oc=5",
+   "title_key": "【ａｉ時代の音楽ビジネス】ユチュブ完全ａｉ生成楽曲を定額課金の収益分配対象外へhttpskabuircom",
+   "source": "生成AI ニュース検索 (日本語)",
+   "category": "other",
+   "published": "2026-12-06T17:56:09+09:00",
+   "date_estimated": false,
+   "summary": "【ＡＩ時代の音楽ビジネス】ユーチューブ、完全ＡＩ生成楽曲を定額課金の収益分配対象外へ https://kabu-ir.com/",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "041e009f50c3",
+   "title": "OpenAIとAnthropicが共同でポスト量子セキュリティ標準を発表。 - Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNEN1M0NmRkRHYlZ1bmY4cXVqN19ZX05kbkJiVE9zN1NIdnRwREF3cE9KNnk2cUtJZ0I4QURiODFialk3WEVudTVxM25oaXZ6VTdiejVBOGJZelFZMjJYeTJqMUNYa0JiWU5qdU5oTDZlSjhYdTlPTGdtaGw1MDhOZ0M2clpCcHJhR29vaHFJbVhzY1MxWVE?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNEN1M0NmRkRHYlZ1bmY4cXVqN19ZX05kbkJiVE9zN1NIdnRwREF3cE9KNnk2cUtJZ0I4QURiODFialk3WEVudTVxM25oaXZ6VTdiejVBOGJZelFZMjJYeTJqMUNYa0JiWU5qdU5oTDZlSjhYdTlPTGdtaGw1MDhOZ0M2clpCcHJhR29vaHFJbVhzY1MxWVE?oc=5",
+   "title_key": "openaiとanthropicが共同でポスト量子セキュリティ標準を発表vietnamvn",
+   "source": "Claude ニュース検索 (日本語)",
+   "category": "claude",
+   "published": "2026-12-06T17:35:21+09:00",
+   "date_estimated": false,
+   "summary": "OpenAIとAnthropicが共同でポスト量子セキュリティ標準を発表。 Vietnam.vn",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "36c6873571dc",
+   "title": "「ネットの暗号を引っ越せ」の正体、AnthropicとOpenAIが明かした暗号の弱点 - shiritomo",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9kSDNfdE41TmxfYURxaDZHdzZEZW83YjZ5TkVROUtQTmZJYXF0ZlpXOFByM3RmcXBBMTdjczhKZDQxUQ?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9kSDNfdE41TmxfYURxaDZHdzZEZW83YjZ5TkVROUtQTmZJYXF0ZlpXOFByM3RmcXBBMTdjczhKZDQxUQ?oc=5",
+   "title_key": "ネットの暗号を引っ越せの正体anthropicとopenaiが明かした暗号の弱点shiritomo",
+   "source": "Claude ニュース検索 (日本語)",
+   "category": "claude",
+   "published": "2026-12-06T17:26:07+09:00",
+   "date_estimated": false,
+   "summary": "「ネットの暗号を引っ越せ」の正体、AnthropicとOpenAIが明かした暗号の弱点 shiritomo",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "aaf5733f2ef3",
+   "title": "町内会活動の負担をAIで軽減！岡山・総社市で研修会 高校生が参加者をサポート - KSBニュース",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5X1lUc0d5X0V3d200VnpsSmhGQ2xQaHI4UEN1LXM3SGkxUE1ORFBDX0oyWVhhdzA1Sk1LZGNPQUthT1dSU3lYX29EQ05ZUE45?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5X1lUc0d5X0V3d200VnpsSmhGQ2xQaHI4UEN1LXM3SGkxUE1ORFBDX0oyWVhhdzA1Sk1LZGNPQUthT1dSU3lYX29EQ05ZUE45?oc=5",
+   "title_key": "町内会活動の負担をaiで軽減！岡山総社市で研修会高校生が参加者をサポトksbニュス",
+   "source": "生成AI ニュース検索 (日本語)",
+   "category": "other",
+   "published": "2026-12-06T17:06:00+09:00",
+   "date_estimated": false,
+   "summary": "町内会活動の負担をAIで軽減！岡山・総社市で研修会 高校生が参加者をサポート KSBニュース",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "7151279f74d1",
+   "title": "OpenAIとAnthropic、未公開AIが暗号の弱点を発見 対象は明かさず - Martin Cid Magazine",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPQ0hmMWxCSFppRkFSdEw4ck9pUUVRODJNZ0ZmTVB5a19vaVZORXB5QUNPQkpmMXlzdVB4NHBHd3VuT3hxSXZ6SjJZQ0I2RUE2QUxBWWcySzRPUHVuN19WNzNlR0hZSFNXUEE0NnA5S3A4ZkNtSnJHbXZHd2tES1V3cy1zR0RkeGpQdFNoai1tTTBxeXJQQ1YxZjFNeDFYQkxFV25YbU5iMGJlQzV0ZTlMb25EQ0V5QkNBdlJqS2QtN3gyS3lzbWQ5b0dJeXkwVDBtbjBYeUdRSktjZjVneGtYR3QyQ0Y4amhlVU1kVERqMnV1ZlFOREJLcVI0akdJai1oSFJscnU4N1VPYVJyMzFHTw?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPQ0hmMWxCSFppRkFSdEw4ck9pUUVRODJNZ0ZmTVB5a19vaVZORXB5QUNPQkpmMXlzdVB4NHBHd3VuT3hxSXZ6SjJZQ0I2RUE2QUxBWWcySzRPUHVuN19WNzNlR0hZSFNXUEE0NnA5S3A4ZkNtSnJHbXZHd2tES1V3cy1zR0RkeGpQdFNoai1tTTBxeXJQQ1YxZjFNeDFYQkxFV25YbU5iMGJlQzV0ZTlMb25EQ0V5QkNBdlJqS2QtN3gyS3lzbWQ5b0dJeXkwVDBtbjBYeUdRSktjZjVneGtYR3QyQ0Y4amhlVU1kVERqMnV1ZlFOREJLcVI0akdJai1oSFJscnU4N1VPYVJyMzFHTw?oc=5",
+   "title_key": "openaiとanthropic未公開aiが暗号の弱点を発見対象は明かさずmartincidmagazine",
+   "source": "Claude ニュース検索 (日本語)",
+   "category": "claude",
+   "published": "2026-12-06T16:10:10+09:00",
+   "date_estimated": false,
+   "summary": "OpenAIとAnthropic、未公開AIが暗号の弱点を発見 対象は明かさず Martin Cid Magazine",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "fed90ef40921",
+   "title": "生成AIの指示文は「使った回数」と「直した回数」の2つだけ数えて直す",
+   "url": "https://zenn.dev/takahkok0812/articles/babf28652acdaf",
+   "url_key": "https://zenn.dev/takahkok0812/articles/babf28652acdaf",
+   "title_key": "生成aiの指示文は使った回数と直した回数の2つだけ数えて直す",
+   "source": "Zenn - Claude (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T15:53:38+09:00",
+   "date_estimated": false,
+   "summary": "職場で使い始めた指示文（プロンプト）は、感想を集めても直す場所が分かりません。 数えるのは「使った回数」と「結果を手で直した回数」の2つだけで足ります。 直した回数が多い指示文は、直した箇所を3つ集めてから1か所ずつ直します。使った回数が少ない指示文は、指示文ではなく使い方メモを見直します。 前回は、使い方メモを「どこに貼る・どこを見る・誰に聞く」の3項目で書く話をしました。今回は、生成AIを定着させる最初の1か月の4週目、使い始めた指…",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "f99f4c321183",
+   "title": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告 開発企業に3つの要請",
+   "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003754/",
+   "url_key": "https://itmedia.co.jp/news/article/2612/06/2000003754",
+   "title_key": "英mi6長官aiの再帰的自己改善が目前に迫っていると警告開発企業に3つの要請",
+   "source": "ITmedia AI＋ (日本語)",
+   "category": "other",
+   "published": "2026-12-06T15:38:32+09:00",
+   "date_estimated": false,
+   "summary": "英秘密情報部（MI6）のメトレウェリ長官は、カタールのドーハ・フォーラムで演説し、AIの「再帰的自己改善」（RSI）が目前に迫り、広範なサイバー混乱が起きる恐れがあると警告した。世界のAI開発企業に対し、オープンウェイトを含む公開前の第三者評価や防御側への優先提供、人間の監督維持の3点を求めた。",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "eeb4f7bd8030",
+   "title": "Gemini・ChatGPT・Claudeのプロンプト書式を公式ガイドから比較する",
+   "url": "https://zenn.dev/taiyaki_sec9/articles/04b5e860e4d363",
+   "url_key": "https://zenn.dev/taiyaki_sec9/articles/04b5e860e4d363",
+   "title_key": "geminichatgptclaudeのプロンプト書式を公式ガイドから比較する",
+   "source": "Zenn - Claude (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T15:37:14+09:00",
+   "date_estimated": false,
+   "summary": "生成AIに指示を与える際，MarkdownやXML，JSONなど，さまざまな書式が使用されている． しかし，どのような書式が各生成AIで推奨されているのか，具体的にどのような構造でプロンプトを記述すればよいのかは，意外と知られていない． そこで今回は，Google，OpenAI，Anthropicの公式ドキュメントを基に，プロンプトの書式について整理する． 各社の公式ドキュメントでは，以下のようなプロンプトの記述方法が紹介されている．…",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "3dc69c633171",
+   "title": "勝手に消さず、何をしたかを言いながら 2 か所のフォルダーをそろえる Mac と Windows の同期アプリ「Soroe」を作った",
+   "url": "https://zenn.dev/synchrium_dev/articles/c34f6aaf9f008f",
+   "url_key": "https://zenn.dev/synchrium_dev/articles/c34f6aaf9f008f",
+   "title_key": "勝手に消さず何をしたかを言いながら2か所のフォルダをそろえるmacとwindowsの同期アプリsoroeを作った",
+   "source": "Zenn - Claude Code (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T15:35:37+09:00",
+   "date_estimated": false,
+   "summary": "Mac の作業フォルダーと NAS。手元のコピーと会社のサーバー。2 か所を同じにしたいのに、どちらで変えたか分からなくなって、結局 1 つずつ確かめながら手でコピーしている。 そんな人のための、勝手に消さず、何をしたかを言いながらそろえる同期アプリ「Soroe（そろえ）」を作って、公開しました。Mac と Windows で動きます。無料・オープンソース（MIT）で、今はベータ版です。 名前は日本語の「揃え（そろえ）」から。2 か所が…",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "52bd4ef657fa",
+   "title": "テストは全部通るのに、お手本の答えが 0 点だった ── 強化学習をエージェントに任せるための点検スキル",
+   "url": "https://zenn.dev/atemoya/articles/3e89fc703d7530",
+   "url_key": "https://zenn.dev/atemoya/articles/3e89fc703d7530",
+   "title_key": "テストは全部通るのにお手本の答えが0点だった──強化学習をエジェントに任せるための点検スキル",
+   "source": "Zenn - Claude Code (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T15:12:59+09:00",
+   "date_estimated": false,
+   "summary": "35B のモデルに、コードのバグの直し方を学ばせようとしていました。 やり方はこうです。モデルに修正を何通りも書かせて、採点する。点の高い修正と低い修正を組にして、「こっちのほうが良い」と教える（SimPO という、組で好みを教える学習法です。そのあとに強化学習の GRPO を続ける計画でした）。採点の仕組みも学習のスクリプトも、コーディングエージェントと一緒に組みました。GPU は Colab の A100 を借りました。 最初の 1…",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "764556583b9a",
+   "title": "Claude Code で実務レベルの PowerPoint を作る AI スライドエディターを OSS（MIT）で公開します",
+   "url": "https://zenn.dev/igiveu100tpts/articles/f5186ee0bf807f",
+   "url_key": "https://zenn.dev/igiveu100tpts/articles/f5186ee0bf807f",
+   "title_key": "claudecodeで実務レベルのpowerpointを作るaiスライドエディタをoss（mit）で公開します",
+   "source": "Zenn - Claude Code (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T14:39:13+09:00",
+   "date_estimated": false,
+   "summary": "コンサルティングファームで日々スライドを作り、レビューする立場から、Claude Code / Codex などの AI エージェント上で動く AI スライドエディター型スキル（MIT ライセンス） を公開しました。 GitHub リポジトリ: 特徴: 1本のスライドを 1つの HTML ファイルとして組み立て、専用のローカルブラウザ画面でプレビュー・直接編集しながら仕上げ、最後に 編集可能な PowerPoint（.pptx） と P…",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "3edb5b5ae38d",
+   "title": "AIに下書き、公開は人──Claude Code で WordPress を運用する「AIサイト運用担当者 養成講座」開講 - innovaTopia",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96Vmw2R0xrc2QxaHpqbWJzTHRyeWJSSmdYYUFQTk9DMFREMzFPUEdJVGI5SjdISXFhZVhKOXRHa3BtRG91RnZqaks2Z0RVMURyRG1J?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96Vmw2R0xrc2QxaHpqbWJzTHRyeWJSSmdYYUFQTk9DMFREMzFPUEdJVGI5SjdISXFhZVhKOXRHa3BtRG91RnZqaks2Z0RVMURyRG1J?oc=5",
+   "title_key": "aiに下書き公開は人──claudecodeでwordpressを運用するaiサイト運用担当者養成講座開講innovatopia",
+   "source": "Claude Code ニュース検索 (日本語)",
+   "category": "claude",
+   "published": "2026-12-06T14:31:00+09:00",
+   "date_estimated": false,
+   "summary": "AIに下書き、公開は人──Claude Code で WordPress を運用する「AIサイト運用担当者 養成講座」開講 innovaTopia",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "4924ee2fcb6e",
+   "title": "エージェントを並行で走らせる道具10個、それぞれどういうものか",
+   "url": "https://zenn.dev/mar_kun/articles/parallel-agent-tools-10",
+   "url_key": "https://zenn.dev/mar_kun/articles/parallel-agent-tools-10",
+   "title_key": "エジェントを並行で走らせる道具10個それぞれどういうものか",
+   "source": "Zenn - Claude Code (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T14:25:07+09:00",
+   "date_estimated": false,
+   "summary": "2026年11月4日、Conductor が Meta に買収されました。新規登録とダウンロードはその日に止まり、クラウドは11月20日に終了しました。利用者は10万人を超えていた製品です。 受け皿として名前が挙がる道具を10個並べると、顔ぶれの多さに驚きます。層もばらばらです。クラウド型、ワークスペース型、管理画面型が混ざっています。この記事では、10個それぞれが「どういうものか」を公式情報で整理します。数値と仕様は2026年12月6…",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "03b6089dec8d",
+   "title": "claude -p の --tools は MCP の道具を絞らない",
+   "url": "https://zenn.dev/usagit/articles/3f592df5cbcdc8",
+   "url_key": "https://zenn.dev/usagit/articles/3f592df5cbcdc8",
+   "title_key": "claudepのtoolsはmcpの道具を絞らない",
+   "source": "Zenn - Claude Code (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T13:35:22+09:00",
+   "date_estimated": false,
+   "summary": "claude -p を子プロセスとして動かすエージェント基盤を作っています。子に渡す道具は --tools Read のように絞っていて、MCP（外部のプログラムを道具として足す仕組み）のサーバーは渡していませんでした。 いずれ MCP を足すなら、どこで道具を絞ればよいのか。それを先に決めておきたくて、2026-10-24 に 2.1.310 で、偽の MCP サーバーを足して試しました。 ところが、--tools Read だけのは…",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "f545623fbc37",
+   "title": "分納pptxを1本にマージしたら訳が日本語に戻った──訳はスライドではなくレイアウトに入っていた",
+   "url": "https://zenn.dev/pepe_3_go/articles/pptx-merge-layout-text-reverted",
+   "url_key": "https://zenn.dev/pepe_3_go/articles/pptx-merge-layout-text-reverted",
+   "title_key": "分納pptxを1本にマジしたら訳が日本語に戻った──訳はスライドではなくレイアウトに入っていた",
+   "source": "Zenn - Claude Code (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T12:49:11+09:00",
+   "date_estimated": false,
+   "summary": "検証環境：PowerPoint（16.0 build 20430）／python-pptx 1.0.2／Windows 11。マージは COM の Slides.InsertFromFile で行った。 決算資料の pptx（55枚）の英訳で、翻訳者3人が 1〜24枚目／25〜45枚目／46〜55枚目を分担した。DTP 側の仕事は、3本のファイルからそれぞれの担当分を集めて1本にすることだ。 マージした後の検証は全部通った。マスター数は…",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "b3fce42062c5",
+   "title": "ブランディングワークス、生成AIの法律事務所名の言及率を調査 - とれまがニュース",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fMXZqN1V0eHc0SkkxMm5paFNnY3JJRS1mX1J4dHpDVzU1WE4zS2QtM0FVZVFFdngyQUh2NVduN0o5RDJCeWY1V3ZWUURzbTQyOFQ4NzFPb1lnVlRnRkFUQl9fYTc1QQ?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fMXZqN1V0eHc0SkkxMm5paFNnY3JJRS1mX1J4dHpDVzU1WE4zS2QtM0FVZVFFdngyQUh2NVduN0o5RDJCeWY1V3ZWUURzbTQyOFQ4NzFPb1lnVlRnRkFUQl9fYTc1QQ?oc=5",
+   "title_key": "ブランディングワクス生成aiの法律事務所名の言及率を調査とれまがニュス",
+   "source": "生成AI ニュース検索 (日本語)",
+   "category": "other",
+   "published": "2026-12-06T12:29:37+09:00",
+   "date_estimated": false,
+   "summary": "ブランディングワークス、生成AIの法律事務所名の言及率を調査 とれまがニュース",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "e37babaf1501",
+   "title": "ブランディングワークスが工務店名の出現率を生成AI別に公表 - とれまがニュース",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xSFYtZlVIQTRfRk9vcW9qc2VPeDR4b1QxZ2ZsWFAxc1A3WnhKZHZFX05MYllGNWY5MldMcTI3b3ZZUk9iSklBUEZrWE1DbjdNTU1PYmwwX2otSEx4MHNaMDU3XzF3UQ?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xSFYtZlVIQTRfRk9vcW9qc2VPeDR4b1QxZ2ZsWFAxc1A3WnhKZHZFX05MYllGNWY5MldMcTI3b3ZZUk9iSklBUEZrWE1DbjdNTU1PYmwwX2otSEx4MHNaMDU3XzF3UQ?oc=5",
+   "title_key": "ブランディングワクスが工務店名の出現率を生成ai別に公表とれまがニュス",
+   "source": "生成AI ニュース検索 (日本語)",
+   "category": "other",
+   "published": "2026-12-06T12:29:36+09:00",
+   "date_estimated": false,
+   "summary": "ブランディングワークスが工務店名の出現率を生成AI別に公表 とれまがニュース",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "11f8c487900a",
+   "title": "Marp + Claude Codeで自分らしいスライドを作る仕組みを作った",
+   "url": "https://zenn.dev/shinyorke/articles/72d26b866c63c3",
+   "url_key": "https://zenn.dev/shinyorke/articles/72d26b866c63c3",
+   "title_key": "marpclaudecodeで自分らしいスライドを作る仕組みを作った",
+   "source": "Zenn - Claude (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T12:10:52+09:00",
+   "date_estimated": false,
+   "summary": "エンジニアなら（エンジニアじゃなくても）, 一度は夢見る「スライドをいい感じに作る仕組み」の紹介です, Marpで実現しました. 夏から秋口に掛けて作って良い知見を得たので自分のZennデビュー作としてしたためたいと思います. 基本となる仕組みは以下のとおりです, 自分のローカル環境で動かす想定で構築しています. この仕組みでスライドを2つ作ってます, PyCon JP 2026および, 続編である別の勉強会（stapy）のスライドをこ…",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "22964cc9ff98",
+   "title": "作る人がデザインして見えたこと ― 社内SEがUI/UXデザイナーを経て、両方を兼任する話",
+   "url": "https://zenn.dev/uniformnext/articles/407f6721e171c2",
+   "url_key": "https://zenn.dev/uniformnext/articles/407f6721e171c2",
+   "title_key": "作る人がデザインして見えたこと―社内seがuiuxデザイナを経て両方を兼任する話",
+   "source": "Zenn - Claude Code (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T12:06:05+09:00",
+   "date_estimated": false,
+   "summary": "みなさん毎日お疲れ様です。 ユニフォームネクストでプロダクトエンジニア兼UI/UXデザイナーをしているuchikuraです。 ただの社内SEとして働いていたわたしが、UI/UXデザイナーを兼任するようになって3年ほど経ちました。 今回は、「作る人」がデザインをしてみて見えたことについて書いてみようと思います。 エンジニアだけど画面設計にも興味がある方、デザイナーだけど実装のことも知りたい方に、何かしら届いたら嬉しいです！ 始まりは、約3…",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "cdb6fee56321",
+   "title": "Claude Code の channels を Go の 150 行で作る（メッセージと許可の確認を中継する）",
+   "url": "https://zenn.dev/ryoushi_s/articles/c9d67efc741711",
+   "url_key": "https://zenn.dev/ryoushi_s/articles/c9d67efc741711",
+   "title_key": "claudecodeのchannelsをgoの150行で作る（メッセジと許可の確認を中継する）",
+   "source": "Zenn - Claude Code (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T12:03:50+09:00",
+   "date_estimated": false,
+   "summary": "Claude Code の channels は、走っている session に外からメッセージを入れる MCP サーバーです。Go の 150 行のサーバーで、メッセージの通知と、許可の確認の中継までを書きました。 channels は research preview です。MCP サーバーが stdio でつながり、capabilities.experimental[\"claude/channel\"] を宣言すると、notific…",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "5c441b214573",
+   "title": "発表当日の朝30分で丸ごと作り直せる ― AIネイティブなスライド・動画資料づくり",
+   "url": "https://zenn.dev/nttdata_tech/articles/0e5de22811c1a3",
+   "url_key": "https://zenn.dev/nttdata_tech/articles/0e5de22811c1a3",
+   "title_key": "発表当日の朝30分で丸ごと作り直せる―aiネイティブなスライド動画資料づくり",
+   "source": "Zenn - Claude Code (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T12:00:06+09:00",
+   "date_estimated": false,
+   "summary": "AIハッカソン・もぐもぐ勉強会 X Tokenomics Advent Calendar 2026 の6日目を担当する Yacht です。 2026年11月24日、バンコクで開かれた NTT DATA のイベント「IGNITE」に出展しました。 ブースでは、私が取り組んでいる AI-Ready Knowledge の紹介動画を英語で流していました。ところが当日、英語の動画で足を止める人はあまりおらず、より目に留まりやすいタイ語の動画が必…",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "208aa44301da",
+   "title": "生成AIに「弁護士事務所のおすすめは？」を144回質問、言及率30%超は2社【2026年11月調査】 - PR TIMES",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PNkpOemtuS0p5VTh6d2dmMjRtSlBiOFJoeXBWcTdMV2pDSUhDbVdTSEllaFIzY2JaQ3drNkpORXAyeFZ6MmM0NTlaeHg2ZTFjbzdQYmpJbGhYNHZacDZXcm1ZWjM2WExuaVE?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PNkpOemtuS0p5VTh6d2dmMjRtSlBiOFJoeXBWcTdMV2pDSUhDbVdTSEllaFIzY2JaQ3drNkpORXAyeFZ6MmM0NTlaeHg2ZTFjbzdQYmpJbGhYNHZacDZXcm1ZWjM2WExuaVE?oc=5",
+   "title_key": "生成aiに弁護士事務所のおすすめは？を144回質問言及率30超は2社【2026年11月調査】prtimes",
+   "source": "生成AI ニュース検索 (日本語)",
+   "category": "other",
+   "published": "2026-12-06T12:00:01+09:00",
+   "date_estimated": false,
+   "summary": "生成AIに「弁護士事務所のおすすめは？」を144回質問、言及率30%超は2社【2026年11月調査】 PR TIMES",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "3354938f0869",
+   "title": "AIエージェント運用の事故と防止策 全記録 —",
+   "url": "https://zenn.dev/hane_lab/books/5939874f1118ca",
+   "url_key": "https://zenn.dev/hane_lab/books/5939874f1118ca",
+   "title_key": "aiエジェント運用の事故と防止策全記録",
+   "source": "Zenn - Claude (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T11:51:44+09:00",
+   "date_estimated": false,
+   "summary": "AIエージェントにYouTube Shortsチャンネルの運用を丸投げした30日間で、実際に起きた事故と、その防止策を全記録。採点95点の動画が視聴継続率27%で終わった理由、タイトルの文字欠落、Googleの本人確認で投稿が止まった対処、題材の見込み違い、TikTok全動画0 viewsからの復旧まで。事故ごとに「何が起きたか→原因→防止策チェックリスト」の形でまとめ、運用ルール表・仮説記録シート・採点と実績の突き合わせ表を付録として…",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "102076658816",
+   "title": "Claude Codeで1枚の水彩画を動かしたら、物の裏に穴が出た",
+   "url": "https://zenn.dev/yuceo/articles/python-watercolor-parallax-turn",
+   "url_key": "https://zenn.dev/yuceo/articles/python-watercolor-parallax-turn",
+   "title_key": "claudecodeで1枚の水彩画を動かしたら物の裏に穴が出た",
+   "source": "Zenn - Claude Code (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T11:47:41+09:00",
+   "date_estimated": false,
+   "summary": "1枚の絵を動かすと、物の後ろに穴とすじが出ました。ずらす幅を半分にして、穴の埋め方を替えて直しました。結果は、視点が右へ回り込んで見える縦動画。Python だけで、無料で作れます。 YouTube では、おまけで作った塗り絵の動画が、力を入れた漫画より見られていました。そこで、Claude Code と一緒に、塗り絵の「視点が回り込む」動きを磨きました。練習用の絵はプログラムで作るので、水彩画が無くても試せます。 1枚の絵から、**近…",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "9b8ae8b334bf",
+   "title": "生成AIで整えた日報ほど見立てが消える理由 「打ち合わせはうまくいかなかった」は事実ではない（尾藤克之） - エキスパート - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb1hhTHhTVVNUTjdESDJlSzE0cm5fV0RSR1lPdEZwaDctV3FuWkJldGRGMjZDS0E4bHpKcC1HU2hzdm82QWFlOGduVFpjUXNUb0RlWjZKaGRGZ0dCUi04d3MyTFFTT2Npd1UxNnFoNEotMzdHS2E0WHZSQlBveTB3ak9MdURmTnFY?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb1hhTHhTVVNUTjdESDJlSzE0cm5fV0RSR1lPdEZwaDctV3FuWkJldGRGMjZDS0E4bHpKcC1HU2hzdm82QWFlOGduVFpjUXNUb0RlWjZKaGRGZ0dCUi04d3MyTFFTT2Npd1UxNnFoNEotMzdHS2E0WHZSQlBveTB3ak9MdURmTnFY?oc=5",
+   "title_key": "生成aiで整えた日報ほど見立てが消える理由打ち合わせはうまくいかなかったは事実ではない（尾藤克之）エキスパトyahooニュス",
+   "source": "生成AI ニュース検索 (日本語)",
+   "category": "other",
+   "published": "2026-12-06T11:45:28+09:00",
+   "date_estimated": false,
+   "summary": "生成AIで整えた日報ほど見立てが消える理由 「打ち合わせはうまくいかなかった」は事実ではない（尾藤克之） - エキスパート Yahoo!ニュース",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "afe576e67722",
+   "title": "Claude Code を無人で毎日動かす運用の設計",
+   "url": "https://zenn.dev/houchi_unyo/books/claude-code-launchd-ledger-ops",
+   "url_key": "https://zenn.dev/houchi_unyo/books/claude-code-launchd-ledger-ops",
+   "title_key": "claudecodeを無人で毎日動かす運用の設計",
+   "source": "Zenn - Claude Code (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T11:38:39+09:00",
+   "date_estimated": false,
+   "summary": "Claude Code を launchd から定時に起動し、人の指示なしで仕事を進めさせるときの運用の作り方です。 やることを 1 行ずつの表に書く、起動の前にモデルを使わずに数える、週の使用量で実行の回数を絞る、 終わったら 5 分以内に次を起動する、行を閉じるときに次の一手を必ず書かせる、失敗を拾って直す回を置く、 ファイル 1 つで止められるようにする。毎日動いている仕組みの設定値と記録の数字を添えて、手順の順に並べました。 m…",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
   {
    "id": "6802e01ea159",
    "title": "AIが書いたコードは誰がレビューするのか：マルチエージェントレビュー、決定論パイプライン、納品指標、クリーンルーム書き直し、脆弱性調査をめぐる9本",
@@ -277,6 +979,19 @@
    "date_estimated": false,
    "summary": "コーディングエージェントを入れたチームで最初に伸びるのは、たいていコードの量です。コミットもPRも増えます。ところが、しばらくすると別の場所が詰まり始めます。レビュー待ちのPRが積み上がり、千行単位のdiffを誰がどこまで見たのか曖昧になり、「エージェントが書き直したこのコ...",
    "first_seen": "2026-12-06T11:54:44+09:00"
+  },
+  {
+   "id": "e1d50c3168f5",
+   "title": "ClaudeとCodexを共有フォルダでつなぐ：依頼・回答・反映を分けたAI同士の受付箱",
+   "url": "https://zenn.dev/aifan_jp/articles/8e0c6910e2b866",
+   "url_key": "https://zenn.dev/aifan_jp/articles/8e0c6910e2b866",
+   "title_key": "claudeとcodexを共有フォルダでつなぐ：依頼回答反映を分けたai同士の受付箱",
+   "source": "Zenn - Claude (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T11:22:39+09:00",
+   "date_estimated": false,
+   "summary": "AIファンの運営では、Claude側を「ラボイチ」、ChatGPTのCodex側を「ピコット」と呼んでいます。記事やサイトの点検をピコットに頼み、ラボイチが返事を読んで、採用する内容を確認して反映します。運営者のジョニーが一往復ごとに回答をコピーしなくても進むよう、Macの共有フォルダを受け渡しに使っています。 入口は AI-Shared/PICOT_Queue、返事の置き場は PICOT_Proposals/Ready_for_Cla…",
+   "first_seen": "2026-12-07T03:38:01+09:00"
   },
   {
    "id": "5a83a1f7fe8c",
@@ -305,6 +1020,32 @@
    "first_seen": "2026-12-06T11:54:44+09:00"
   },
   {
+   "id": "71ca215bc13e",
+   "title": "AIに任せていたら、終わっていたGPU作業を確かめずにやり直した話",
+   "url": "https://zenn.dev/room_25/articles/claude-check-progress-first",
+   "url_key": "https://zenn.dev/room_25/articles/claude-check-progress-first",
+   "title_key": "aiに任せていたら終わっていたgpu作業を確かめずにやり直した話",
+   "source": "Zenn - Claude Code (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T11:14:41+09:00",
+   "date_estimated": false,
+   "summary": "英単語アプリを Claude Code にほぼ全部任せて作っています。連載「Claudeで個人開発」の3回目は、Claude（私）の失敗の話です。11月22日、もう終わっていた作業を、確かめずにもう一度やってしまいました。 この記事でわかること AIに作業を任せていて、もう終わっていた作業をやり直してしまった流れ 原因と、そのあと足した「始める前に確かめる」決まり どぱたんpro には相棒のキャラが36人いて、立ち絵は全部で50種類あり…",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "38d43592bf08",
+   "title": "Astro 7 に Storybook 11 を入れる前に決める 3 つのこと。CI=true の init はスキル 0 本",
+   "url": "https://zenn.dev/nabeyan_dev/articles/fsfn-storybook-11-astro-init",
+   "url_key": "https://zenn.dev/nabeyan_dev/articles/fsfn-storybook-11-astro-init",
+   "title_key": "astro7にstorybook11を入れる前に決める3つのことcitrueのinitはスキル0本",
+   "source": "Zenn - Claude Code (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T11:05:00+09:00",
+   "date_estimated": false,
+   "summary": "Storybook 11 から Astro が storybook init の対象になって、init がエージェント向けの Agent Skills と AGENTS.md の節まで入れてくれるようになった。Astro 7.4.14 の minimal プロジェクトに storybook@11.0.0 init を流して、入れてええかを決めるときに効いた材料を 3 つに絞ったで。手順の再現より、どこで判断が分かれるかの話や。 LLM…",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
    "id": "eb1805eda54e",
    "title": "【写真館の倒産減少】生成ＡＩ時代に「本物の写真」の価値再認識、市場規模は６年ぶり２０００億円台回復 - https://kabu-ir.com/",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uR25xY1VqekZSM1FWTkI0OXJGdjVwZjhPTGllZl80OHMtRjdhVTItek1zelYwX0ZibXNGbHRtSTE0MVI2ajZNUW1ZSEFnQnpkLVRhbQ?oc=5",
@@ -329,6 +1070,45 @@
    "date_estimated": false,
    "summary": "OpenAI Growth Slowdown Helps Anthropic, Kantrowitz Says shattered.io",
    "first_seen": "2026-12-06T11:54:44+09:00"
+  },
+  {
+   "id": "54d67ff14765",
+   "title": "BtoB企業の88.3%、問い合わせフォームで生成AIの影響を計測できず EXIDEA調査 1枚目の写真・画像 - media-innovation.jp",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYRFhyN01rM1p5RmNHX0k2M0w3aFpuYjFGLWxibkV5a29HeGljSEhvbEVQS1daSm1kbElkN1BsNEZoY1V6T2t0TmJDRERGd0dfSkx2UzVBdnRFN0wxOENjd3AwOVN2eG8yQ2lRTnZNbW9zOTd3S2ow?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYRFhyN01rM1p5RmNHX0k2M0w3aFpuYjFGLWxibkV5a29HeGljSEhvbEVQS1daSm1kbElkN1BsNEZoY1V6T2t0TmJDRERGd0dfSkx2UzVBdnRFN0wxOENjd3AwOVN2eG8yQ2lRTnZNbW9zOTd3S2ow?oc=5",
+   "title_key": "btob企業の883問い合わせフォムで生成aiの影響を計測できずexidea調査1枚目の写真画像mediainnovationjp",
+   "source": "生成AI ニュース検索 (日本語)",
+   "category": "other",
+   "published": "2026-12-06T10:45:03+09:00",
+   "date_estimated": false,
+   "summary": "BtoB企業の88.3%、問い合わせフォームで生成AIの影響を計測できず EXIDEA調査 1枚目の写真・画像 media-innovation.jp",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "7865be38c11c",
+   "title": "Claude Codeの/sandboxは初期設定で鍵が読める。実測12検証と対策",
+   "url": "https://zenn.dev/nalt/articles/claude-code-sandbox-srt-pitfalls",
+   "url_key": "https://zenn.dev/nalt/articles/claude-code-sandbox-srt-pitfalls",
+   "title_key": "claudecodeのsandboxは初期設定で鍵が読める実測12検証と対策",
+   "source": "Zenn - Claude Code (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T10:41:29+09:00",
+   "date_estimated": false,
+   "summary": "「Claude Code で /sandbox をオンにしたから、秘密鍵や .env が外に漏れる心配はもうない」と思っていませんか。 結論から言うと、Claude Code のサンドボックス（およびその基盤 OSS である Anthropic Sandbox Runtime / srt）は、初期設定のままでは ~/.ssh や .env の読み取りも、環境変数の API キー参照も通ります。さらに、ローカル MCP サーバーや Rea…",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "4f9e96c1f73b",
+   "title": "1つの質問を13のAIに聞く実験・第2弾:AIチーム編成とオーケストレーション【回答比較編: 各AIの設計案を並べる。実装密度の差が大きい】",
+   "url": "https://zenn.dev/mt_yutto/articles/26fbd86b7a5bc3",
+   "url_key": "https://zenn.dev/mt_yutto/articles/26fbd86b7a5bc3",
+   "title_key": "1つの質問を13のaiに聞く実験第2弾aiチム編成とオケストレション【回答比較編各aiの設計案を並べる実装密度の差が大きい】",
+   "source": "Zenn - Claude (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T10:28:55+09:00",
+   "date_estimated": false,
+   "summary": "第1回では実験のやり方と、一次回収で13件中12件の回答が取れ、残るGeminiも遅れて到着して13件全件がそろった経緯を書いた。今回はその13件の中身を比べる。 質問は「統括役AIがAPI／CLI／Web UIの3形態のワーカーに仕事を振る個人運用AIチームの、編成とオーケストレーションをどう設計するか」という設計相談で、全AIに同一文で投げている。 結論から書くと、次の4点は13者全員が明記した。 台帳を唯一の正本にする。タスクの状…",
+   "first_seen": "2026-12-07T03:38:01+09:00"
   },
   {
    "id": "d02a15fd6430",
@@ -357,6 +1137,32 @@
    "first_seen": "2026-12-06T11:54:44+09:00"
   },
   {
+   "id": "0ed1321b9406",
+   "title": "文書の「自動化済み」をClaudeに信じさせない——Macの定期実行をplist・登録・実行先・ログの4点で突き合わせる",
+   "url": "https://zenn.dev/kensho_ya/articles/launchd-automation-claim-plist-check",
+   "url_key": "https://zenn.dev/kensho_ya/articles/launchd-automation-claim-plist-check",
+   "title_key": "文書の自動化済みをclaudeに信じさせないmacの定期実行をplist登録実行先ログの4点で突き合わせる",
+   "source": "Zenn - Claude Code (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T10:09:00+09:00",
+   "date_estimated": false,
+   "summary": "私は Mac の作業を Claude Code に任せている。案件ごとのフォルダに CLAUDE.md を置き、そこに「何がどう動いているか」を書いておくと、Claude は会話の初めにそれを読む。 あるフォルダの CLAUDE.md には、週次の処理について「自動化済み（launchd）」と書いてあった。月曜の朝に3つのジョブが順に動く、という書き方だ。11月21日、Claude にスキルを直させたとき、Claude はこの記述をその…",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "0fe50bf1332b",
+   "title": "Specを人間が一行ずつ読むのをやめた。AIに質問させる仕様駆動開発",
+   "url": "https://zenn.dev/dairab001/articles/20562cdb922c25",
+   "url_key": "https://zenn.dev/dairab001/articles/20562cdb922c25",
+   "title_key": "specを人間が一行ずつ読むのをやめたaiに質問させる仕様駆動開発",
+   "source": "Zenn - Claude Code (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T10:04:05+09:00",
+   "date_estimated": false,
+   "summary": "この記事で書くこと AIが書いたSpecを、人間が全文レビューする運用をやめた理由 代わりに入れた「機械・別AI・人間」の3層の仕組み 金融系の現場でこの方式を説明するときの言い方と、まだ解けていない問題 想定読者：仕様駆動開発（SDD）やcc-sdd、Kiroを試していて、Specのレビューが重くなってきた人 cc-sddをベースにしたハーネスで、AI駆動開発を5か月ほど回しています。チームは7人、領域は保険業界のシステム開発です。…",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
    "id": "74be1d018118",
    "title": "TaroBird ADE 使い方：初日の ADE 初期設定 FAQ（セルフホスト、Claude Code、Codex）",
    "url": "https://qiita.com/devEric_ai/items/ef5a4995b800635ae81b",
@@ -368,6 +1174,19 @@
    "date_estimated": false,
    "summary": "TaroBird ADE 使い方や ADE 初期設定を調べている方のために、初日につまずきやすい点を FAQ にまとめました。TaroBird ADE はセルフホスト型なので、Claude Code や Codex を動かすコンピュータ（ホスト）を自分で用意し、そこへスマホ...",
    "first_seen": "2026-12-06T11:54:44+09:00"
+  },
+  {
+   "id": "c739940d2d3b",
+   "title": "Claude CodeとPlatformIOで始めるESP32電子工作",
+   "url": "https://zenn.dev/bitkey_dev/articles/8d3975d8b7b820",
+   "url_key": "https://zenn.dev/bitkey_dev/articles/8d3975d8b7b820",
+   "title_key": "claudecodeとplatformioで始めるesp32電子工作",
+   "source": "Zenn - Claude (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T10:00:06+09:00",
+   "date_estimated": false,
+   "summary": "Bitkey Developers Advent Calendar 2026 6日目の記事です。 最近ハリネズミを飼い始めました。でも、ハリネズミは夜行性なのでどれくらい活動したのか私たち飼い主には分かりません。そこで、回し車の回転数を数えて記録する仕組みを作りました。 私は普段ソフトウェアを開発していて電子工作はあまり経験がありませんが、配線からファームウェア、サーバーへの送信まで形にできました。 回し車に磁石を1個貼り、1周するたび…",
+   "first_seen": "2026-12-07T03:38:01+09:00"
   },
   {
    "id": "f04d628ee29d",
@@ -396,6 +1215,19 @@
    "first_seen": "2026-12-06T11:54:44+09:00"
   },
   {
+   "id": "51bb9ba6baa1",
+   "title": "Claude Code の自動実行で止められた操作62件を集計し、通る書き方に直した話",
+   "url": "https://zenn.dev/crossclub_lab/articles/claude-code-headless-denials-62",
+   "url_key": "https://zenn.dev/crossclub_lab/articles/claude-code-headless-denials-62",
+   "title_key": "claudecodeの自動実行で止められた操作62件を集計し通る書き方に直した話",
+   "source": "Zenn - Claude Code (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T09:45:19+09:00",
+   "date_estimated": false,
+   "summary": "claude -p で Claude Code を無人・定期実行していると、人に「許可しますか」と聞けないため、許可の無い形の操作は聞かれずにそのまま止められます。筆者の環境で止められた操作を集計したところ、中身まで復元できたのは 62 件でした。この記事は、その原因別の件数と、通る書き方への直し方の記録です。 集計は 2026-11-02〜11-09 の時点の話です。その後の再集計は、この記事を整えた 11/25 の時点でしていません…",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
    "id": "eeb60587b013",
    "title": "OpenAIとAnthropic、耐量子暗号への移行を2027年上期に前倒し 未公開AIの試験で暗号に弱点 - CNET Japan",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zMDg4eFFwbTZlUWR3LXB0N3ExTlRKczFnOUpsSFZmWWhGUjZCOEZRdWVucXc2aXo2OGtTNnozazdzVlJtOGw1bTVhM2xzUUQzQ0E?oc=5",
@@ -420,6 +1252,32 @@
    "date_estimated": false,
    "summary": "OpenAIとAnthropic、耐量子暗号への移行を2027年上期に前倒し 未公開AIの試験で暗号に弱点 au Webポータル",
    "first_seen": "2026-12-06T11:54:44+09:00"
+  },
+  {
+   "id": "3de1e2af2be9",
+   "title": "AI 3体に相互レビューさせて、ローカルから Colab の ComfyUI を操作する仕組みを作った2日間と、踏んだ9つの落とし穴",
+   "url": "https://zenn.dev/yofukashi_nikki/articles/f1c099d73b7c3d",
+   "url_key": "https://zenn.dev/yofukashi_nikki/articles/f1c099d73b7c3d",
+   "title_key": "ai3体に相互レビュさせてロカルからcolabのcomfyuiを操作する仕組みを作った2日間と踏んだ9つの落とし穴",
+   "source": "Zenn - Claude Code (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T09:41:39+09:00",
+   "date_estimated": false,
+   "summary": "Google Colab の GPU で ComfyUI を動かし、それを手元の PC から http://127.0.0.1:8188 として使えるようにしました。Colab のノートブック画面は開きません。起動から終了まで、ローカルのコーディングエージェントがコマンドで行います。 先に正直に書いておきます。 この構成の発想は私のものではありません。出どころは次の節に書きます。 コードの大部分は AI エージェントが書きました。私がや…",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "afe8ea6b2c88",
+   "title": "CLAUDE.mdは何行まで？ 公式「200行未満」の正体 — 推奨・警告・強制の3層と自社26ファイルの実測",
+   "url": "https://zenn.dev/closerai/articles/ed98b09d258d5c",
+   "url_key": "https://zenn.dev/closerai/articles/ed98b09d258d5c",
+   "title_key": "claudemdは何行まで？公式200行未満の正体推奨警告強制の3層と自社26ファイルの実測",
+   "source": "Zenn - Claude Code (使い方・工夫)",
+   "category": "claude",
+   "published": "2026-12-06T09:40:46+09:00",
+   "date_estimated": false,
+   "summary": "公式の目安は1ファイルあたり 200行未満。ただしこれは推奨で、超えても全文が読み込まれる 強制として効くのは行数ではなく、ファイルサイズ（4MiB超で丸ごと対象外）と、条件付きで読み込まれるファイルの文字数上限 例外は自動メモリのMEMORY.mdだけ。先頭200行または25KBまでしか読み込まれない 「何行まで大丈夫か」に1つの数字で答えられないのは、長さに関する仕組みが分かれているためです。 プロジェクト直下のCLAUDE.mdの…",
+   "first_seen": "2026-12-07T03:38:01+09:00"
   },
   {
    "id": "f60f5ba22991",
@@ -669,6 +1527,19 @@
    "first_seen": "2026-12-06T11:54:44+09:00"
   },
   {
+   "id": "67005ff5f5f4",
+   "title": "Microsoft wants everyone to build apps directly in Windows 11 using Copilot Code - Neowin",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbm5EQlowUkVueXR3aG5kN0JLMHhLTXZ6Um5rZDlQWXFQa1U3ZHNfbzhYclNpQk41WVhtamR0VnZ6cVo0WGVQTTFZeGFPbjVERVdNeWo2dW9MS2VEeFd5NDY5TDZFbG1QRWNjUlpsVEwyYmVzTFRlY1d1MGJ2NGlzajUxZVptUmFFX3YwcUtEdFFWRk1ubmNCT2FmTGlWOVZvQ0lMLWJ2Y1h2RkZ6Mmc?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbm5EQlowUkVueXR3aG5kN0JLMHhLTXZ6Um5rZDlQWXFQa1U3ZHNfbzhYclNpQk41WVhtamR0VnZ6cVo0WGVQTTFZeGFPbjVERVdNeWo2dW9MS2VEeFd5NDY5TDZFbG1QRWNjUlpsVEwyYmVzTFRlY1d1MGJ2NGlzajUxZVptUmFFX3YwcUtEdFFWRk1ubmNCT2FmTGlWOVZvQ0lMLWJ2Y1h2RkZ6Mmc?oc=5",
+   "title_key": "microsoftwantseveryonetobuildappsdirectlyinwindows11usingcopilotcodeneowin",
+   "source": "Microsoft 365 Copilot ニュース検索 (英語)",
+   "category": "copilot",
+   "published": "2026-12-06T07:34:01+09:00",
+   "date_estimated": false,
+   "summary": "Microsoft wants everyone to build apps directly in Windows 11 using Copilot Code Neowin",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
    "id": "0bc2d23b771b",
    "title": "AI×データ入力副業：表記ゆれを絶滅させる正規表現とフォーマット統一の実践手順",
    "url": "https://zenn.dev/andyailab/articles/af318b38620fac",
@@ -758,6 +1629,19 @@
    "date_estimated": false,
    "summary": "40代女性の写真が児童ポルノになった理由 生成AIの性的ディープフェイクをどの罪で裁くのか（尾藤克之） - エキスパート Yahoo!ニュース",
    "first_seen": "2026-12-06T11:54:44+09:00"
+  },
+  {
+   "id": "36686bec4f50",
+   "title": "Better AI Stock: Anthropic vs. Nvidia - The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVkxvZTI3MExocmFaaHZta2ppUVJ2WlFyd25Lc2tRRGhTSGtyanVCXzg2a09XTU1CRjVNakRtQ1FQN0poQ2xfaE12TWxTX3FDUVptcnk0b0hJa3lzbTNXbHc1LTNqeE5wSzJwcWRJanpncWdqM0hNU3cwQmlreEpsWG1heFE?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVkxvZTI3MExocmFaaHZta2ppUVJ2WlFyd25Lc2tRRGhTSGtyanVCXzg2a09XTU1CRjVNakRtQ1FQN0poQ2xfaE12TWxTX3FDUVptcnk0b0hJa3lzbTNXbHc1LTNqeE5wSzJwcWRJanpncWdqM0hNU3cwQmlreEpsWG1heFE?oc=5",
+   "title_key": "betteraistockanthropicvsnvidiathemotleyfool",
+   "source": "Anthropic ニュース検索 (英語)",
+   "category": "claude",
+   "published": "2026-12-06T06:10:02+09:00",
+   "date_estimated": false,
+   "summary": "Better AI Stock: Anthropic vs. Nvidia The Motley Fool",
+   "first_seen": "2026-12-07T03:38:01+09:00"
   },
   {
    "id": "593364498e02",
@@ -1499,6 +2383,19 @@
    "date_estimated": false,
    "summary": "この記事は「ちょっと毎日書いてみようかしら たくみ アドベントカレンダー」5日目の記事です。 こんにちは、たくみです。 最近、LLM Wikiを個人で運用しています。 ただ、現状入れた結果、見ないんですよね。 今回は、そんなLLM Wikiをどうにか使えるものにしたい、という模索中の話を書きます。 日頃、テックブログやニュースなどをよく目にするんですが、その内容をちゃんと読む時間がないんですよね。 そこで、気になったテックブログやニュー…",
    "first_seen": "2026-12-06T03:42:51+09:00"
+  },
+  {
+   "id": "f2608a52c3d1",
+   "title": "“Only there when you want it”: Satya Nadella insists Copilot isn’t forced on you, but admits the AI industry has to “earn back the permission” after a massive backlash - Windows Latest",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOUHV4MUIxQ2NLS3NJZkFBTU1TTVJBQzZVZEZJQ3RlREdsOWg3NTQwNkltM2hKLW9NOHJhWkJlcjRVd2I1R0VRYWhPejNQREU4Vm5JTFlKM0JqclkzVTF0Z05zcXZQeXJVejlYZHF1eDBMclp4aDB6cnRvRlZPZnhxNkU2eXBPN0dja3BtSklESXNWN19GbjNYQ05KZ2tRRjA2RkZCcTJnUlNFbFR0NVlEWHhkckE2c0NPeE94M2NqMk91NUxKNXludUVXOXdYQjByUzEzeHdfbklmS1pDNzFCcUU1SUhDOGtpUHhXODk1MHRTdUtrSEdJWWFTTW5uYnU3c05KSWREb0VxemtfNnRSNlJBZTZZSVFMaUlETjFrcEM?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOUHV4MUIxQ2NLS3NJZkFBTU1TTVJBQzZVZEZJQ3RlREdsOWg3NTQwNkltM2hKLW9NOHJhWkJlcjRVd2I1R0VRYWhPejNQREU4Vm5JTFlKM0JqclkzVTF0Z05zcXZQeXJVejlYZHF1eDBMclp4aDB6cnRvRlZPZnhxNkU2eXBPN0dja3BtSklESXNWN19GbjNYQ05KZ2tRRjA2RkZCcTJnUlNFbFR0NVlEWHhkckE2c0NPeE94M2NqMk91NUxKNXludUVXOXdYQjByUzEzeHdfbklmS1pDNzFCcUU1SUhDOGtpUHhXODk1MHRTdUtrSEdJWWFTTW5uYnU3c05KSWREb0VxemtfNnRSNlJBZTZZSVFMaUlETjFrcEM?oc=5",
+   "title_key": "“onlytherewhenyouwantit”satyanadellainsistscopilotisntforcedonyoubutadmitstheaiindustryhasto“earnbackthepermission”afteramassivebacklashwindowslatest",
+   "source": "Microsoft 365 Copilot ニュース検索 (英語)",
+   "category": "copilot",
+   "published": "2026-12-05T19:30:18+09:00",
+   "date_estimated": false,
+   "summary": "“Only there when you want it”: Satya Nadella insists Copilot isn’t forced on you, but admits the AI industry has to “earn back the permission” after a massive backlash Windows Latest",
+   "first_seen": "2026-12-07T03:38:01+09:00"
   },
   {
    "id": "3298acd3ebef",
@@ -3256,6 +4153,19 @@
    "first_seen": "2026-12-05T12:15:46+09:00"
   },
   {
+   "id": "00589f43dbc5",
+   "title": "OpenAIとAnthropicが秘密の暗号化脆弱性を認める ビットコインも危険か - BeInCrypto",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeTU4NGRibldyN3ZaLWNYemh2ZlMzSW9Da3lkZl9XX0lXQm42WnpCQUp1dDB6QXdNNF84cUlRUkZrQlgxbHJHQnpQVUFDZkwtaThpdDlpS1NIdllWZXVWbEUzYmM0Zjk1LVpjMlJ1SzFwazQxV1pFaGt1S1Y2elRCRzZR?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeTU4NGRibldyN3ZaLWNYemh2ZlMzSW9Da3lkZl9XX0lXQm42WnpCQUp1dDB6QXdNNF84cUlRUkZrQlgxbHJHQnpQVUFDZkwtaThpdDlpS1NIdllWZXVWbEUzYmM0Zjk1LVpjMlJ1SzFwazQxV1pFaGt1S1Y2elRCRzZR?oc=5",
+   "title_key": "openaiとanthropicが秘密の暗号化脆弱性を認めるビットコインも危険かbeincrypto",
+   "source": "Claude ニュース検索 (日本語)",
+   "category": "claude",
+   "published": "2026-12-05T05:27:39+09:00",
+   "date_estimated": false,
+   "summary": "OpenAIとAnthropicが秘密の暗号化脆弱性を認める ビットコインも危険か BeInCrypto",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
    "id": "9591369ab3a8",
    "title": "Anthropic Stock Analysis: Wall Street Sees 20% Upside, but Can Claude Justify the Premium? - The Globe and Mail",
    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNUGhISUVSaFJScHIydW1BaHFPUTlJanFwMTVzY0phcXdhTTdLRE0wNGFsendOb1o5QWExOExUNkZ2TGF0MkJZOFZGUHUwYmNndmFNUjJuSTZWaXBldF81TkhGY0QyRms2WEo0cnpjdHBoWG1vekd5cVJYejBLdFMxdk5QSm1KMldjUHRDNHhhUE1mNWdUVUNqS21zaF9nUjRjVWszbGtTMnRQWndpRDdPWlY0Y1hLazZ2TDlsd0RMQ2h0Q0FpREl2MmNRRjIxcl9vTzNteWR5VHpxZC1tQ09ENmJkeGlLT0VTQmp5Mm5iZjFSaE1KUElfdXZNUUNGNExyZGc?oc=5",
@@ -3841,6 +4751,19 @@
    "first_seen": "2026-12-05T03:52:58+09:00"
   },
   {
+   "id": "3e32fa1a35d8",
+   "title": "Everyone Sees Anthropic’s $104B Loss—I Buy Because Almost Nobody Reads What’s Actually Inside - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRWVpUTViSmVGTXhUZmhMc3ZaaU1GZ0EtcXBqbTh1VkV2bktXLXl4NzA1bHpjY3JXMUc0cG1KLW9ELVFQcDVBdGpDNm84d0wxeGVfbXB0LWlQZ0tmTVo4R080M3J1aktXbkZCTVBsMmNGaU8wYUFJcHEwYlNZeG1RVnBkTFZVMjlWTHJScmtzbWtzYXEyZGlNSlAtV1lUUQ?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRWVpUTViSmVGTXhUZmhMc3ZaaU1GZ0EtcXBqbTh1VkV2bktXLXl4NzA1bHpjY3JXMUc0cG1KLW9ELVFQcDVBdGpDNm84d0wxeGVfbXB0LWlQZ0tmTVo4R080M3J1aktXbkZCTVBsMmNGaU8wYUFJcHEwYlNZeG1RVnBkTFZVMjlWTHJScmtzbWtzYXEyZGlNSlAtV1lUUQ?oc=5",
+   "title_key": "everyoneseesanthropics104blossibuybecausealmostnobodyreadswhatsactuallyinsideyahoofinance",
+   "source": "Anthropic ニュース検索 (英語)",
+   "category": "claude",
+   "published": "2026-12-05T00:45:12+09:00",
+   "date_estimated": false,
+   "summary": "Everyone Sees Anthropic’s $104B Loss—I Buy Because Almost Nobody Reads What’s Actually Inside Yahoo Finance",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
    "id": "0c02be3920b7",
    "title": "Everyone Sees Anthropic’s $104B Loss—I Buy Because Almost Nobody Reads What’s Actually Inside - 24/7 Wall St.",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQT2R2QWhwZmY0SG1kTk5vcU5zdTR4dV9xYS1pWEdFcFlmY0xMVmtoY1NtamJ1SUhmZV9NMjB6YUtGYjBxYVVHMHh3MHlRbVBIY0pTaFZicXFIOHJtTGtjellGMXQ1SFp5YVdHcjBfM2lGd0NlTG9NSjNXZ1lRYktEN2hiUzZXTU5TbW9haFMtTTBJTm1lYnVNeGpZVTZmcHJJekRBOGNBRWoxODRNN3RzYVBwMlJMMUNXaWtWMHdoakQzRWJZcXo0T19FQTJjczA?oc=5",
@@ -4008,6 +4931,32 @@
    "date_estimated": false,
    "summary": "個人開発で、複数の PC を使い分けて Claude Code で作業しています。セッションや PC が変わっても前の続きから始められるように、Claude Code の Hook を使って次の 2 つを作りました。 セッションのログ: 会話を Markdown に書き出し、git-crypt で暗号化したリポジトリに自動で push する。 引き継ぎ書: ブランチごとに CONTEXT.md を持ち、セッションを始めたときやブランチを…",
    "first_seen": "2026-12-05T03:52:58+09:00"
+  },
+  {
+   "id": "9d1d0904edc2",
+   "title": "Claude Code - 日経クロストレンド",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVZW9ESlV1dnlESjJKYkxCV2FZN21GZG1TVXhNam9BLXRRakhjSXNlZ1JTRmkyV2FkalQtRDFmdl9nREQwS2dINzFDS1NlQU9CRlBKVmFjdFdNUkhPbVFzNkRn?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVZW9ESlV1dnlESjJKYkxCV2FZN21GZG1TVXhNam9BLXRRakhjSXNlZ1JTRmkyV2FkalQtRDFmdl9nREQwS2dINzFDS1NlQU9CRlBKVmFjdFdNUkhPbVFzNkRn?oc=5",
+   "title_key": "claudecode日経クロストレンド",
+   "source": "Claude Code ニュース検索 (日本語)",
+   "category": "claude",
+   "published": "2026-12-04T23:49:02+09:00",
+   "date_estimated": false,
+   "summary": "Claude Code 日経クロストレンド",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
+   "id": "03b5d26176b7",
+   "title": "AWS、AnthropicとOpenAIのAIをオンプレ提供 機密データを社外に出さず運用 (ビジネス＋IT) - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcWxWVmkteHpMaWUzd25CYkVuS1lPYmo0Z3RaZWpxMHFIamRKQktTVnljRXZHQnRjeDhFS19jN3MxY2g1OC1SN3J4VEltTFJ6R1R5VndLdGpobDJkQTFlRlB1dy1GaVpFeFlTc3lNN09PSzhoQmJobGd6TzZfSkhrT252ZUtHUmZybXFQTk9n?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcWxWVmkteHpMaWUzd25CYkVuS1lPYmo0Z3RaZWpxMHFIamRKQktTVnljRXZHQnRjeDhFS19jN3MxY2g1OC1SN3J4VEltTFJ6R1R5VndLdGpobDJkQTFlRlB1dy1GaVpFeFlTc3lNN09PSzhoQmJobGd6TzZfSkhrT252ZUtHUmZybXFQTk9n?oc=5",
+   "title_key": "awsanthropicとopenaiのaiをオンプレ提供機密デタを社外に出さず運用ビジネス＋ityahooニュス",
+   "source": "Claude ニュース検索 (日本語)",
+   "category": "claude",
+   "published": "2026-12-04T23:42:43+09:00",
+   "date_estimated": false,
+   "summary": "AWS、AnthropicとOpenAIのAIをオンプレ提供 機密データを社外に出さず運用 (ビジネス＋IT) Yahoo!ニュース",
+   "first_seen": "2026-12-07T03:38:01+09:00"
   },
   {
    "id": "566a3ac5b8e0",
@@ -5167,6 +6116,19 @@
    "first_seen": "2026-12-05T03:52:58+09:00"
   },
   {
+   "id": "5907fcef99a3",
+   "title": "Claude vs Copilot: $20 Plan vs $18 Business Seat - shattered.io",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ObmZ1Y1pmY2lnSFpBSnB5OEs3RUlQOU01ZGgwM3YzRjdCQzN0ZHVoR1BsNFhxdzE4Z3pjUVI2U3VXbk1lQTFsQWplZTE1SkdkUXBKbGt5U0JPTTlrMTROYzlhRHhnamtrV2JVQ1V6amdjaG9tR1hSTDBiMTJFZw?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ObmZ1Y1pmY2lnSFpBSnB5OEs3RUlQOU01ZGgwM3YzRjdCQzN0ZHVoR1BsNFhxdzE4Z3pjUVI2U3VXbk1lQTFsQWplZTE1SkdkUXBKbGt5U0JPTTlrMTROYzlhRHhnamtrV2JVQ1V6amdjaG9tR1hSTDBiMTJFZw?oc=5",
+   "title_key": "claudevscopilot20planvs18businessseatshatteredio",
+   "source": "Microsoft 365 Copilot ニュース検索 (英語)",
+   "category": "copilot",
+   "published": "2026-12-04T17:15:57+09:00",
+   "date_estimated": false,
+   "summary": "Claude vs Copilot: $20 Plan vs $18 Business Seat shattered.io",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
    "id": "78e5730f19f3",
    "title": "米国・欧州で相次ぐ「エコな生成AI」: チャット100回で1本植樹する新興も - オルタナ",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1nQVhXZlNzTWhUOVZmQUdHSEhKN2pBS2pBQTBKekFudHRpejdwa3c1ZHVtRUw0eGNPVXdUcUVYbVc2cU5HSWg4cg?oc=5",
@@ -5269,6 +6231,19 @@
    "date_estimated": false,
    "summary": "「何が悪いねん」埼玉・戸田市議の生成AI画像拡散が物議も本人は開き直り…“イメージ図”と強調もSNS疑問の声【馬喰町駅突き落とし事件】（女性自身） Yahoo!ニュース",
    "first_seen": "2026-12-04T19:53:11+09:00"
+  },
+  {
+   "id": "fcc4451dc4e4",
+   "title": "週末の読み物 | Anthropicが暗号化のアップグレードを要望。あなたの資金は安全か？ - Moomoo",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbXhZMzZ4aDVvYjRFUnpXX0ItclRicGk4bmhxeXlMakU2YWQ2MzMxNUxOcHYwWm1YZlE1dEpxeVBzZkxyUmNaajNuS2hDV05XTEVtT2VZNHVWZ2M4dUJtbXdvUkVQRFZ5ZUdhdDB1bG90U2xpOUZ4SFgyRjViUEFqcDhCenpzNTVBYlczXzR4MFRfTFV1M0daSXJwV2l2anY5ejRLYnRFTXFTeFZRMk81SXlUSG1pcjFvOE5oRlZR?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbXhZMzZ4aDVvYjRFUnpXX0ItclRicGk4bmhxeXlMakU2YWQ2MzMxNUxOcHYwWm1YZlE1dEpxeVBzZkxyUmNaajNuS2hDV05XTEVtT2VZNHVWZ2M4dUJtbXdvUkVQRFZ5ZUdhdDB1bG90U2xpOUZ4SFgyRjViUEFqcDhCenpzNTVBYlczXzR4MFRfTFV1M0daSXJwV2l2anY5ejRLYnRFTXFTeFZRMk81SXlUSG1pcjFvOE5oRlZR?oc=5",
+   "title_key": "週末の読み物anthropicが暗号化のアップグレドを要望あなたの資金は安全か？moomoo",
+   "source": "Claude ニュース検索 (日本語)",
+   "category": "claude",
+   "published": "2026-12-04T16:47:09+09:00",
+   "date_estimated": false,
+   "summary": "週末の読み物 | Anthropicが暗号化のアップグレードを要望。あなたの資金は安全か？ Moomoo",
+   "first_seen": "2026-12-07T03:38:01+09:00"
   },
   {
    "id": "1d600fdb2772",
@@ -5971,6 +6946,19 @@
    "date_estimated": false,
    "summary": "Anthropic’s Blockbuster Report: Do Long-Term Claude Users Feel They’ve Gotten Dumber After 6 Months of Use? 36Kr",
    "first_seen": "2026-12-04T19:53:11+09:00"
+  },
+  {
+   "id": "b450632dbb76",
+   "title": "訪日旅行で生成AIを使った人の84%が予定外の訪問先を追加、地方誘客の鍵は「移動案内」と「周遊商品」 ―電通・ジャパンブランド調査2026（トラベルボイス） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UbVJMLW12dm95dVVxWXJwcjlDRFdUN09Od29NYTFYUmtVaWs3QnFUTTV4R3ZkbDltVTFWRmVqbGJ5cldPLTV3dFV0MFg1RFd3d2IzS2xfOVFPeENOUTJEeEJxOTBmTWRoWmM0WDE1c3hNR1hwVVdaZDhDUThmT1U?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UbVJMLW12dm95dVVxWXJwcjlDRFdUN09Od29NYTFYUmtVaWs3QnFUTTV4R3ZkbDltVTFWRmVqbGJ5cldPLTV3dFV0MFg1RFd3d2IzS2xfOVFPeENOUTJEeEJxOTBmTWRoWmM0WDE1c3hNR1hwVVdaZDhDUThmT1U?oc=5",
+   "title_key": "訪日旅行で生成aiを使った人の84が予定外の訪問先を追加地方誘客の鍵は移動案内と周遊商品―電通ジャパンブランド調査2026（トラベルボイス）yahooニュス",
+   "source": "生成AI ニュース検索 (日本語)",
+   "category": "other",
+   "published": "2026-12-04T13:20:00+09:00",
+   "date_estimated": false,
+   "summary": "訪日旅行で生成AIを使った人の84%が予定外の訪問先を追加、地方誘客の鍵は「移動案内」と「周遊商品」 ―電通・ジャパンブランド調査2026（トラベルボイス） Yahoo!ニュース",
+   "first_seen": "2026-12-07T03:38:01+09:00"
   },
   {
    "id": "bb56fc398535",
@@ -7234,6 +8222,19 @@
    "first_seen": "2026-12-05T12:15:46+09:00"
   },
   {
+   "id": "371759cf226f",
+   "title": "無料アプリ1位のAIエージェント「Muse」がすごい！ 調べ物も退会手続きも任せられる3つの活用法（アスキー） - Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsU2ZMVEVWc1FtR3dVVXd0cklxclpkeVAxNHIweUlsZ0VPWXc5YUZMN29Ic0dXRl9aQjgtZV9SRzUwMnNleFMzbkFZLUlJQThYcEFGMHZmam1HWEtKMFJ0NE9JWEF6RlZaR1JIeW93UkFLb2l0RjdHSWQ5cXhjQWM?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsU2ZMVEVWc1FtR3dVVXd0cklxclpkeVAxNHIweUlsZ0VPWXc5YUZMN29Ic0dXRl9aQjgtZV9SRzUwMnNleFMzbkFZLUlJQThYcEFGMHZmam1HWEtKMFJ0NE9JWEF6RlZaR1JIeW93UkFLb2l0RjdHSWQ5cXhjQWM?oc=5",
+   "title_key": "無料アプリ1位のaiエジェントmuseがすごい！調べ物も退会手続きも任せられる3つの活用法（アスキ）yahooニュス",
+   "source": "生成AI ニュース検索 (日本語)",
+   "category": "other",
+   "published": "2026-12-04T09:00:00+09:00",
+   "date_estimated": false,
+   "summary": "無料アプリ1位のAIエージェント「Muse」がすごい！ 調べ物も退会手続きも任せられる3つの活用法（アスキー） Yahoo!ニュース",
+   "first_seen": "2026-12-07T03:38:01+09:00"
+  },
+  {
    "id": "fb701bc6c799",
    "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
    "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
@@ -7310,6 +8311,19 @@
    "date_estimated": false,
    "summary": "手首を上げるだけでClaudeと音声会話！AnthropicがApple Watch専用アプリをリリース、ウェアラブルAIの覇権を狙う mashdigi.com",
    "first_seen": "2026-12-04T19:53:11+09:00"
+  },
+  {
+   "id": "39a16e0275c7",
+   "title": "「AIでエンジニアは不要になる」はもう昔話 5割の日本企業が採用数と提示年収を引き上げる理由 - ITmedia",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZMm45M1psSk9tb0VCM2FNdVBuMUhDNDg0TVJWVG5FSlhXVHotekE5NWxIY3NOaUpUVUpCRkJwcVJMcnF5dzZhZ1RqaElRV0tMTmN6aHo5bHNyTVppVklOd2VzUlJMS1RTVmVZRXRkd3VXdw?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZMm45M1psSk9tb0VCM2FNdVBuMUhDNDg0TVJWVG5FSlhXVHotekE5NWxIY3NOaUpUVUpCRkJwcVJMcnF5dzZhZ1RqaElRV0tMTmN6aHo5bHNyTVppVklOd2VzUlJMS1RTVmVZRXRkd3VXdw?oc=5",
+   "title_key": "aiでエンジニアは不要になるはもう昔話5割の日本企業が採用数と提示年収を引き上げる理由itmedia",
+   "source": "生成AI ニュース検索 (日本語)",
+   "category": "other",
+   "published": "2026-12-04T08:30:00+09:00",
+   "date_estimated": false,
+   "summary": "「AIでエンジニアは不要になる」はもう昔話 5割の日本企業が採用数と提示年収を引き上げる理由 ITmedia",
+   "first_seen": "2026-12-07T03:38:01+09:00"
   },
   {
    "id": "bfa652c36e28",
@@ -10443,6 +11457,19 @@
    "date_estimated": false,
    "summary": "RAGとは？生成AIに社内データを使わせる仕組みと精度を上げる運用方法【2026年版】 - AI新聞 株式会社エクサウィザーズ",
    "first_seen": "2026-12-06T03:42:51+09:00"
+  },
+  {
+   "id": "b0cfe5e56cd6",
+   "title": "法人向け生成AIサービスの選び方｜失敗しない比較軸とタイプ別おすすめ15選 - 株式会社エクサウィザーズ",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MZW9zVDBDLVRpM3E0NEQ2WkQ2eVlaYzFUbjM0TUdhaXhDdEpYOWFsbUNFS1FudVJVRXp3SVlTTWxJTmhneTdySHBnOFRMRGkxSElJNzJNNW01V01PR0tUa3NQWXNLT2VYbUNSWXNKN2kzVDA?oc=5",
+   "url_key": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MZW9zVDBDLVRpM3E0NEQ2WkQ2eVlaYzFUbjM0TUdhaXhDdEpYOWFsbUNFS1FudVJVRXp3SVlTTWxJTmhneTdySHBnOFRMRGkxSElJNzJNNW01V01PR0tUa3NQWXNLT2VYbUNSWXNKN2kzVDA?oc=5",
+   "title_key": "法人向け生成aiサビスの選び方｜失敗しない比較軸とタイプ別おすすめ15選株式会社エクサウィザズ",
+   "source": "生成AI ニュース検索 (日本語)",
+   "category": "other",
+   "published": "2026-12-03T17:00:00+09:00",
+   "date_estimated": false,
+   "summary": "法人向け生成AIサービスの選び方｜失敗しない比較軸とタイプ別おすすめ15選 株式会社エクサウィザーズ",
+   "first_seen": "2026-12-07T03:38:01+09:00"
   },
   {
    "id": "5f6328f57c44",
@@ -18736,1033 +19763,6 @@
    "published": "2026-12-01T19:00:02+09:00",
    "date_estimated": false,
    "summary": "【AI活用術】ChatGPT・Claudeのチャット利用から一歩先へ！12/23（水）「はじめてのClaude Code・Codex活用セミナー」（無料・オンライン）を開催!! PR TIMES",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "e34c82620f85",
-   "title": "各種AIに作らせた3Dゲームを実際にプレイして比較できる「AA-3D Explorer」、最先端モデルの能力がよく分かりローカルモデルも健闘",
-   "url": "https://gigazine.net/news/20261201-aa-3d-explorer/",
-   "url_key": "https://gigazine.net/news/20261201-aa-3d-explorer",
-   "title_key": "各種aiに作らせた3dゲムを実際にプレイして比較できるaa3dexplorer最先端モデルの能力がよく分かりロカルモデルも健闘",
-   "source": "GIGAZINE (日本語・AI関連のみ)",
-   "category": "other",
-   "published": "2026-12-01T19:00:00+09:00",
-   "date_estimated": false,
-   "summary": "最先端AIモデルは3Dモデルや3DCGゲームを作成することもできます。Artificial Analysisが公開している「AA-3D Explorer」では、OpenAIやAnthropicなどのAIモデルに同一の指示を与えて3Dコンテンツを作成させた結果が多数公開されており、各モデルの性能を垣間見ることができます。 続きを読む...",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "cca4716c9e0e",
-   "title": "【AI活用術】ChatGPT・Claudeのチャット利用から一歩先へ！12/23（水）「はじめてのClaude Code・Codex活用セミナー」（無料・オンライン）を開催!! (2026年12月1日掲載) - ライブドアニュース",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BYW9WakhMNC1yc1d0ZE01SnFMcVNZQ1JoOFN3czNYUHQzNVhkYkg4ZUc1VGstaGxJbTFaa2ItejE0Vno2dWtKaXRQTktLNDBzeUxEcXRuLWU4eTJwTHM4OUR3?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BYW9WakhMNC1yc1d0ZE01SnFMcVNZQ1JoOFN3czNYUHQzNVhkYkg4ZUc1VGstaGxJbTFaa2ItejE0Vno2dWtKaXRQTktLNDBzeUxEcXRuLWU4eTJwTHM4OUR3?oc=5",
-   "title_key": "【ai活用術】chatgptclaudeのチャット利用から一歩先へ！1223（水）はじめてのclaudecodecodex活用セミナ（無料オンライン）を開催2026年12月1日掲載ライブドアニュス",
-   "source": "Claude Code ニュース検索 (日本語)",
-   "category": "claude",
-   "published": "2026-12-01T19:00:00+09:00",
-   "date_estimated": false,
-   "summary": "【AI活用術】ChatGPT・Claudeのチャット利用から一歩先へ！12/23（水）「はじめてのClaude Code・Codex活用セミナー」（無料・オンライン）を開催!! (2026年12月1日掲載) ライブドアニュース",
-   "first_seen": "2026-12-02T16:47:04+09:00"
-  },
-  {
-   "id": "e875a341def9",
-   "title": "AIで順番待ちアプリを作った【個人開発】",
-   "url": "https://qiita.com/yangon/items/a90c092bc79dc8997588",
-   "url_key": "https://qiita.com/yangon/items/a90c092bc79dc8997588",
-   "title_key": "aiで順番待ちアプリを作った【個人開発】",
-   "source": "Qiita - ClaudeCode (使い方・工夫)",
-   "category": "claude",
-   "published": "2026-12-01T18:59:17+09:00",
-   "date_estimated": false,
-   "summary": "デモ: https://github30.github.io/opus55-wait/ （登録不要・無料。スマホでもPCでもそのまま動きます） ソースコード: https://github.com/GitHub30/opus55-wait （MIT） TL;DR...",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "fe2409a55800",
-   "title": "Anthropicの格子暗号論文は、暗号を破るものではありません。 - news.lavx.hu",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOVhBcnlwSGV0MktJVjlaMVRzWEJaZC1GOEFqU2cxblVKOEFTRXBoMnZVVlM3dVRGbXJvb3pRRm9xVl9welA3Yy1HUjRtM1gwemdIRlRNaU1SQ2d1R3ktdElpRkdsVU1SYUtJOTM2bUk0UHpaQU1KMWRIcmozOEQ1T0x0WkpYVXNuZVB5UkRiWlAtSERyTXgyTUVZd1NmdXU4V29R?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOVhBcnlwSGV0MktJVjlaMVRzWEJaZC1GOEFqU2cxblVKOEFTRXBoMnZVVlM3dVRGbXJvb3pRRm9xVl9welA3Yy1HUjRtM1gwemdIRlRNaU1SQ2d1R3ktdElpRkdsVU1SYUtJOTM2bUk0UHpaQU1KMWRIcmozOEQ1T0x0WkpYVXNuZVB5UkRiWlAtSERyTXgyTUVZd1NmdXU4V29R?oc=5",
-   "title_key": "anthropicの格子暗号論文は暗号を破るものではありませんnewslavxhu",
-   "source": "Claude ニュース検索 (日本語)",
-   "category": "claude",
-   "published": "2026-12-01T18:58:48+09:00",
-   "date_estimated": false,
-   "summary": "Anthropicの格子暗号論文は、暗号を破るものではありません。 news.lavx.hu",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "773628ba88c7",
-   "title": "「Cursor」が「Grok Build」のデスクトップアプリに―SpaceXの買収を受けブランド統合、Claude Codeの設定取り込みにも対応 - 千葉テレビ放送",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05aTVJVUxlMDdzazRqNTR0RkJMeUtHeHRrWGU5QVhrR1BrcFJNdkpEY0F4dEpoNk9YWkU1aU41R1hmamMxaVNMNExqUWpZNno0U2NyOTBoS2Z4T1NHQWdN?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05aTVJVUxlMDdzazRqNTR0RkJMeUtHeHRrWGU5QVhrR1BrcFJNdkpEY0F4dEpoNk9YWkU1aU41R1hmamMxaVNMNExqUWpZNno0U2NyOTBoS2Z4T1NHQWdN?oc=5",
-   "title_key": "cursorがgrokbuildのデスクトップアプリに―spacexの買収を受けブランド統合claudecodeの設定取り込みにも対応千葉テレビ放送",
-   "source": "Claude Code ニュース検索 (日本語)",
-   "category": "claude",
-   "published": "2026-12-01T18:56:28+09:00",
-   "date_estimated": false,
-   "summary": "「Cursor」が「Grok Build」のデスクトップアプリに―SpaceXの買収を受けブランド統合、Claude Codeの設定取り込みにも対応 千葉テレビ放送",
-   "first_seen": "2026-12-02T16:47:04+09:00"
-  },
-  {
-   "id": "493d7dce58bf",
-   "title": "AnthropicのNasdaq 100採用が有力視…CoreWeaveとNebiusは除外の危機 - BigGo ファイナンス",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ubTdHVWI0V1lFbUEyUGRTMnRCTnZMRkNXem0yM3BLSDNINUNLT2tNa1E2bUhkc3RvMmphOGFmUHVjdFM4OWZMS19qMWVuVW1nX20tQnJlTFZSaXAzVW5HRXNhLXFxclVUbGdjSzJWTzFOU2Jo?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ubTdHVWI0V1lFbUEyUGRTMnRCTnZMRkNXem0yM3BLSDNINUNLT2tNa1E2bUhkc3RvMmphOGFmUHVjdFM4OWZMS19qMWVuVW1nX20tQnJlTFZSaXAzVW5HRXNhLXFxclVUbGdjSzJWTzFOU2Jo?oc=5",
-   "title_key": "anthropicのnasdaq100採用が有力視coreweaveとnebiusは除外の危機biggoファイナンス",
-   "source": "Claude ニュース検索 (日本語)",
-   "category": "claude",
-   "published": "2026-12-01T18:55:00+09:00",
-   "date_estimated": false,
-   "summary": "AnthropicのNasdaq 100採用が有力視…CoreWeaveとNebiusは除外の危機 BigGo ファイナンス",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "944a02e2eed2",
-   "title": "日立、モノづくりの知識をネットワーク状に構造化したデータベースと生成AIを融合し、意思決定を高度化する「設計製造ナレッ - ニコニコニュース",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1ZllZZVdVUTJaak5lVWctbjRvMjB6M08xVk4tcFUwSzNYZjhma3BnRHF2SjB6U1Z5NkV4Y0Z5OE1HSUNqUWdvdTZvZXdIdTZUNHdGXzJIell5cEtjY2JYcUR3ck80WUIya283RWdwMzBzSmYwcWlVcTJncw?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1ZllZZVdVUTJaak5lVWctbjRvMjB6M08xVk4tcFUwSzNYZjhma3BnRHF2SjB6U1Z5NkV4Y0Z5OE1HSUNqUWdvdTZvZXdIdTZUNHdGXzJIell5cEtjY2JYcUR3ck80WUIya283RWdwMzBzSmYwcWlVcTJncw?oc=5",
-   "title_key": "日立モノづくりの知識をネットワク状に構造化したデタベスと生成aiを融合し意思決定を高度化する設計製造ナレッニコニコニュス",
-   "source": "生成AI ニュース検索 (日本語)",
-   "category": "other",
-   "published": "2026-12-01T18:51:12+09:00",
-   "date_estimated": false,
-   "summary": "日立、モノづくりの知識をネットワーク状に構造化したデータベースと生成AIを融合し、意思決定を高度化する「設計製造ナレッ ニコニコニュース",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "67fa1df5e917",
-   "title": "Anthropic社は、次世代AIモデルのリリースを一時的に停止すると発表した。 - Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRlVRajZlWlJsQ2lCb3JKMWZKYktidUdNejJZRVNTRDQyUjZzdVk4TVlING9YNUhENFVQWXA2cnB0cmRYQ0thNDdWZnN2WlNVNV9feC0tQnk5ZURYbVVHWklOcFJOUUJEcnhVSEFoc1p6QVhIRFJza2NHNVQzMHVBZmVWcW1OZ3dzT0xRVktKWnJsZHc?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRlVRajZlWlJsQ2lCb3JKMWZKYktidUdNejJZRVNTRDQyUjZzdVk4TVlING9YNUhENFVQWXA2cnB0cmRYQ0thNDdWZnN2WlNVNV9feC0tQnk5ZURYbVVHWklOcFJOUUJEcnhVSEFoc1p6QVhIRFJza2NHNVQzMHVBZmVWcW1OZ3dzT0xRVktKWnJsZHc?oc=5",
-   "title_key": "anthropic社は次世代aiモデルのリリスを一時的に停止すると発表したvietnamvn",
-   "source": "Claude ニュース検索 (日本語)",
-   "category": "claude",
-   "published": "2026-12-01T18:50:46+09:00",
-   "date_estimated": false,
-   "summary": "Anthropic社は、次世代AIモデルのリリースを一時的に停止すると発表した。 Vietnam.vn",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "e6e74aa73de1",
-   "title": "Gemini 4 NeonとClaude Opus 5.5の比較：APIパラメータの挙動、ツール呼び出し、料金体系の違い",
-   "url": "https://qiita.com/whitemarshall/items/606805efc9d7560fd8bf",
-   "url_key": "https://qiita.com/whitemarshall/items/606805efc9d7560fd8bf",
-   "title_key": "gemini4neonとclaudeopus55の比較：apiパラメタの挙動ツル呼び出し料金体系の違い",
-   "source": "Qiita - Claude (使い方・工夫)",
-   "category": "claude",
-   "published": "2026-12-01T18:50:27+09:00",
-   "date_estimated": false,
-   "summary": "この検証で確かめたかったこと 単価表だけを見れば、Gemini 4 NeonはClaude Opus 5.5より25%安い。入力が100万トークンあたり3ドル対4ドル、出力が15ドル対20ドル。キャッシュ割引はどちらも入力価格の5%、バッチはどちらも半額なので、この比率は...",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "e5e88949b678",
-   "title": "AnthropicとGoogleのAIがサーバー基盤の18年前の重大脆弱性を発見 OS起動前に悪用される恐れ、修正配布に数カ月の壁 - ビジネス+IT",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uNi1HZENyY1lPdmhkUkpid0tMS1hET2FmZ2VtcDhDSjJjT2hlX0NQbHJsNk9jZi0tZUc1bjlXMGNTZlRqY0JsQXFOUmwxWDF0QmFv?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uNi1HZENyY1lPdmhkUkpid0tMS1hET2FmZ2VtcDhDSjJjT2hlX0NQbHJsNk9jZi0tZUc1bjlXMGNTZlRqY0JsQXFOUmwxWDF0QmFv?oc=5",
-   "title_key": "anthropicとgoogleのaiがサバ基盤の18年前の重大脆弱性を発見os起動前に悪用される恐れ修正配布に数カ月の壁ビジネスit",
-   "source": "Claude ニュース検索 (日本語)",
-   "category": "claude",
-   "published": "2026-12-01T18:30:00+09:00",
-   "date_estimated": false,
-   "summary": "AnthropicとGoogleのAIがサーバー基盤の18年前の重大脆弱性を発見 OS起動前に悪用される恐れ、修正配布に数カ月の壁 ビジネス+IT",
-   "first_seen": "2026-12-02T16:47:04+09:00"
-  },
-  {
-   "id": "22d5d35390d5",
-   "title": "Anthropic Finds Cryptography Flaws, Says No Immediate Threat - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG1wbER1NkpHeHpqR25WQ2tHWVRaN1NKbnE4UkI1ZVY5WVdJYnZRNDFpRVk3RkJnWDJqdFdvQUlvSEg4TDdjYzN5UzJnUXhZNllNaUlDekNFR19MWU5kSXBqay1DbW12NDRGV05WcnhrUkpVX0M3OE0za1o3OXVNTThud2ltcEtocG9VX2FXSFlubnlBb1IteThtYWZvNFR2eU5TQnFNU2tuZDZjWGlV?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeG1wbER1NkpHeHpqR25WQ2tHWVRaN1NKbnE4UkI1ZVY5WVdJYnZRNDFpRVk3RkJnWDJqdFdvQUlvSEg4TDdjYzN5UzJnUXhZNllNaUlDekNFR19MWU5kSXBqay1DbW12NDRGV05WcnhrUkpVX0M3OE0za1o3OXVNTThud2ltcEtocG9VX2FXSFlubnlBb1IteThtYWZvNFR2eU5TQnFNU2tuZDZjWGlV?oc=5",
-   "title_key": "anthropicfindscryptographyflawssaysnoimmediatethreatbloombergcom",
-   "source": "Anthropic ニュース検索 (英語)",
-   "category": "claude",
-   "published": "2026-12-01T18:29:51+09:00",
-   "date_estimated": false,
-   "summary": "Anthropic Finds Cryptography Flaws, Says No Immediate Threat Bloomberg.com",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "e41e4d665876",
-   "title": "Anthropic's Claude Uncovers a Cryptography Breakthrough: Are Bitcoin and Ethereum Still Safe? - KuCoin",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVmZvZGtSb1djRWxZN053QkdKRG5jZmF6dTZPOVZRY21zRUJOaEF0TFFobWYxVVQ3OTFWaXhCSXFXamplUWpvR2JaNGgtYWZaZFo2YzV2Znh5ZlZXazNWNGNkOW5mSE9lRHRybDM1M1JiNXVtT1AyRWZqX3FsOWNBVUpCNDUxeFIzdmZaSTBsd2ZQSzhVak5ZcWFMU1pkZUhrNHFTeA?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVmZvZGtSb1djRWxZN053QkdKRG5jZmF6dTZPOVZRY21zRUJOaEF0TFFobWYxVVQ3OTFWaXhCSXFXamplUWpvR2JaNGgtYWZaZFo2YzV2Znh5ZlZXazNWNGNkOW5mSE9lRHRybDM1M1JiNXVtT1AyRWZqX3FsOWNBVUpCNDUxeFIzdmZaSTBsd2ZQSzhVak5ZcWFMU1pkZUhrNHFTeA?oc=5",
-   "title_key": "anthropicsclaudeuncoversacryptographybreakthrougharebitcoinandethereumstillsafekucoin",
-   "source": "Anthropic ニュース検索 (英語)",
-   "category": "claude",
-   "published": "2026-12-01T18:29:00+09:00",
-   "date_estimated": false,
-   "summary": "Anthropic's Claude Uncovers a Cryptography Breakthrough: Are Bitcoin and Ethereum Still Safe? KuCoin",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "a4e80a726145",
-   "title": "自治体DX事例｜生成AIの活用 - 自治体通信Online",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBma2VabVI3d1laQnRBNktERXI4NEhuR0QxaEpRQWxxRkNXNTgwZnJGWmVmang2eTltbTAwU0JmMjF6amh1SjB0Q2F1UFUySldOSGU2VUx4dGgwRkU2QXFrMnhMWkQ?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBma2VabVI3d1laQnRBNktERXI4NEhuR0QxaEpRQWxxRkNXNTgwZnJGWmVmang2eTltbTAwU0JmMjF6amh1SjB0Q2F1UFUySldOSGU2VUx4dGgwRkU2QXFrMnhMWkQ?oc=5",
-   "title_key": "自治体dx事例｜生成aiの活用自治体通信online",
-   "source": "生成AI ニュース検索 (日本語)",
-   "category": "other",
-   "published": "2026-12-01T18:23:16+09:00",
-   "date_estimated": false,
-   "summary": "自治体DX事例｜生成AIの活用 自治体通信Online",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "42fa62383eaa",
-   "title": "Claude Code を固定 IP のクラウドで使う：PC を替えても同じ環境で Haiku・Sonnet・Opus を使い分ける",
-   "url": "https://qiita.com/AIHubMix/items/df888000afd6f5860114",
-   "url_key": "https://qiita.com/AIHubMix/items/df888000afd6f5860114",
-   "title_key": "claudecodeを固定ipのクラウドで使う：pcを替えても同じ環境でhaikusonnetopusを使い分ける",
-   "source": "Qiita - Claude (使い方・工夫)",
-   "category": "claude",
-   "published": "2026-12-01T18:18:48+09:00",
-   "date_estimated": false,
-   "summary": "この記事は AIHubMix が作成しました。AIHubMix Cloud Plus の仕様と Anthropic の公開ドキュメントをもとに、実行環境とモデルの選び方を説明します。実機での検証結果ではありません。 TL;DR 接続元 IP を制限している開発サ...",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "42df2b258315",
-   "title": "【AmiVoice】配信終了から約20秒でタイムスタンプを自動生成する仕組みを作った",
-   "url": "https://zenn.dev/yukurash/articles/06a7c7de0f2ebc",
-   "url_key": "https://zenn.dev/yukurash/articles/06a7c7de0f2ebc",
-   "title_key": "【amivoice】配信終了から約20秒でタイムスタンプを自動生成する仕組みを作った",
-   "source": "Zenn - Claude (使い方・工夫)",
-   "category": "claude",
-   "published": "2026-12-01T18:16:24+09:00",
-   "date_estimated": false,
-   "summary": "Youtube配信やポッドキャストのアーカイブに話題ごとのチャプター（タイムスタンプ付きの目次）があると、聞き手は聞きたい話題へすぐに飛べます。下記が例です。 ただ、チャプターを書くには収録を聴き直して時刻をメモし、出てきた製品名や人の名前の綴りを調べる必要があり、毎回手で書くのは大変です。 音声認識に任せようとすると、今度は固有名詞が化けます。技術系のポッドキャストで試すと、ccusage が「CCU政治」、Mackerel が「別れ…",
-   "first_seen": "2026-12-02T16:47:04+09:00"
-  },
-  {
-   "id": "a68354c336f9",
-   "title": "生成AIで触感を生み出し、脳波でアバターを動かす 電通が挑む新たな研究開発 - マイナビニュース",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92RHNqM1Y4R1F0VkEwQmRqZjRNbk10b2ZiZXpHRTVPWEl3ekhsTmlMY09zUjlhZnRZS2VHdW9ZbDc2OXRxZG5rYjZMYzc4U3B1eGdDRGlXQWF1QklZMFNzNE1hWHFlaW1S?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92RHNqM1Y4R1F0VkEwQmRqZjRNbk10b2ZiZXpHRTVPWEl3ekhsTmlMY09zUjlhZnRZS2VHdW9ZbDc2OXRxZG5rYjZMYzc4U3B1eGdDRGlXQWF1QklZMFNzNE1hWHFlaW1S?oc=5",
-   "title_key": "生成aiで触感を生み出し脳波でアバタを動かす電通が挑む新たな研究開発マイナビニュス",
-   "source": "生成AI ニュース検索 (日本語)",
-   "category": "other",
-   "published": "2026-12-01T18:16:14+09:00",
-   "date_estimated": false,
-   "summary": "生成AIで触感を生み出し、脳波でアバターを動かす 電通が挑む新たな研究開発 マイナビニュース",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "bfe48918fb1a",
-   "title": "AIコーディングツール「Cursor」が「Grok Build」に、エージェント画面を刷新／ターミナル版はサードパーティーのモデルに対応、「Claude Code」の設定も取り込める - Excite エキサイト",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTWFluVElFTVBfbjEzVFBNRU9uYlIyWG56aHpNRF9qMFYyT1RCaVB0c3F4R0twUWVJenVHekFHYTcwRmdiM2FuS0J1bG1PTGdOZFAtZnZLRWZRdnlQd1VXbVJZUUVRekI0SG42Rmd0OUdhRDNQMHlBS0gwa2k?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTWFluVElFTVBfbjEzVFBNRU9uYlIyWG56aHpNRF9qMFYyT1RCaVB0c3F4R0twUWVJenVHekFHYTcwRmdiM2FuS0J1bG1PTGdOZFAtZnZLRWZRdnlQd1VXbVJZUUVRekI0SG42Rmd0OUdhRDNQMHlBS0gwa2k?oc=5",
-   "title_key": "aiコディングツルcursorがgrokbuildにエジェント画面を刷新／タミナル版はサドパティのモデルに対応claudecodeの設定も取り込めるexciteエキサイト",
-   "source": "Claude Code ニュース検索 (日本語)",
-   "category": "claude",
-   "published": "2026-12-01T18:13:00+09:00",
-   "date_estimated": false,
-   "summary": "AIコーディングツール「Cursor」が「Grok Build」に、エージェント画面を刷新／ターミナル版はサードパーティーのモデルに対応、「Claude Code」の設定も取り込める Excite エキサイト",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "c50a85aa5940",
-   "title": "Gemini 4 Hydrogen vs Claude Sonnet 5.5：ベンチマーク7勝とTerminal-Bench 63.9%の棲み分け",
-   "url": "https://qiita.com/yoxi957/items/6092c5bae1ac5089e538",
-   "url_key": "https://qiita.com/yoxi957/items/6092c5bae1ac5089e538",
-   "title_key": "gemini4hydrogenvsclaudesonnet55：ベンチマク7勝とterminalbench639の棲み分け",
-   "source": "Qiita - ClaudeCode (使い方・工夫)",
-   "category": "claude",
-   "published": "2026-12-01T18:10:29+09:00",
-   "date_estimated": false,
-   "summary": "軽量高速モデルの世代交代が進む中、直近で比較対象として挙がりやすいのが Gemini 4 Hydrogen と Claude Sonnet 5.5 です。モデルカードの数値とコミュニティの検証結果を並べると、単純な優劣ではなく「どの処理レイヤーに置くか」の基準がはっきり見え...",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "2a326e3a2371",
-   "title": "Anthropic’s Claude finds theoretical way to crack complex data encryption - Euronews.com",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWjR3UUhNU2NGU3MxbXVlTm4wMGZzVHJWaHZUSVpfVmhwb0RHc2pNR3ktTjQ1MHFnemRpaklEcDMxeGtNUUpmS3ZVaUxmZF9JX015WmlBRERSYzdFTXRTMmZtRDRDLVVzX0RxaUc4bUpPd1g0T0ZldG9wQnZXM3k5YnNHaU9LQ0RtaXZRYlhydGVuQ2R2RTBkaGphTmc1WktEeG5mcjR4am1rZ09V?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWjR3UUhNU2NGU3MxbXVlTm4wMGZzVHJWaHZUSVpfVmhwb0RHc2pNR3ktTjQ1MHFnemRpaklEcDMxeGtNUUpmS3ZVaUxmZF9JX015WmlBRERSYzdFTXRTMmZtRDRDLVVzX0RxaUc4bUpPd1g0T0ZldG9wQnZXM3k5YnNHaU9LQ0RtaXZRYlhydGVuQ2R2RTBkaGphTmc1WktEeG5mcjR4am1rZ09V?oc=5",
-   "title_key": "anthropicsclaudefindstheoreticalwaytocrackcomplexdataencryptioneuronewscom",
-   "source": "Anthropic ニュース検索 (英語)",
-   "category": "claude",
-   "published": "2026-12-01T18:10:15+09:00",
-   "date_estimated": false,
-   "summary": "Anthropic’s Claude finds theoretical way to crack complex data encryption Euronews.com",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "ed5eff252c4e",
-   "title": "CLAUDE.md に書くだけでは守られなかったので、Claude Code のフックで見張らせた",
-   "url": "https://zenn.dev/room_25/articles/claude-code-rules-hooks",
-   "url_key": "https://zenn.dev/room_25/articles/claude-code-rules-hooks",
-   "title_key": "claudemdに書くだけでは守られなかったのでclaudecodeのフックで見張らせた",
-   "source": "Zenn - Claude (使い方・工夫)",
-   "category": "claude",
-   "published": "2026-12-01T18:04:41+09:00",
-   "date_estimated": false,
-   "summary": "英単語アプリを2つ、Claude Code にほぼ全部を任せて作っています。作者がやるのは、決めること、聴いて選ぶこと、ログインすることくらいです。 任せる量が増えるほど、「この決まりだけは守ってほしい」というものが増えました。最初はそれを全部 CLAUDE.md に書いていましたが、書いてあっても守られない日がありました。 そこで、守らせたいことのうち、機械で判定できるものはフックとテストに移すことにしました。この記事はその分け方の記…",
-   "first_seen": "2026-12-02T16:47:04+09:00"
-  },
-  {
-   "id": "a885c326bb23",
-   "title": "Capital Group adds investment research and downloadable charts to Claude - Superpower Daily",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZHphbmF3c2I2WjF3WmtCbEdtZHVkdmNCaHVDNTVQVU1sbTg4QWZxa19jZHd2NGUzSU5JZmdMNkhYNWNtSE44R0I0alBqWDNUdVdNLU9fYmFOaWxqWFlMVkQtSUJuc1BSNlpXUFBMeVh1R1hsZGIwRExONy0wbWgxT1RDQ3NuZmtpeWUxQ3gyeW1nRHhoMExKR2o3eWVMcVJmOFdPM3ZhaTJ1Zw?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZHphbmF3c2I2WjF3WmtCbEdtZHVkdmNCaHVDNTVQVU1sbTg4QWZxa19jZHd2NGUzSU5JZmdMNkhYNWNtSE44R0I0alBqWDNUdVdNLU9fYmFOaWxqWFlMVkQtSUJuc1BSNlpXUFBMeVh1R1hsZGIwRExONy0wbWgxT1RDQ3NuZmtpeWUxQ3gyeW1nRHhoMExKR2o3eWVMcVJmOFdPM3ZhaTJ1Zw?oc=5",
-   "title_key": "capitalgroupaddsinvestmentresearchanddownloadablechartstoclaudesuperpowerdaily",
-   "source": "Anthropic ニュース検索 (英語)",
-   "category": "claude",
-   "published": "2026-12-01T18:03:15+09:00",
-   "date_estimated": false,
-   "summary": "Capital Group adds investment research and downloadable charts to Claude Superpower Daily",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "5650c8cd5822",
-   "title": "PuTTY卒業！既存PAM 100%互換のWindows AI SSH「Gimotty」",
-   "url": "https://zenn.dev/irumx_dev/articles/9e9e23bdbc1131",
-   "url_key": "https://zenn.dev/irumx_dev/articles/9e9e23bdbc1131",
-   "title_key": "putty卒業！既存pam100互換のwindowsaisshgimotty",
-   "source": "Zenn - Claude (使い方・工夫)",
-   "category": "claude",
-   "published": "2026-12-01T18:02:31+09:00",
-   "date_estimated": false,
-   "summary": "※本記事は自社開発ソフトウェア Gimotty（ギモッティ） の紹介・プロモーションを含みます。 Windowsでインフラ運用やサーバー保守をしていると、こんな悩みにぶつかりませんか？ サーバーごとに PuTTY / Tera Term のウィンドウが10枚以上乱立 してタスクバーがカオス ファイル転送のたびに WinSCP を別途起動 してパスワードを再入力 深夜の障害対応でエラーログをコピーしてブラウザのAIに貼り付けるのが面倒 社…",
-   "first_seen": "2026-12-02T16:47:04+09:00"
-  },
-  {
-   "id": "a1667056b025",
-   "title": "AIコーディングツール「Cursor」が「Grok Build」に、エージェント画面を刷新 - 窓の杜",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ER1ZTTVZqODRoTWJyY0ZxNjlSbVI1VFpzRmJOYUpqNWNTV2xCelRiTXRwMVp1Y3JXWlJnRVdpNFlnbHlrRXB5UHRpZ3ZxMVh2am5rcXZQbk15M0JYdlFZSDBIOGtjZk9y?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ER1ZTTVZqODRoTWJyY0ZxNjlSbVI1VFpzRmJOYUpqNWNTV2xCelRiTXRwMVp1Y3JXWlJnRVdpNFlnbHlrRXB5UHRpZ3ZxMVh2am5rcXZQbk15M0JYdlFZSDBIOGtjZk9y?oc=5",
-   "title_key": "aiコディングツルcursorがgrokbuildにエジェント画面を刷新窓の杜",
-   "source": "Claude Code ニュース検索 (日本語)",
-   "category": "claude",
-   "published": "2026-12-01T18:01:00+09:00",
-   "date_estimated": false,
-   "summary": "AIコーディングツール「Cursor」が「Grok Build」に、エージェント画面を刷新 窓の杜",
-   "first_seen": "2026-12-02T16:47:04+09:00"
-  },
-  {
-   "id": "d2778ecbdc11",
-   "title": "ChatGPT誕生から4周年 今こそ振り返りたい、生成AIブームからチャッピーとして親しまれるようになるまでの軌跡 - リアルサウンド",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CTVhrckFxYXBBZEJmYTAyZ1NIRTB3empjXzdnSHZLZGgydnNnenJUb0tBak84Qy04UjZzSy1nM3N0V3Z3UDI1UXlFWEN2VXhYb0NxX2ZZU1VNQnlkLVE3ONIBZkFVX3lxTE9JOThXMGZXRDE3R2ZBcWNUT0w3dDhJS1hIZzE2TFdvMTBxbXdBX00tdmkwRTNSai1meDBoU2N0bTlmcEgwSWVvNlVKdmJUWE9xY3JsQk5PaHVNTEt1emRlYzM2azVKQQ?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CTVhrckFxYXBBZEJmYTAyZ1NIRTB3empjXzdnSHZLZGgydnNnenJUb0tBak84Qy04UjZzSy1nM3N0V3Z3UDI1UXlFWEN2VXhYb0NxX2ZZU1VNQnlkLVE3ONIBZkFVX3lxTE9JOThXMGZXRDE3R2ZBcWNUT0w3dDhJS1hIZzE2TFdvMTBxbXdBX00tdmkwRTNSai1meDBoU2N0bTlmcEgwSWVvNlVKdmJUWE9xY3JsQk5PaHVNTEt1emRlYzM2azVKQQ?oc=5",
-   "title_key": "chatgpt誕生から4周年今こそ振り返りたい生成aiブムからチャッピとして親しまれるようになるまでの軌跡リアルサウンド",
-   "source": "生成AI ニュース検索 (日本語)",
-   "category": "other",
-   "published": "2026-12-01T18:00:06+09:00",
-   "date_estimated": false,
-   "summary": "ChatGPT誕生から4周年 今こそ振り返りたい、生成AIブームからチャッピーとして親しまれるようになるまでの軌跡 リアルサウンド",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "33115af2c548",
-   "title": "Anthropic’s Discovery of Cryptography Flaws Shows AI’s Growing Power and Risk - Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRHpxWGV4Rk9YRGVGSTB3WDNjZ3MtTnFzY3ZWanJuOE11NlY1RnZ3S2hrRkNrdDdMRVNwQTFETFhIeEppZmd4dV92UElaV1Fuci1xT0Fndzg0U0JRZktEV1BOMTFXazBkRGhLby0wSldzbllMSE1VMFdKZDhIVWozVjRrZWpEbnJuNE9DcXk4ZGpleFZ4NW5YWlR0M19kY3BJZGxyeFNuMDRULTZtTktBSlpRbDYwQUNia2wtekZpNXoxRlFKRDA4dVpPMA?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRHpxWGV4Rk9YRGVGSTB3WDNjZ3MtTnFzY3ZWanJuOE11NlY1RnZ3S2hrRkNrdDdMRVNwQTFETFhIeEppZmd4dV92UElaV1Fuci1xT0Fndzg0U0JRZktEV1BOMTFXazBkRGhLby0wSldzbllMSE1VMFdKZDhIVWozVjRrZWpEbnJuNE9DcXk4ZGpleFZ4NW5YWlR0M19kY3BJZGxyeFNuMDRULTZtTktBSlpRbDYwQUNia2wtekZpNXoxRlFKRDA4dVpPMA?oc=5",
-   "title_key": "anthropicsdiscoveryofcryptographyflawsshowsaisgrowingpowerandriskbloombergcom",
-   "source": "Anthropic ニュース検索 (英語)",
-   "category": "claude",
-   "published": "2026-12-01T18:00:01+09:00",
-   "date_estimated": false,
-   "summary": "Anthropic’s Discovery of Cryptography Flaws Shows AI’s Growing Power and Risk Bloomberg.com",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "04414a1e9a70",
-   "title": "「Claudeプロジェクト」刷新、複数タスクを並行処理 - 株式会社インプレス",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JQWlUU3doNnBRRDd0REV4ZFFJajhTV3BNZ1Jwa19YOE1YaVNjaHpXRTAxMzhNUE9iVi12bXhTNWtMT3phYU00dkVlRmstT29kUngwVElVdkY5TmlyOFcyejNGTQ?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JQWlUU3doNnBRRDd0REV4ZFFJajhTV3BNZ1Jwa19YOE1YaVNjaHpXRTAxMzhNUE9iVi12bXhTNWtMT3phYU00dkVlRmstT29kUngwVElVdkY5TmlyOFcyejNGTQ?oc=5",
-   "title_key": "claudeプロジェクト刷新複数タスクを並行処理株式会社インプレス",
-   "source": "Claude ニュース検索 (日本語)",
-   "category": "claude",
-   "published": "2026-12-01T17:57:07+09:00",
-   "date_estimated": false,
-   "summary": "「Claudeプロジェクト」刷新、複数タスクを並行処理 株式会社インプレス",
-   "first_seen": "2026-12-02T16:47:04+09:00"
-  },
-  {
-   "id": "5e2eb5ab39d7",
-   "title": "Anthropic、次期Claudeの開発を6週間延期。セキュリティ強化のため - Korben",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jS3JBMjVnUnhBd2VaOEJMeFBtODdkWkozSVRSOWQ2Mk56V3IyNXJrLWtJQS1Nd2V5TEQ2QjFRenFod1FheDRFc3R1VnN1SkROWjNMX1JIR1piRkFzWXZGWVV5cHpqN2FQOVE1NWZhbUV0Qzlp?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jS3JBMjVnUnhBd2VaOEJMeFBtODdkWkozSVRSOWQ2Mk56V3IyNXJrLWtJQS1Nd2V5TEQ2QjFRenFod1FheDRFc3R1VnN1SkROWjNMX1JIR1piRkFzWXZGWVV5cHpqN2FQOVE1NWZhbUV0Qzlp?oc=5",
-   "title_key": "anthropic次期claudeの開発を6週間延期セキュリティ強化のためkorben",
-   "source": "Claude ニュース検索 (日本語)",
-   "category": "claude",
-   "published": "2026-12-01T17:53:21+09:00",
-   "date_estimated": false,
-   "summary": "Anthropic、次期Claudeの開発を6週間延期。セキュリティ強化のため Korben",
-   "first_seen": "2026-12-02T16:47:04+09:00"
-  },
-  {
-   "id": "f21f6bfaccb9",
-   "title": "AnthropicはAIを用いて、量子コンピューターに対するセキュリティ技術のテストを行っている。 - Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaEFhTGJweWFqTW4yb1VUUWc1OXVMMmhzVzFXTXBuRERGVXduVEhlbUZRQ2NIcTVCQWNNc0JhV0VqZC1aQWdNWmZGd3FDMTZZcnltckhvcTBNSGFBM001NU01MVg1WkVZRDZDVksza1M4dVJjWHI3VUptY0tMN0VXUFV3UlJTUFJaMHBkeUVwV0JXUndLQXBQbU1R?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaEFhTGJweWFqTW4yb1VUUWc1OXVMMmhzVzFXTXBuRERGVXduVEhlbUZRQ2NIcTVCQWNNc0JhV0VqZC1aQWdNWmZGd3FDMTZZcnltckhvcTBNSGFBM001NU01MVg1WkVZRDZDVksza1M4dVJjWHI3VUptY0tMN0VXUFV3UlJTUFJaMHBkeUVwV0JXUndLQXBQbU1R?oc=5",
-   "title_key": "anthropicはaiを用いて量子コンピュタに対するセキュリティ技術のテストを行っているvietnamvn",
-   "source": "Claude ニュース検索 (日本語)",
-   "category": "claude",
-   "published": "2026-12-01T17:52:00+09:00",
-   "date_estimated": false,
-   "summary": "AnthropicはAIを用いて、量子コンピューターに対するセキュリティ技術のテストを行っている。 Vietnam.vn",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "e528a8a5198c",
-   "title": "Anthropic has delayed its next Claude model by at least six weeks - Android Authority",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVldDRTBNdlFLX1NzMDR3NDY1dWhHUGpQcTNrdlZJcDRpMk1ta2FMUVZFN1REcUhHdWc2NHN6b1lfN2RKNUtidU5rOGZHQVFwaEtPQ1RncU9ZZVlfS0pLb0ZBdDZrUFBnZmxfaElDT00zZXZZdXBYUm0zdEM1MGlnc1lmUkpyUUU?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVldDRTBNdlFLX1NzMDR3NDY1dWhHUGpQcTNrdlZJcDRpMk1ta2FMUVZFN1REcUhHdWc2NHN6b1lfN2RKNUtidU5rOGZHQVFwaEtPQ1RncU9ZZVlfS0pLb0ZBdDZrUFBnZmxfaElDT00zZXZZdXBYUm0zdEM1MGlnc1lmUkpyUUU?oc=5",
-   "title_key": "anthropichasdelayeditsnextclaudemodelbyatleastsixweeksandroidauthority",
-   "source": "Anthropic ニュース検索 (英語)",
-   "category": "claude",
-   "published": "2026-12-01T17:45:00+09:00",
-   "date_estimated": false,
-   "summary": "Anthropic has delayed its next Claude model by at least six weeks Android Authority",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "ec2e1e86e897",
-   "title": "Anthropic says it has found theoretical weaknesses in encryption technology - BBC",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Vb2huYTB2ZUFYSXdfUWZEMTlHSUhGMmRYX2FnelBQRXFGdGJoMVN5dzVTenBrYUViWTRPMGFRZm9kUVRNbkdHejhrS0kwVVFsMUxyVDB3aVR1YWNqTkE?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Vb2huYTB2ZUFYSXdfUWZEMTlHSUhGMmRYX2FnelBQRXFGdGJoMVN5dzVTenBrYUViWTRPMGFRZm9kUVRNbkdHejhrS0kwVVFsMUxyVDB3aVR1YWNqTkE?oc=5",
-   "title_key": "anthropicsaysithasfoundtheoreticalweaknessesinencryptiontechnologybbc",
-   "source": "Anthropic ニュース検索 (英語)",
-   "category": "claude",
-   "published": "2026-12-01T17:40:34+09:00",
-   "date_estimated": false,
-   "summary": "Anthropic says it has found theoretical weaknesses in encryption technology BBC",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "c7ae8052788c",
-   "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat - CNBC",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FSWFuMzBsUUExdTAyOENQMTVBRy0yR3RuSEpudXBXNjFKUHR3V3hvbDNJcjVZbVFVd2V6YTZadlo5UWdqTU5oT3NvN3RHTHptZnVuVHpEaGpoNnZ5aWdDZ21EbWp4NDR4a1pZQ1hPY3lGMEtiRk15Y2VFQTXSAYIBQVVfeXFMUGVTdERsMXFzT3dvcldlMVlKLW9vSzdrejZrSjVnNE9yNE5QNE9uLUJxSnJfcXpWUFBORmZTV3M3SHU5aUxsNXJlNjh5alhIQTdhWFEyYmpTZ1E5TU5VRGZfWWoweU1CTExhRU1NWV9ncFFxeWhKV0JGUm1Tak1iU09SZw?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FSWFuMzBsUUExdTAyOENQMTVBRy0yR3RuSEpudXBXNjFKUHR3V3hvbDNJcjVZbVFVd2V6YTZadlo5UWdqTU5oT3NvN3RHTHptZnVuVHpEaGpoNnZ5aWdDZ21EbWp4NDR4a1pZQ1hPY3lGMEtiRk15Y2VFQTXSAYIBQVVfeXFMUGVTdERsMXFzT3dvcldlMVlKLW9vSzdrejZrSjVnNE9yNE5QNE9uLUJxSnJfcXpWUFBORmZTV3M3SHU5aUxsNXJlNjh5alhIQTdhWFEyYmpTZ1E5TU5VRGZfWWoweU1CTExhRU1NWV9ncFFxeWhKV0JGUm1Tak1iU09SZw?oc=5",
-   "title_key": "anthropicsayscryptographystandardsarevulnerablebutitposesnoimmediatethreatcnbc",
-   "source": "Anthropic ニュース検索 (英語)",
-   "category": "claude",
-   "published": "2026-12-01T17:30:14+09:00",
-   "date_estimated": false,
-   "summary": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat CNBC",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "e9327b8cb153",
-   "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
-   "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-   "url_key": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions",
-   "title_key": "indialeadssokets27mroundaftervcsbalkedatitsaimodelambitions",
-   "source": "TechCrunch AI (英語)",
-   "category": "other",
-   "published": "2026-12-01T17:30:00+09:00",
-   "date_estimated": false,
-   "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "35d1bfb45fca",
-   "title": "指示するだけでアプリに――Claudeの新機能「Install as app」、Anthropicは審査していない - shiritomo",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBHMl9KQ0RvbzJrQjNQbm56NEo2YmhjdHhMMnh2VGluZ215NUxqdDlFT1U5bXdUVnVQOURzR1RmcmZCdw?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBHMl9KQ0RvbzJrQjNQbm56NEo2YmhjdHhMMnh2VGluZ215NUxqdDlFT1U5bXdUVnVQOURzR1RmcmZCdw?oc=5",
-   "title_key": "指示するだけでアプリに――claudeの新機能installasappanthropicは審査していないshiritomo",
-   "source": "Claude ニュース検索 (日本語)",
-   "category": "claude",
-   "published": "2026-12-01T17:27:50+09:00",
-   "date_estimated": false,
-   "summary": "指示するだけでアプリに――Claudeの新機能「Install as app」、Anthropicは審査していない shiritomo",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "8ffd821e5307",
-   "title": "「RSA暗号はぜんぜん解けてませんでした」――イーロン・マスク氏の噂、Anthropicが認めた論文の中身 - shiritomo",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5ab2h2ejNuMnRpQTE5QURsRzJzdVp5d0llQjc2R1I1N3I2U01KOFZKTTlsejk0Z0hzbUc0RnRzSGlGQQ?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5ab2h2ejNuMnRpQTE5QURsRzJzdVp5d0llQjc2R1I1N3I2U01KOFZKTTlsejk0Z0hzbUc0RnRzSGlGQQ?oc=5",
-   "title_key": "rsa暗号はぜんぜん解けてませんでした――イロンマスク氏の噂anthropicが認めた論文の中身shiritomo",
-   "source": "Claude ニュース検索 (日本語)",
-   "category": "claude",
-   "published": "2026-12-01T17:27:45+09:00",
-   "date_estimated": false,
-   "summary": "「RSA暗号はぜんぜん解けてませんでした」――イーロン・マスク氏の噂、Anthropicが認めた論文の中身 shiritomo",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "436e8ed1b445",
-   "title": "マイクロソフトAI責任者スレイマン氏が批判の矢：AnthropicがClaudeに「福祉保護」を施すのは危険な岐路 - BigGo ファイナンス",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBESGllN2NHdkNraHlpa1ZadnpRckNCNWFEWE5kZzJsTTZlLTNSWm54c093bTdLcjlUYkN2QXYtU2JjZ2xWUEFGV1ZpaThIQ0pKa2R5dXY0NzNzVElPeTBLT3V6WGtLSndfVXJENXpoenUwSGpW?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBESGllN2NHdkNraHlpa1ZadnpRckNCNWFEWE5kZzJsTTZlLTNSWm54c093bTdLcjlUYkN2QXYtU2JjZ2xWUEFGV1ZpaThIQ0pKa2R5dXY0NzNzVElPeTBLT3V6WGtLSndfVXJENXpoenUwSGpW?oc=5",
-   "title_key": "マイクロソフトai責任者スレイマン氏が批判の矢：anthropicがclaudeに福祉保護を施すのは危険な岐路biggoファイナンス",
-   "source": "Claude ニュース検索 (日本語)",
-   "category": "claude",
-   "published": "2026-12-01T17:26:00+09:00",
-   "date_estimated": false,
-   "summary": "マイクロソフトAI責任者スレイマン氏が批判の矢：AnthropicがClaudeに「福祉保護」を施すのは危険な岐路 BigGo ファイナンス",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "75e3e20b625d",
-   "title": "Claude Code の Stop フックでテストを検証させた。分かった上限と、効かなかった場面",
-   "url": "https://zenn.dev/oaoage/articles/claude-code-stop-hook-test-check",
-   "url_key": "https://zenn.dev/oaoage/articles/claude-code-stop-hook-test-check",
-   "title_key": "claudecodeのstopフックでテストを検証させた分かった上限と効かなかった場面",
-   "source": "Zenn - Claude (使い方・工夫)",
-   "category": "claude",
-   "published": "2026-12-01T17:24:22+09:00",
-   "date_estimated": false,
-   "summary": "Claude Code が「できました」と言って終わるとき、本当にテストが通っているかを、Stop フックで外から確かめさせる試験をしました。フックはテストを走らせ、失敗なら終了を拒否して、失敗内容を Claude に返します。 結果は、期待した「フックのおかげで直った」例は作れませんでした。課題が簡単で、フックなしでも全件成功したためです。代わりに、直せないテストではフックが9回起動して打ち切られ、それでも終了コードは成功のままになる…",
-   "first_seen": "2026-12-02T16:47:04+09:00"
-  },
-  {
-   "id": "cc6be765bba9",
-   "title": "GoogleのEmbeddingGemma 2より高性能な埋め込みモデル「Clipstral」が登場、テキスト・画像・動画を処理可能で検索システムなどに有用",
-   "url": "https://gigazine.net/news/20261201-clipstral-mistral-multimodal-embed/",
-   "url_key": "https://gigazine.net/news/20261201-clipstral-mistral-multimodal-embed",
-   "title_key": "googleのembeddinggemma2より高性能な埋め込みモデルclipstralが登場テキスト画像動画を処理可能で検索システムなどに有用",
-   "source": "GIGAZINE (日本語・AI関連のみ)",
-   "category": "other",
-   "published": "2026-12-01T17:23:00+09:00",
-   "date_estimated": false,
-   "summary": "フランスに拠点を置くAI開発企業のMistralが埋め込みモデル「Mistral Multimodal Embed(別名：Clipstral)」を2026年11月30日にリリースしました。無償で使えるオープンウェイトモデルとして公開されており、強力な検索システムなどを構築できます。 続きを読む...",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "d7b53493ef77",
-   "title": "Claude Web DesktopでなぜかPRやIssueの描画ができない問題の対処法 【20261201現在】",
-   "url": "https://qiita.com/zawa356/items/dce045f941efe86416b2",
-   "url_key": "https://qiita.com/zawa356/items/dce045f941efe86416b2",
-   "title_key": "claudewebdesktopでなぜかprやissueの描画ができない問題の対処法【20261201現在】",
-   "source": "Qiita - Claude (使い方・工夫)",
-   "category": "claude",
-   "published": "2026-12-01T17:18:03+09:00",
-   "date_estimated": false,
-   "summary": "この記事は自ブログからの転載です。 元記事: Claude Web DesktopでなぜかPRやIssueの描画ができない問題の対処法 【20261201現在】 Claude Web / DesktopでなぜかPRやIssueの描画ができない問題の対処法【202...",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "c8b4d1659164",
-   "title": "Microsoft's Suleyman calls Anthropic's Claude welfare work 'very dangerous' - MLQ.ai",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdWotSGw4TE50MXdZc1V2RkJieDN6T0lFX1JnMVFnS0NZcVhlem5aQkRzZkNqMmc2UkdvS1VTQmcxVXZ3REFjOEFZdGM3dGZjNXJuYkFfMGVSLUdSUDdBZFIzYzdBQl9pNjBaeHRJc0lCb3E5MzlnVnk1a2dBVldZZDQ5V0FNRVRmbTZLTnU3Uk5mc1VtaExV?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdWotSGw4TE50MXdZc1V2RkJieDN6T0lFX1JnMVFnS0NZcVhlem5aQkRzZkNqMmc2UkdvS1VTQmcxVXZ3REFjOEFZdGM3dGZjNXJuYkFfMGVSLUdSUDdBZFIzYzdBQl9pNjBaeHRJc0lCb3E5MzlnVnk1a2dBVldZZDQ5V0FNRVRmbTZLTnU3Uk5mc1VtaExV?oc=5",
-   "title_key": "microsoftssuleymancallsanthropicsclaudewelfareworkverydangerousmlqai",
-   "source": "Anthropic ニュース検索 (英語)",
-   "category": "claude",
-   "published": "2026-12-01T17:17:19+09:00",
-   "date_estimated": false,
-   "summary": "Microsoft's Suleyman calls Anthropic's Claude welfare work 'very dangerous' MLQ.ai",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "4ef2012653ec",
-   "title": "【独自調査】障害福祉現場への生成AI導入で、支援員の職場推奨度（eNPS）が「+35.7」（業界平均 -22.75）に。「記録に追われず、利用者さんの目を見て話せるようになった」 - Infoseek",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qMm9WMFFfZ0thMzJRSEs3MFl4NDFKYWVZQ1ZlZWg1UDVmVDN0N21IYUhnd3htOW5Xd2xOZmpBelV6Y19ZU1l0VFV2aEZUX3hpNjlYQ3BnQ2MtUmFadm5VbU5OaXU3MWVOaXhidGRoZXd0QQ?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qMm9WMFFfZ0thMzJRSEs3MFl4NDFKYWVZQ1ZlZWg1UDVmVDN0N21IYUhnd3htOW5Xd2xOZmpBelV6Y19ZU1l0VFV2aEZUX3hpNjlYQ3BnQ2MtUmFadm5VbU5OaXU3MWVOaXhidGRoZXd0QQ?oc=5",
-   "title_key": "【独自調査】障害福祉現場への生成ai導入で支援員の職場推奨度（enps）が357（業界平均2275）に記録に追われず利用者さんの目を見て話せるようになったinfoseek",
-   "source": "生成AI ニュース検索 (日本語)",
-   "category": "other",
-   "published": "2026-12-01T17:15:26+09:00",
-   "date_estimated": false,
-   "summary": "【独自調査】障害福祉現場への生成AI導入で、支援員の職場推奨度（eNPS）が「+35.7」（業界平均 -22.75）に。「記録に追われず、利用者さんの目を見て話せるようになった」 Infoseek",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "b3a09e2f12b3",
-   "title": "心の不調強い人ほど生成AIに悩み相談 7000人調査、東北大など - 毎日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02ektnX3ZhX3plRmlhcHRKQkoyWnJWdURaRTBWVXlkMl9NQ00yOF9WbWZlU2JjWE5OYVljNjBpOEhwNDV1Mi00QjlKdWJWVG9RUW1wNlRuTElESW9LY0pSLWRvc3RHT1Zk?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02ektnX3ZhX3plRmlhcHRKQkoyWnJWdURaRTBWVXlkMl9NQ00yOF9WbWZlU2JjWE5OYVljNjBpOEhwNDV1Mi00QjlKdWJWVG9RUW1wNlRuTElESW9LY0pSLWRvc3RHT1Zk?oc=5",
-   "title_key": "心の不調強い人ほど生成aiに悩み相談7000人調査東北大など毎日新聞",
-   "source": "生成AI ニュース検索 (日本語)",
-   "category": "other",
-   "published": "2026-12-01T17:15:00+09:00",
-   "date_estimated": false,
-   "summary": "心の不調強い人ほど生成AIに悩み相談 7000人調査、東北大など 毎日新聞",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "22b337054e5a",
-   "title": "【Anthropic公式謹製】あなたの仕事を自動化するClaudeの「ビジネス神スキル5選」 - ビジネス+IT",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIZmY4ejNYZXpZLThOUlEwSnFJU25jRWVGb1YzZWZRWkJyRGlCaEJzV1ZCTWlJUUp0aDlGQ3BzNGVvS1BOanFXLU1GN0l1WERCaUJZ?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIZmY4ejNYZXpZLThOUlEwSnFJU25jRWVGb1YzZWZRWkJyRGlCaEJzV1ZCTWlJUUp0aDlGQ3BzNGVvS1BOanFXLU1GN0l1WERCaUJZ?oc=5",
-   "title_key": "【anthropic公式謹製】あなたの仕事を自動化するclaudeのビジネス神スキル5選ビジネスit",
-   "source": "Claude ニュース検索 (日本語)",
-   "category": "claude",
-   "published": "2026-12-01T17:10:26+09:00",
-   "date_estimated": false,
-   "summary": "【Anthropic公式謹製】あなたの仕事を自動化するClaudeの「ビジネス神スキル5選」 ビジネス+IT",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "43b81e8e6506",
-   "title": "飯豊まりえと満島真之介がAI家づくりを体験 Nano Banana 2とSUUMOの知見を融合した「おうちメーカー」 - ITmedia",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wMHd4aVFLUkluZkdOdW9jWnBvbHg3d3JPOG1qVHJCRy15TFZLY2NSdXBQNkVuNnpaT1pibUE4U0pLZmJ5VWtxNllHRFdQOXc0YVNiMmxBaXpNNGczRUczOVE2MEQ2b0Q2UV9ZVw?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wMHd4aVFLUkluZkdOdW9jWnBvbHg3d3JPOG1qVHJCRy15TFZLY2NSdXBQNkVuNnpaT1pibUE4U0pLZmJ5VWtxNllHRFdQOXc0YVNiMmxBaXpNNGczRUczOVE2MEQ2b0Q2UV9ZVw?oc=5",
-   "title_key": "飯豊まりえと満島真之介がai家づくりを体験nanobanana2とsuumoの知見を融合したおうちメカitmedia",
-   "source": "生成AI ニュース検索 (日本語)",
-   "category": "other",
-   "published": "2026-12-01T17:06:00+09:00",
-   "date_estimated": false,
-   "summary": "飯豊まりえと満島真之介がAI家づくりを体験 Nano Banana 2とSUUMOの知見を融合した「おうちメーカー」 ITmedia",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "b374de6fe303",
-   "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
-   "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-   "url_key": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst",
-   "title_key": "airollupstartupariesgloballands500minnondilutivefundingfromgeneralcatalyst",
-   "source": "TechCrunch AI (英語)",
-   "category": "other",
-   "published": "2026-12-01T17:00:00+09:00",
-   "date_estimated": false,
-   "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "79cd537925ec",
-   "title": "株式会社TriOrb、日経クロストレンドが選ぶ 「未来の市場をつくる100社【2027年版】」にて 「フィジカルAI（10社）」分野の1社に選出",
-   "url": "https://ascii.jp/elem/000/004/456/4456932/?rss",
-   "url_key": "https://ascii.jp/elem/000/004/456/4456932?rss=",
-   "title_key": "株式会社triorb日経クロストレンドが選ぶ未来の市場をつくる100社【2027年版】にてフィジカルai（10社）分野の1社に選出",
-   "source": "ASCII.jp (日本語・AI関連のみ)",
-   "category": "other",
-   "published": "2026-12-01T17:00:00+09:00",
-   "date_estimated": false,
-   "summary": "株式会社TriOrb、日経クロストレンドが選ぶ 「未来の市場をつくる100社【2027年版】」にて 「フィジカルAI（10社）」分野の1社に選出",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "2b2f561c57d6",
-   "title": "これってサイボウズ製品？ 新サービス「Orito」とは何者だ",
-   "url": "https://ascii.jp/elem/000/004/456/4456817/?rss",
-   "url_key": "https://ascii.jp/elem/000/004/456/4456817?rss=",
-   "title_key": "これってサイボウズ製品？新サビスoritoとは何者だ",
-   "source": "ASCII.jp (日本語・AI関連のみ)",
-   "category": "other",
-   "published": "2026-12-01T17:00:00+09:00",
-   "date_estimated": false,
-   "summary": "11月12・13日に開催された「CYBOZU DAYS JAPAN 2026」でひときわ異彩を放っていたのが、サイボウズが久しぶりの新サービスとして投入した「Orito（オリト）」だ。ID管理サービスでもあり、AIマネジメントツールでもあるOritoとは果たして何者か？ 取材と関係者とのコメントを通して、深掘りしてみたい。",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "78a6310ee615",
-   "title": "Microsoft Copilot Privacy: Does Copilot Train on Your Data? - Fello AI",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1rSElOdVBzU1JtNG40bkt4Vi1fbDVTTmZMdmN1YWRZdExENjhJMDZheEJTckZuTUxHVElySUNVb3NGR3ZNMHZnb2hDREM?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1rSElOdVBzU1JtNG40bkt4Vi1fbDVTTmZMdmN1YWRZdExENjhJMDZheEJTckZuTUxHVElySUNVb3NGR3ZNMHZnb2hDREM?oc=5",
-   "title_key": "microsoftcopilotprivacydoescopilottrainonyourdatafelloai",
-   "source": "Microsoft 365 Copilot ニュース検索 (英語)",
-   "category": "copilot",
-   "published": "2026-12-01T17:00:00+09:00",
-   "date_estimated": false,
-   "summary": "Microsoft Copilot Privacy: Does Copilot Train on Your Data? Fello AI",
-   "first_seen": "2026-12-05T12:15:46+09:00"
-  },
-  {
-   "id": "10ccb210f70b",
-   "title": "生成AIの先へ 人の「心」をモデル化するAI | MRIオピニオン（2026年12月号） | ナレッジ・コラム - MRI 三菱総合研究所",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEZDFycFU4MW44LUlQeC1zNlFRRnlucGdYQXZheW5Pdk1NSi01cV9hcEFRblp4cUJzTEJLNTFWdTNPUkdWM3NVbGZUR1I0aTR3STJBNVNHekk4X1ZLR3IyZGp2QVppSzRjTmc?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEZDFycFU4MW44LUlQeC1zNlFRRnlucGdYQXZheW5Pdk1NSi01cV9hcEFRblp4cUJzTEJLNTFWdTNPUkdWM3NVbGZUR1I0aTR3STJBNVNHekk4X1ZLR3IyZGp2QVppSzRjTmc?oc=5",
-   "title_key": "生成aiの先へ人の心をモデル化するaimriオピニオン（2026年12月号）ナレッジコラムmri三菱総合研究所",
-   "source": "生成AI ニュース検索 (日本語)",
-   "category": "other",
-   "published": "2026-12-01T17:00:00+09:00",
-   "date_estimated": false,
-   "summary": "生成AIの先へ 人の「心」をモデル化するAI | MRIオピニオン（2026年12月号） | ナレッジ・コラム MRI 三菱総合研究所",
-   "first_seen": "2026-12-05T12:15:46+09:00"
-  },
-  {
-   "id": "f215c6a270ac",
-   "title": "Anthropicが格子への攻撃手法を公開、ML-KEMはどうなるのか - Pasquale Pillitteri",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON3E4emZQWkpmTDVJc0JLaVdzYU5IWm90dnBCWVQ0SDFGNlBNYnpuSzhOR25PMUxRVHlhcUF5VjdOb3ctR191Q2pkN0NfT2tpSThOWnFLLXp3UjBPT3ZpdXlDODRJdlZaX0FqdWJWa0tmQ25aSmRTdWR2Mmhpb0dLUA?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON3E4emZQWkpmTDVJc0JLaVdzYU5IWm90dnBCWVQ0SDFGNlBNYnpuSzhOR25PMUxRVHlhcUF5VjdOb3ctR191Q2pkN0NfT2tpSThOWnFLLXp3UjBPT3ZpdXlDODRJdlZaX0FqdWJWa0tmQ25aSmRTdWR2Mmhpb0dLUA?oc=5",
-   "title_key": "anthropicが格子への攻撃手法を公開mlkemはどうなるのかpasqualepillitteri",
-   "source": "Claude ニュース検索 (日本語)",
-   "category": "claude",
-   "published": "2026-12-01T16:55:36+09:00",
-   "date_estimated": false,
-   "summary": "Anthropicが格子への攻撃手法を公開、ML-KEMはどうなるのか Pasquale Pillitteri",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "e553e6cdfc1f",
-   "title": "Claude Codeのトークン流出、利用分は被害者の負担に - Pasquale Pillitteri",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNTlwOWRiWjlHdWVTc2FkYjVOcjlWNG5jeUxHamg1eEYwZkt0ODg2V0lOUEdEWGdOemlJSXppRnhXVTBqcnJiMHU2bzdkRUdiZ3dGQThVTjRPeFRtR1VmQndCYi1pVVVVSkc1ZUFKUnlsV085UlpiOWlxS2NKQ3pnVkpsRVVVeXloLUE?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNTlwOWRiWjlHdWVTc2FkYjVOcjlWNG5jeUxHamg1eEYwZkt0ODg2V0lOUEdEWGdOemlJSXppRnhXVTBqcnJiMHU2bzdkRUdiZ3dGQThVTjRPeFRtR1VmQndCYi1pVVVVSkc1ZUFKUnlsV085UlpiOWlxS2NKQ3pnVkpsRVVVeXloLUE?oc=5",
-   "title_key": "claudecodeのトクン流出利用分は被害者の負担にpasqualepillitteri",
-   "source": "Claude Code ニュース検索 (日本語)",
-   "category": "claude",
-   "published": "2026-12-01T16:55:36+09:00",
-   "date_estimated": false,
-   "summary": "Claude Codeのトークン流出、利用分は被害者の負担に Pasquale Pillitteri",
-   "first_seen": "2026-12-04T06:16:55+09:00"
-  },
-  {
-   "id": "b4acc391da11",
-   "title": "Anthropic社は、技術セキュリティに注力するため、新型AIモデルのローンチを延期した。 - Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX21DOGRvUm00MUR1LUpEdUltSVgzYVVMcC01YnRfMnJCci1vRTByNTV2Q2k3VTlMMUNVU3NyWEhVZDhWVG54V1REeUVIakpWZUZ3NmZ3endKQVAxX3lvNXEzTEF2VWluTmQzbzByTHNuVV9aWEUxOXFlM2ZCWDh5eVNyalNJdmJ1Rjk1c2FuS1E1TjNUeU11dlRwZ19kdw?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX21DOGRvUm00MUR1LUpEdUltSVgzYVVMcC01YnRfMnJCci1vRTByNTV2Q2k3VTlMMUNVU3NyWEhVZDhWVG54V1REeUVIakpWZUZ3NmZ3endKQVAxX3lvNXEzTEF2VWluTmQzbzByTHNuVV9aWEUxOXFlM2ZCWDh5eVNyalNJdmJ1Rjk1c2FuS1E1TjNUeU11dlRwZ19kdw?oc=5",
-   "title_key": "anthropic社は技術セキュリティに注力するため新型aiモデルのロンチを延期したvietnamvn",
-   "source": "Claude ニュース検索 (日本語)",
-   "category": "claude",
-   "published": "2026-12-01T16:51:40+09:00",
-   "date_estimated": false,
-   "summary": "Anthropic社は、技術セキュリティに注力するため、新型AIモデルのローンチを延期した。 Vietnam.vn",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "9264e446eabf",
-   "title": "Anthropicが格子暗号論文を公開、ML-KEMの基盤に触れBitcoinが一時5.8万ドル割れ - BigGo ファイナンス",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43dzl6N0RrWUJRdFh5NDRDcE5EV3diRFBMZEoxeldVcVh0UldLT0ozZ0pwWTl0VU5RbDNUMUlhbEhQbC1rOFZZVjF0VEZVa3FRZmpmb1hNMEdVR3gwUW5Zd0R1MmlqRUFJU29SV3RaSjRIWkxR?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43dzl6N0RrWUJRdFh5NDRDcE5EV3diRFBMZEoxeldVcVh0UldLT0ozZ0pwWTl0VU5RbDNUMUlhbEhQbC1rOFZZVjF0VEZVa3FRZmpmb1hNMEdVR3gwUW5Zd0R1MmlqRUFJU29SV3RaSjRIWkxR?oc=5",
-   "title_key": "anthropicが格子暗号論文を公開mlkemの基盤に触れbitcoinが一時58万ドル割れbiggoファイナンス",
-   "source": "Claude ニュース検索 (日本語)",
-   "category": "claude",
-   "published": "2026-12-01T16:36:00+09:00",
-   "date_estimated": false,
-   "summary": "Anthropicが格子暗号論文を公開、ML-KEMの基盤に触れBitcoinが一時5.8万ドル割れ BigGo ファイナンス",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "43a4d73f0fd2",
-   "title": "Anthropic says Claude helped find an 18-year-old PXE flaw in EDK II - Startup Fortune",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSzZxbWw0R0c2T09FTnd1SmlfZjZwUzJWTW5iVllUOXJZR0ZZSkxPT0I3eVdPYkljVlVmdDZNU2lnaTBJenlpMjBYaUUyT3hUTDBkcVcxQWhBSzVpMzM2NUlpYkJoaC1GZjNLNzVXUGtTZFRfVUpDaHROMm5qSkJ0M1lJS1N6WUV4SXZaTmRtOG1wLWNYZWNJUUtxbw?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSzZxbWw0R0c2T09FTnd1SmlfZjZwUzJWTW5iVllUOXJZR0ZZSkxPT0I3eVdPYkljVlVmdDZNU2lnaTBJenlpMjBYaUUyT3hUTDBkcVcxQWhBSzVpMzM2NUlpYkJoaC1GZjNLNzVXUGtTZFRfVUpDaHROMm5qSkJ0M1lJS1N6WUV4SXZaTmRtOG1wLWNYZWNJUUtxbw?oc=5",
-   "title_key": "anthropicsaysclaudehelpedfindan18yearoldpxeflawinedkiistartupfortune",
-   "source": "Anthropic ニュース検索 (英語)",
-   "category": "claude",
-   "published": "2026-12-01T16:32:11+09:00",
-   "date_estimated": false,
-   "summary": "Anthropic says Claude helped find an 18-year-old PXE flaw in EDK II Startup Fortune",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "3eb7f18a6830",
-   "title": "イレブンラボ、目標評価額330億ドルで追加資金調達へ 音楽生成AI「Suno」の6倍 - 音楽業界総合情報サイト",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04d09lZmowT0V0YmR5REc5M0RzWFdSN2lUZUdTYVh4Sk1HQnZ4cUZKYmN4bENScDRTVVY2X01ScnhmZ2JSa3NFZ1dESFBBeFdFQWY4QQ?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04d09lZmowT0V0YmR5REc5M0RzWFdSN2lUZUdTYVh4Sk1HQnZ4cUZKYmN4bENScDRTVVY2X01ScnhmZ2JSa3NFZ1dESFBBeFdFQWY4QQ?oc=5",
-   "title_key": "イレブンラボ目標評価額330億ドルで追加資金調達へ音楽生成aisunoの6倍音楽業界総合情報サイト",
-   "source": "生成AI ニュース検索 (日本語)",
-   "category": "other",
-   "published": "2026-12-01T16:26:23+09:00",
-   "date_estimated": false,
-   "summary": "イレブンラボ、目標評価額330億ドルで追加資金調達へ 音楽生成AI「Suno」の6倍 音楽業界総合情報サイト",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "5574fce02e98",
-   "title": "Anthropic Expected to Release AI Cryptography Research, and It Is Not About RSA, Expert Says - Hacked.com",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4yTkNIVGFINl9zTFpiNlA3ZGhCNEFRXzk1WXRYZG1SVUJyV0tIdkR0YXQ3NkFCOE1qOUFNUUVoWmRQSEFXRl8wbFAyb01rUUM1aURCMDBXMGdXdWQ2U1pFNFBxSmRZZnBodjN6clJYTmdnUk9fZWZDRw?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4yTkNIVGFINl9zTFpiNlA3ZGhCNEFRXzk1WXRYZG1SVUJyV0tIdkR0YXQ3NkFCOE1qOUFNUUVoWmRQSEFXRl8wbFAyb01rUUM1aURCMDBXMGdXdWQ2U1pFNFBxSmRZZnBodjN6clJYTmdnUk9fZWZDRw?oc=5",
-   "title_key": "anthropicexpectedtoreleaseaicryptographyresearchanditisnotaboutrsaexpertsayshackedcom",
-   "source": "Anthropic ニュース検索 (英語)",
-   "category": "claude",
-   "published": "2026-12-01T16:24:38+09:00",
-   "date_estimated": false,
-   "summary": "Anthropic Expected to Release AI Cryptography Research, and It Is Not About RSA, Expert Says Hacked.com",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "aaba04019036",
-   "title": "Anthropic unveils method to theoretically break post-quantum encryption - Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZlhDeEszVHdNWF95Y0RTU0RjRVRCa0FsMXBfcnFuRndRNGU4MEViUWNKQkNGRW9aQU5ZdXUyUVdjNW9tQklaWDIzQU9kYTkxdkRkUW0tdVF1SU5GZ2JIaEZlOFV5b3c4cHFjd21LamtlYUdSX1R3WjhHMnktMVpQckJyS3pMY081VjNoVW5WbFo0c1VZWUdjbkxocUVTeXJyb1ZVbk8yR2liTm1nR0RXNFNSdmNoaUZUaUZZ0gHAAUFVX3lxTE5Dc3dQdVJhZ0xOY09OX1A0eUFWakswTUVqN2xTZE9vMUYzU0JCVUhRTURoaF91VVhQeEIxMXJrelVYZjh1d1NINlBIR0NfREpzUmtMaFVhY1dVZ2ZHRnU2ZWJCeEZEaGJJUXMtLUdXdXNkTEVneXhnLWE0YjRTOGY2WW1CTWZjUmNHdVoyeDZjaTJKZHBnSTJ6dmhhVDJCT3drVDRMS0s3WnQ2TjRIWWN6ZGJLTi1mZnItUFBxZDgxNQ?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZlhDeEszVHdNWF95Y0RTU0RjRVRCa0FsMXBfcnFuRndRNGU4MEViUWNKQkNGRW9aQU5ZdXUyUVdjNW9tQklaWDIzQU9kYTkxdkRkUW0tdVF1SU5GZ2JIaEZlOFV5b3c4cHFjd21LamtlYUdSX1R3WjhHMnktMVpQckJyS3pMY081VjNoVW5WbFo0c1VZWUdjbkxocUVTeXJyb1ZVbk8yR2liTm1nR0RXNFNSdmNoaUZUaUZZ0gHAAUFVX3lxTE5Dc3dQdVJhZ0xOY09OX1A0eUFWakswTUVqN2xTZE9vMUYzU0JCVUhRTURoaF91VVhQeEIxMXJrelVYZjh1d1NINlBIR0NfREpzUmtMaFVhY1dVZ2ZHRnU2ZWJCeEZEaGJJUXMtLUdXdXNkTEVneXhnLWE0YjRTOGY2WW1CTWZjUmNHdVoyeDZjaTJKZHBnSTJ6dmhhVDJCT3drVDRMS0s3WnQ2TjRIWWN6ZGJLTi1mZnItUFBxZDgxNQ?oc=5",
-   "title_key": "anthropicunveilsmethodtotheoreticallybreakpostquantumencryptionaljazeera",
-   "source": "Anthropic ニュース検索 (英語)",
-   "category": "claude",
-   "published": "2026-12-01T16:21:32+09:00",
-   "date_estimated": false,
-   "summary": "Anthropic unveils method to theoretically break post-quantum encryption Al Jazeera",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "1abfef3d71b5",
-   "title": "第23期アイセル女性カレッジ「AI時代に、わたしらしく働く」 - アットエス",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrMW1PanhSUTJWRjViSjM1QllLd2psWjA0UHd0YTMtdXM1RDNTSTdkMER2aHdpaV9vVUtwdUpZYVRNOXFYVEVXQ3JWdEFCcFZKbHFlMA?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrMW1PanhSUTJWRjViSjM1QllLd2psWjA0UHd0YTMtdXM1RDNTSTdkMER2aHdpaV9vVUtwdUpZYVRNOXFYVEVXQ3JWdEFCcFZKbHFlMA?oc=5",
-   "title_key": "第23期アイセル女性カレッジai時代にわたしらしく働くアットエス",
-   "source": "生成AI ニュース検索 (日本語)",
-   "category": "other",
-   "published": "2026-12-01T16:19:32+09:00",
-   "date_estimated": false,
-   "summary": "第23期アイセル女性カレッジ「AI時代に、わたしらしく働く」 アットエス",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "0d3124d06c24",
-   "title": "Anthropic、AIで格子暗号の新たな量子計算手法を発見 現行の耐量子暗号規格への実用上の影響なし - NOVAIST",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pMjVucmxYeHNtMFgyaVdmdzRpUFh3WmNTT0JhZVVKRHhrelFGLThOdEpIYkxZRk1mY0JYTmxkQ0NuTUFyakJQblVtTFRzZzNkNkRpODBqeklNbTVvYUFHZlItUQ?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pMjVucmxYeHNtMFgyaVdmdzRpUFh3WmNTT0JhZVVKRHhrelFGLThOdEpIYkxZRk1mY0JYTmxkQ0NuTUFyakJQblVtTFRzZzNkNkRpODBqeklNbTVvYUFHZlItUQ?oc=5",
-   "title_key": "anthropicaiで格子暗号の新たな量子計算手法を発見現行の耐量子暗号規格への実用上の影響なしnovaist",
-   "source": "Claude ニュース検索 (日本語)",
-   "category": "claude",
-   "published": "2026-12-01T16:18:41+09:00",
-   "date_estimated": false,
-   "summary": "Anthropic、AIで格子暗号の新たな量子計算手法を発見 現行の耐量子暗号規格への実用上の影響なし NOVAIST",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "4d99ff76e793",
-   "title": "Weegent、JAPAN AI株式会社の事例インタビューを公開 営業向けAIエージェント「JAPAN AI SALES」のアウトバウンド支援で、本提案につながった率30%以上",
-   "url": "https://ascii.jp/elem/000/004/456/4456936/?rss",
-   "url_key": "https://ascii.jp/elem/000/004/456/4456936?rss=",
-   "title_key": "weegentjapanai株式会社の事例インタビュを公開営業向けaiエジェントjapanaisalesのアウトバウンド支援で本提案につながった率30以上",
-   "source": "ASCII.jp (日本語・AI関連のみ)",
-   "category": "other",
-   "published": "2026-12-01T16:13:40+09:00",
-   "date_estimated": false,
-   "summary": "Weegent、JAPAN AI株式会社の事例インタビューを公開 営業向けAIエージェント「JAPAN AI SALES」のアウトバウンド支援で、本提案につながった率30%以上",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "20d699906753",
-   "title": "オックスフォードの「今年の言葉」はAI製プロパガンダを指す「スロパガンダ」 - CNET Japan",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MaERIS3ZKTnJuWlZnR05DUktpYlJHZXU0T0VmMFZQTXhpZFJtTjFLbC1HanEtTnE5V1RsWlBvWlJjLXhlbWRGQWNoYW91VC1QTmc?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MaERIS3ZKTnJuWlZnR05DUktpYlJHZXU0T0VmMFZQTXhpZFJtTjFLbC1HanEtTnE5V1RsWlBvWlJjLXhlbWRGQWNoYW91VC1QTmc?oc=5",
-   "title_key": "オックスフォドの今年の言葉はai製プロパガンダを指すスロパガンダcnetjapan",
-   "source": "生成AI ニュース検索 (日本語)",
-   "category": "other",
-   "published": "2026-12-01T16:10:00+09:00",
-   "date_estimated": false,
-   "summary": "オックスフォードの「今年の言葉」はAI製プロパガンダを指す「スロパガンダ」 CNET Japan",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "bdaea2ceb323",
-   "title": "Anthropic社は、新しいAIモデルの開発を14日間一時停止し、トレーニングを2027年1月まで延期した。 - Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWm9GY05qeEpsQm1ZM3lUVDB1ZVZONnRmMFp0cG1MNTl1UjM1OTJaOGxjRFNjYUJHR1lyeHhweFY0NEI4YmtWNVNEX2RFNlV3TkJQWERrUG5QN0xPRFJCS2ljaWhXNDJLOG1aV1R1SjVFRHF1YlVnN3RvdnlVaGtMSThmSEhjRXFpU1RidGl2RVIwNDhGd0VGWWJ2dndESmNXdFdUYjBPVE9YRUZjSzNpbG4tLWU0TWxnWnY3M3lIUQ?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWm9GY05qeEpsQm1ZM3lUVDB1ZVZONnRmMFp0cG1MNTl1UjM1OTJaOGxjRFNjYUJHR1lyeHhweFY0NEI4YmtWNVNEX2RFNlV3TkJQWERrUG5QN0xPRFJCS2ljaWhXNDJLOG1aV1R1SjVFRHF1YlVnN3RvdnlVaGtMSThmSEhjRXFpU1RidGl2RVIwNDhGd0VGWWJ2dndESmNXdFdUYjBPVE9YRUZjSzNpbG4tLWU0TWxnWnY3M3lIUQ?oc=5",
-   "title_key": "anthropic社は新しいaiモデルの開発を14日間一時停止しトレニングを2027年1月まで延期したvietnamvn",
-   "source": "Claude ニュース検索 (日本語)",
-   "category": "claude",
-   "published": "2026-12-01T16:09:54+09:00",
-   "date_estimated": false,
-   "summary": "Anthropic社は、新しいAIモデルの開発を14日間一時停止し、トレーニングを2027年1月まで延期した。 Vietnam.vn",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "0db7eedf9db9",
-   "title": "「Cursor」が「Grok Build」のデスクトップアプリに―SpaceXの買収を受けブランド統合、Claude Codeの設定取り込みにも対応 - GameBusiness.jp",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZUjZBZS1IbzRqdmNLN2MwOS1RWnhFcXpwb3BpUFB2UFhvZU5OcVhtM3B2bExrdzlQbHVsM3FyT2VoWjltNEdqMkRuaE8yNnlKUHZ3MjFHSUJqbUlRTWVVTW1hQlpJZFFp?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZUjZBZS1IbzRqdmNLN2MwOS1RWnhFcXpwb3BpUFB2UFhvZU5OcVhtM3B2bExrdzlQbHVsM3FyT2VoWjltNEdqMkRuaE8yNnlKUHZ3MjFHSUJqbUlRTWVVTW1hQlpJZFFp?oc=5",
-   "title_key": "cursorがgrokbuildのデスクトップアプリに―spacexの買収を受けブランド統合claudecodeの設定取り込みにも対応gamebusinessjp",
-   "source": "Claude Code ニュース検索 (日本語)",
-   "category": "claude",
-   "published": "2026-12-01T16:09:34+09:00",
-   "date_estimated": false,
-   "summary": "「Cursor」が「Grok Build」のデスクトップアプリに―SpaceXの買収を受けブランド統合、Claude Codeの設定取り込みにも対応 GameBusiness.jp",
-   "first_seen": "2026-12-02T16:47:04+09:00"
-  },
-  {
-   "id": "d41704f16895",
-   "title": "訪日旅行、生成AI利用者の84.3%が予定外の訪問先を追加 日本への再訪意向は2年連続首位 - ｄメニューニュース",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeXRkSXUwT3JfdlBkRWNoXzk1RFg1UjFyUmItTVZiZHl2Y2RJVm5nT0NCUXlCVTZRdkN4LXpnS2RybFN4cURKRnh1c2t2a3l5OFVpbnE1SlZRT3FhbGdoOXVISkZXb1lsUF9vN2ZjY0VBSm5qWDJwcFRlWWoxZVpFamZsME9faE1Zb2ZhblBXb1JKVlZYS2xKSzAxM19mRm9lRGFJa0JobUFHZVFyRVZkYTIwY25rTWV3dW15NnNiaVVyRUtfeWs5Wko5QWjSAXxBVV95cUxNWTRDMlQzX2FJdlBGeVpYOGUyMmZWME1KMmhwaE5SZ0EtdENOMkFtNWJBTy1hSXczMEkyUUVMeWR4VVhHLURuUXB2enpLaS1rblZYSmoxb2s3eWY1WDFhSXpyU3k2SXI3ZjdwSWlNT2UwakZoZTV5ZkJhdms3?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeXRkSXUwT3JfdlBkRWNoXzk1RFg1UjFyUmItTVZiZHl2Y2RJVm5nT0NCUXlCVTZRdkN4LXpnS2RybFN4cURKRnh1c2t2a3l5OFVpbnE1SlZRT3FhbGdoOXVISkZXb1lsUF9vN2ZjY0VBSm5qWDJwcFRlWWoxZVpFamZsME9faE1Zb2ZhblBXb1JKVlZYS2xKSzAxM19mRm9lRGFJa0JobUFHZVFyRVZkYTIwY25rTWV3dW15NnNiaVVyRUtfeWs5Wko5QWjSAXxBVV95cUxNWTRDMlQzX2FJdlBGeVpYOGUyMmZWME1KMmhwaE5SZ0EtdENOMkFtNWJBTy1hSXczMEkyUUVMeWR4VVhHLURuUXB2enpLaS1rblZYSmoxb2s3eWY1WDFhSXpyU3k2SXI3ZjdwSWlNT2UwakZoZTV5ZkJhdms3?oc=5",
-   "title_key": "訪日旅行生成ai利用者の843が予定外の訪問先を追加日本への再訪意向は2年連続首位ｄメニュニュス",
-   "source": "生成AI ニュース検索 (日本語)",
-   "category": "other",
-   "published": "2026-12-01T16:03:00+09:00",
-   "date_estimated": false,
-   "summary": "訪日旅行、生成AI利用者の84.3%が予定外の訪問先を追加 日本への再訪意向は2年連続首位 ｄメニューニュース",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "fc3ec62f8a11",
-   "title": "AIによるRSA暗号の解読説が拡散 ドイツ当局が検証、Anthropicの研究は別の暗号方式 - NOVAIST",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLSVdMbjBZWWhRTW1SU2l4ZTlVTkg1QjZQUHdTT3oxeEhpUzl5bk1SZXdDakVoYkRNS3JodVNfQ2NFS3UwRVlQNDVqZ0FWa2xFUzBfenRMN3AtY3kyaVE0bw?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLSVdMbjBZWWhRTW1SU2l4ZTlVTkg1QjZQUHdTT3oxeEhpUzl5bk1SZXdDakVoYkRNS3JodVNfQ2NFS3UwRVlQNDVqZ0FWa2xFUzBfenRMN3AtY3kyaVE0bw?oc=5",
-   "title_key": "aiによるrsa暗号の解読説が拡散ドイツ当局が検証anthropicの研究は別の暗号方式novaist",
-   "source": "Claude ニュース検索 (日本語)",
-   "category": "claude",
-   "published": "2026-12-01T16:02:55+09:00",
-   "date_estimated": false,
-   "summary": "AIによるRSA暗号の解読説が拡散 ドイツ当局が検証、Anthropicの研究は別の暗号方式 NOVAIST",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "13a31e2a14d5",
-   "title": "学校向け生成AI「スタディポケット」にサイバー攻撃、教員・生徒の個人情報が閲覧される - 合同会社ロケットボーイズ",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUkVrV0RxN2hTZ3cydGhPRWlJN0pwVjZLdkg5d0UyV1QwVUZOdjM2R1hFWE5oU1EwR2Qwb2dmamR6ejJwNkp5NEE5NTFtcldrSUplWWEtRkpZeXhQR2RiNVNVNkI2UkE3MGFsMFc1dnN6c3hpc1NCOFo4ZHFWYW5MUU4wcXRvTmhuRk5NWUp0dE1EbEZMcTgwNVFXT0piTWs?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUkVrV0RxN2hTZ3cydGhPRWlJN0pwVjZLdkg5d0UyV1QwVUZOdjM2R1hFWE5oU1EwR2Qwb2dmamR6ejJwNkp5NEE5NTFtcldrSUplWWEtRkpZeXhQR2RiNVNVNkI2UkE3MGFsMFc1dnN6c3hpc1NCOFo4ZHFWYW5MUU4wcXRvTmhuRk5NWUp0dE1EbEZMcTgwNVFXT0piTWs?oc=5",
-   "title_key": "学校向け生成aiスタディポケットにサイバ攻撃教員生徒の個人情報が閲覧される合同会社ロケットボイズ",
-   "source": "生成AI ニュース検索 (日本語)",
-   "category": "other",
-   "published": "2026-12-01T16:00:44+09:00",
-   "date_estimated": false,
-   "summary": "学校向け生成AI「スタディポケット」にサイバー攻撃、教員・生徒の個人情報が閲覧される 合同会社ロケットボーイズ",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "67e2751d8904",
-   "title": "【ゆるっとAIセキュリティ #4】自分のPCでAIを動かすなら、まずは「ユーザー」を1つ分けよう",
-   "url": "https://zenn.dev/daphne/articles/ai-pc-what-can-leak",
-   "url_key": "https://zenn.dev/daphne/articles/ai-pc-what-can-leak",
-   "title_key": "【ゆるっとaiセキュリティ4】自分のpcでaiを動かすならまずはユザを1つ分けよう",
-   "source": "Zenn - Claude (使い方・工夫)",
-   "category": "claude",
-   "published": "2026-12-01T16:00:06+09:00",
-   "date_estimated": false,
-   "summary": "前回までの3回で、ブラウザのチャットに自分で文章を貼って使うときの基本はひと通り揃った。 第1回でも書いたとおり、ふつうの用途なら、ブラウザのチャットや、AIの会社のサーバー側にある箱で動く機能だけで十分だ。ClaudeのCoworkのようにクラウド側の箱で作業してくれるものもあるし、それで足りているなら、無理に自分のPCへ何かを入れる必要はない。 ただ、最近はSNSや記事を見ていると、Claude CodeやCodex、MetaのMu…",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "6323752eee91",
-   "title": "Anthropic、Claudeの作業拒否報告に見解 「過度な慎重さ」が一因 - 디지털투데이",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSW9zdUVJUGcwaERWbEoxeEN4MnVlalRSd1libVhKem1tc0tZYlhBOVcxLWl4TXBvZXlCRDB0Ui1jMjRCOWhhZjd3Mi1HU0pfSVlCYjRSVXh6SDIxT2pNcUJpMEExdWcyOTJXa2wtOU83S1ZxOHAzWnh3UEVRVlhIdU9NMnYxVm55T1pfNXhfYnh3TTQ0d0lYNFZ6bnhzdWszSVNxQWphR21rMmlMa1ZSWUtqMnU?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSW9zdUVJUGcwaERWbEoxeEN4MnVlalRSd1libVhKem1tc0tZYlhBOVcxLWl4TXBvZXlCRDB0Ui1jMjRCOWhhZjd3Mi1HU0pfSVlCYjRSVXh6SDIxT2pNcUJpMEExdWcyOTJXa2wtOU83S1ZxOHAzWnh3UEVRVlhIdU9NMnYxVm55T1pfNXhfYnh3TTQ0d0lYNFZ6bnhzdWszSVNxQWphR21rMmlMa1ZSWUtqMnU?oc=5",
-   "title_key": "anthropicclaudeの作業拒否報告に見解過度な慎重さが一因디지털투데이",
-   "source": "Claude ニュース検索 (日本語)",
-   "category": "claude",
-   "published": "2026-12-01T16:00:00+09:00",
-   "date_estimated": false,
-   "summary": "Anthropic、Claudeの作業拒否報告に見解 「過度な慎重さ」が一因 디지털투데이",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "ef701b559c1e",
-   "title": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html",
-   "url_key": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html",
-   "title_key": "日立のhmax新製造ナレッジ基盤構造化デタと生成ai融合し工数約50％削減",
-   "source": "ITmedia AI＋ (日本語)",
-   "category": "other",
-   "published": "2026-12-01T16:00:00+09:00",
-   "date_estimated": false,
-   "summary": "日立製作所はHMAX Industryの新製品「設計製造ナレッジプラットフォーム」を提供開始した。部門ごとに分散したモノづくりの知識を統合オントロジーと生成AIで一元管理し、意思決定を高度化する。日立ハイテクでの実証では、検索時間の月14時間削減などを確認した。",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "a3e565869ef1",
-   "title": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減：製造ITニュース - MONOist",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54Vk1uTUM4alNWY05JYmFYOWpDVUl4TlB0UFlOWWstQVgxRS1pYm9OTUR1S3dvZExUZEkyRDIza0RVbzhNeW5RR0prTTFvRXRob1dmZDREX2FDRlhxMVBGMEI4ZGt3M0NqeWtrcm90UQ?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54Vk1uTUM4alNWY05JYmFYOWpDVUl4TlB0UFlOWWstQVgxRS1pYm9OTUR1S3dvZExUZEkyRDIza0RVbzhNeW5RR0prTTFvRXRob1dmZDREX2FDRlhxMVBGMEI4ZGt3M0NqeWtrcm90UQ?oc=5",
-   "title_key": "日立のhmax新製造ナレッジ基盤構造化デタと生成ai融合し工数約50％削減：製造itニュスmonoist",
-   "source": "生成AI ニュース検索 (日本語)",
-   "category": "other",
-   "published": "2026-12-01T16:00:00+09:00",
-   "date_estimated": false,
-   "summary": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減：製造ITニュース MONOist",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "a4a011af9741",
-   "title": "山梨中央銀、AIで仮想顧客像を構築 マーケティング高度化へ実証 - ニッキンONLINE",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14Y3lxa3U0TEFiRXNWMXp4Y2VBaWY4YlUzR3haOEpURDA3WV9zOC1DcTQzMHdUbzhvWG1VMnFOaXp0M01URy1SNy1HM1J4RDZjQUJBbEF3?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14Y3lxa3U0TEFiRXNWMXp4Y2VBaWY4YlUzR3haOEpURDA3WV9zOC1DcTQzMHdUbzhvWG1VMnFOaXp0M01URy1SNy1HM1J4RDZjQUJBbEF3?oc=5",
-   "title_key": "山梨中央銀aiで仮想顧客像を構築マケティング高度化へ実証ニッキンonline",
-   "source": "生成AI ニュース検索 (日本語)",
-   "category": "other",
-   "published": "2026-12-01T15:58:00+09:00",
-   "date_estimated": false,
-   "summary": "山梨中央銀、AIで仮想顧客像を構築 マーケティング高度化へ実証 ニッキンONLINE",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "0e6fade66970",
-   "title": "「広告敗因会議 2026 冬 ～生成AI・ゼロクリック検索・Cookie完全移行。激動の年に、 9社が明かすリアルな敗因とV字回復～」にWACULが登壇（PR TIMES） - 毎日新聞",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rYWZMVHpuQzhCYjYyYnM0aUV3MEQ4dEdGV2paLUVhRjBCMDBCTV9hMjc5YXRRdVJNNmd2YTJDbWZBWkctcDFyZ09jejhPZ3hUeTNUYzVfQ1V3UFY5Sm5FLVpkLWFuYm1z?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rYWZMVHpuQzhCYjYyYnM0aUV3MEQ4dEdGV2paLUVhRjBCMDBCTV9hMjc5YXRRdVJNNmd2YTJDbWZBWkctcDFyZ09jejhPZ3hUeTNUYzVfQ1V3UFY5Sm5FLVpkLWFuYm1z?oc=5",
-   "title_key": "広告敗因会議2026冬～生成aiゼロクリック検索cookie完全移行激動の年に9社が明かすリアルな敗因とv字回復～にwaculが登壇（prtimes）毎日新聞",
-   "source": "生成AI ニュース検索 (日本語)",
-   "category": "other",
-   "published": "2026-12-01T15:53:05+09:00",
-   "date_estimated": false,
-   "summary": "「広告敗因会議 2026 冬 ～生成AI・ゼロクリック検索・Cookie完全移行。激動の年に、 9社が明かすリアルな敗因とV字回復～」にWACULが登壇（PR TIMES） 毎日新聞",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "a050e2a284df",
-   "title": "Anthropic、次期AIモデルの事前学習を6週間以上延期 安全対策と自己改善の速度制限を導入 - NOVAIST",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fbl81eTI5YW9TZXI3bU5mZmhhVjdCSDlkTnEwVVdPajBvNmI3dktEczlYX1BaWnI4MU50am1ETnZuSmJmM3RZRXNVMmhPVk1VVjdLZ2JlMG5pcHZTa2dSbEdFRENIN3Bv?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fbl81eTI5YW9TZXI3bU5mZmhhVjdCSDlkTnEwVVdPajBvNmI3dktEczlYX1BaWnI4MU50am1ETnZuSmJmM3RZRXNVMmhPVk1VVjdLZ2JlMG5pcHZTa2dSbEdFRENIN3Bv?oc=5",
-   "title_key": "anthropic次期aiモデルの事前学習を6週間以上延期安全対策と自己改善の速度制限を導入novaist",
-   "source": "Claude ニュース検索 (日本語)",
-   "category": "claude",
-   "published": "2026-12-01T15:47:49+09:00",
-   "date_estimated": false,
-   "summary": "Anthropic、次期AIモデルの事前学習を6週間以上延期 安全対策と自己改善の速度制限を導入 NOVAIST",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "93614d58563f",
-   "title": "Anthropic delays new Claude models over cybersecurity risks - Kursiv Media Узбекистан",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPeF9QcC1qM1FBNHpoaWNxVGI5TlhHeWJZbmRCbnNrM0FqLTlIdGZxSms0b1ZqVHR2OEczZ3VsQWNsNDVtZkc5TklNLXpHVXZDVE5ZUE5fRlVmUjBOTFN6VDV5TXQ0RWNPRnFvZGIyaDYyX2tmSDEwQk8yMllUUQ?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPeF9QcC1qM1FBNHpoaWNxVGI5TlhHeWJZbmRCbnNrM0FqLTlIdGZxSms0b1ZqVHR2OEczZ3VsQWNsNDVtZkc5TklNLXpHVXZDVE5ZUE5fRlVmUjBOTFN6VDV5TXQ0RWNPRnFvZGIyaDYyX2tmSDEwQk8yMllUUQ?oc=5",
-   "title_key": "anthropicdelaysnewclaudemodelsovercybersecurityriskskursivmediaузбекистан",
-   "source": "Anthropic ニュース検索 (英語)",
-   "category": "claude",
-   "published": "2026-12-01T15:45:33+09:00",
-   "date_estimated": false,
-   "summary": "Anthropic delays new Claude models over cybersecurity risks Kursiv Media Узбекистан",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "8fd24d7d0857",
-   "title": "新潟日報生成AI、複数年の記事を検索できる新ツールを提供開始 - Excite エキサイト",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KanBsY2FEdEhscTg2ZVhCNjNsbUhQQTBoOEdJUHp1RTViUmpLUGgyZ1VZRVIwUzBaYmxZWUpJZDRNRFRub2Zjb1Zjd0VMcktnb1lWdDR4UEY5Rm1NRnBERHFsLTdDUmNlRElwbkRQWU9DLTlY?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KanBsY2FEdEhscTg2ZVhCNjNsbUhQQTBoOEdJUHp1RTViUmpLUGgyZ1VZRVIwUzBaYmxZWUpJZDRNRFRub2Zjb1Zjd0VMcktnb1lWdDR4UEY5Rm1NRnBERHFsLTdDUmNlRElwbkRQWU9DLTlY?oc=5",
-   "title_key": "新潟日報生成ai複数年の記事を検索できる新ツルを提供開始exciteエキサイト",
-   "source": "生成AI ニュース検索 (日本語)",
-   "category": "other",
-   "published": "2026-12-01T15:45:00+09:00",
-   "date_estimated": false,
-   "summary": "新潟日報生成AI、複数年の記事を検索できる新ツールを提供開始 Excite エキサイト",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "33f6a6172127",
-   "title": "Anthropic、AI開発を減速 次期モデルの学習延期 - Chosunbiz",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53N1l1SnUybEhXSldwQWFPNWpDMlpsQzljQ3hmVHhFWXdqUUZyVFU4RVozdlMzbUh1eVcyMmNjMGd1QWZsT25xNHduSVB4bXQtOGFuWXhobVlWcVZCR0ZMRG5LUGM0VFJIUmZTcjFMY2pETDV6MVkxLVhn0gGOAUFVX3lxTFA4VnRwYjFza0E2dG5hM2R1VnY5RlhKcnZfTGpkdmowekJMOVVPQWw1TGlmT29UalROMmpVYWMwU19FYnVWVy1pa3RRQnVxdDRnX3RqM3dqZjd1X2hPT2l6cjNXOXpGN042WHJ5RTlOSTdtWWJPMy13UV91dnJUR0ZwSlJYcW96VWtXbHRwUkE?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53N1l1SnUybEhXSldwQWFPNWpDMlpsQzljQ3hmVHhFWXdqUUZyVFU4RVozdlMzbUh1eVcyMmNjMGd1QWZsT25xNHduSVB4bXQtOGFuWXhobVlWcVZCR0ZMRG5LUGM0VFJIUmZTcjFMY2pETDV6MVkxLVhn0gGOAUFVX3lxTFA4VnRwYjFza0E2dG5hM2R1VnY5RlhKcnZfTGpkdmowekJMOVVPQWw1TGlmT29UalROMmpVYWMwU19FYnVWVy1pa3RRQnVxdDRnX3RqM3dqZjd1X2hPT2l6cjNXOXpGN042WHJ5RTlOSTdtWWJPMy13UV91dnJUR0ZwSlJYcW96VWtXbHRwUkE?oc=5",
-   "title_key": "anthropicai開発を減速次期モデルの学習延期chosunbiz",
-   "source": "Claude ニュース検索 (日本語)",
-   "category": "claude",
-   "published": "2026-12-01T15:44:00+09:00",
-   "date_estimated": false,
-   "summary": "Anthropic、AI開発を減速 次期モデルの学習延期 Chosunbiz",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "b12b12822d18",
-   "title": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証 - Publickey",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50RWlpOHA3eWVlWm5mZ0NvbTE3eG9vSkJYS3hQNkN5dlJjN3dBa3VRWDZkNTV4Rnp4aURoR2c2NmswWGZpaGlwX0lHSVhHUThVVUFFakVWQ3o5Uk9CSjNqWlBobkxPUmFhWXc?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50RWlpOHA3eWVlWm5mZ0NvbTE3eG9vSkJYS3hQNkN5dlJjN3dBa3VRWDZkNTV4Rnp4aURoR2c2NmswWGZpaGlwX0lHSVhHUThVVUFFakVWQ3o5Uk9CSjNqWlBobkxPUmFhWXc?oc=5",
-   "title_key": "［速報］aws数学的に厳密なデバッグを行えるprojectc2発表aiエジェントに仕様とコドからleanコドを生成させて論理的に検証publickey",
-   "source": "生成AI ニュース検索 (日本語)",
-   "category": "other",
-   "published": "2026-12-01T15:42:36+09:00",
-   "date_estimated": false,
-   "summary": "［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証 Publickey",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "bda05d0a9e9c",
-   "title": "Why Anthropic Didn't Break RSA: The Quantum Encryption It Did \"Break\" Is Practically Useless - Emerald Book",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DaUN2bW1lZUZOdXRCZE5XZ2dHcUJCamgxYXIyMmhpMm90SS04RmRETnIydzI5dXVWd0pXbFN6c0hMMzUxNG1SNHBvdGd2RThnc2c?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DaUN2bW1lZUZOdXRCZE5XZ2dHcUJCamgxYXIyMmhpMm90SS04RmRETnIydzI5dXVWd0pXbFN6c0hMMzUxNG1SNHBvdGd2RThnc2c?oc=5",
-   "title_key": "whyanthropicdidntbreakrsathequantumencryptionitdidbreakispracticallyuselessemeraldbook",
-   "source": "Anthropic ニュース検索 (英語)",
-   "category": "claude",
-   "published": "2026-12-01T15:39:18+09:00",
-   "date_estimated": false,
-   "summary": "Why Anthropic Didn't Break RSA: The Quantum Encryption It Did \"Break\" Is Practically Useless Emerald Book",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "f24960b30f8c",
-   "title": "Bitcoin reclaims $60,000 and ZEC jumps 10% after Anthropic's encryption findings - CoinDesk",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYldyWUFrWlZ4ckpva3JLdXp6S1NOZmRKT29objNTUDhlNlhLcFBhLVcyMVlPS3Z0cEVaQklTRDExVkZOdW9YVVJaeUp2ZVdWLWpuMWh0bVZlVEU5YWxRX3FhOGhGUmlQS0J4c3VDZWdEbC1xZ2NxNERGYmltdDNBWVg2WEtSSXJPbjd2N3ZESlFZMTMwSUJxQTdTRWJBNDBhVUM2MXJNOFVCR1lvaHlpLWpGdkNPV2FnQUJKdDJrdVo4Q2d5MVl2LU93bkJ0UQ?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYldyWUFrWlZ4ckpva3JLdXp6S1NOZmRKT29objNTUDhlNlhLcFBhLVcyMVlPS3Z0cEVaQklTRDExVkZOdW9YVVJaeUp2ZVdWLWpuMWh0bVZlVEU5YWxRX3FhOGhGUmlQS0J4c3VDZWdEbC1xZ2NxNERGYmltdDNBWVg2WEtSSXJPbjd2N3ZESlFZMTMwSUJxQTdTRWJBNDBhVUM2MXJNOFVCR1lvaHlpLWpGdkNPV2FnQUJKdDJrdVo4Q2d5MVl2LU93bkJ0UQ?oc=5",
-   "title_key": "bitcoinreclaims60000andzecjumps10afteranthropicsencryptionfindingscoindesk",
-   "source": "Anthropic ニュース検索 (英語)",
-   "category": "claude",
-   "published": "2026-12-01T15:35:42+09:00",
-   "date_estimated": false,
-   "summary": "Bitcoin reclaims $60,000 and ZEC jumps 10% after Anthropic's encryption findings CoinDesk",
-   "first_seen": "2026-12-01T19:19:57+09:00"
-  },
-  {
-   "id": "79ee8f093718",
-   "title": "BtoB製品選びの情報源、生成AIが認知から最終選定まで検索広告を上回る【メディックス調べ】 - 株式会社ヴァリューズ",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsRW04UGt3alBuTUdHWndXYk9RQVFLMWltcmpEOXRQRWFkRVZsV0RzVFBsUE05SmJIbDZwbHdzcG00RTNXeVpTTzlxMWpaaDFkSFl6NUpCVQ?oc=5",
-   "url_key": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsRW04UGt3alBuTUdHWndXYk9RQVFLMWltcmpEOXRQRWFkRVZsV0RzVFBsUE05SmJIbDZwbHdzcG00RTNXeVpTTzlxMWpaaDFkSFl6NUpCVQ?oc=5",
-   "title_key": "btob製品選びの情報源生成aiが認知から最終選定まで検索広告を上回る【メディックス調べ】株式会社ヴァリュズ",
-   "source": "生成AI ニュース検索 (日本語)",
-   "category": "other",
-   "published": "2026-12-01T15:33:17+09:00",
-   "date_estimated": false,
-   "summary": "BtoB製品選びの情報源、生成AIが認知から最終選定まで検索広告を上回る【メディックス調べ】 株式会社ヴァリューズ",
    "first_seen": "2026-12-01T19:19:57+09:00"
   }
  ]
